@@ -1,0 +1,282 @@
+{{- define "main" }}
+
+<header class="page-header">
+  <h1>
+    {{ .Title }}
+    {{- if (.Param "ShowRssButtonInSectionTermList") }}
+    {{- $rss := (.OutputFormats.Get "rss") }}
+    {{- if (eq .Kind `page`) }}
+    {{- $rss = (.Parent.OutputFormats.Get "rss") }}
+    {{- end }}
+    {{- with $rss }}
+    <a href="{{ .RelPermalink }}" title="RSS" aria-label="RSS">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" height="23">
+        <path d="M4 11a9 9 0 0 1 9 9" />
+        <path d="M4 4a16 16 0 0 1 16 16" />
+        <circle cx="5" cy="19" r="1" />
+      </svg>
+    </a>
+    {{- end }}
+    {{- end }}
+  </h1>
+  {{- if .Description }}
+  <div class="post-description">
+    {{ .Description }}
+  </div>
+  {{- end }}
+</header>
+
+<style>
+  .archive-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1.25rem;
+  }
+  .archive-search {
+    flex: 1 1 240px;
+    padding: 0.55rem 0.85rem;
+    font-size: 0.92rem;
+    color: var(--primary);
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    outline: none;
+  }
+  .archive-search:focus {
+    border-color: var(--primary);
+  }
+  .archive-btn {
+    padding: 0.5rem 0.85rem;
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: var(--primary);
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  .archive-btn:hover {
+    border-color: var(--secondary);
+  }
+  .archive-total {
+    font-size: 0.84rem;
+    color: var(--secondary);
+  }
+  .archive-year-group {
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 0.85rem;
+    overflow: hidden;
+  }
+  .archive-year-summary {
+    padding: 0.85rem 1rem;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--primary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    user-select: none;
+  }
+  .archive-year-summary::-webkit-details-marker {
+    display: none;
+  }
+  .archive-summary-left {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+  }
+  .archive-chevron {
+    transition: transform 0.15s ease;
+    color: var(--secondary);
+  }
+  details[open] > summary .archive-chevron {
+    transform: rotate(90deg);
+  }
+  .archive-badge {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--secondary);
+    background: var(--code-bg);
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+  }
+  .archive-year-body {
+    padding: 0.25rem 1rem 0.9rem 1rem;
+    border-top: 1px solid var(--border);
+  }
+  .archive-month-group {
+    border-bottom: 1px solid var(--border);
+  }
+  .archive-month-group:last-child {
+    border-bottom: none;
+  }
+  .archive-month-summary {
+    padding: 0.7rem 0.25rem;
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: var(--primary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    user-select: none;
+  }
+  .archive-month-summary::-webkit-details-marker {
+    display: none;
+  }
+  .archive-month-group .archive-posts {
+    padding-left: 0.75rem;
+    padding-bottom: 0.5rem;
+  }
+  .archive-hidden {
+    display: none !important;
+  }
+</style>
+
+{{- $pages := partialCached "templates/_funcs/main-section-pages.html" . site.Language.Lang }}
+
+{{- if site.Params.ShowAllPagesInArchive }}
+{{- $pages = site.RegularPages }}
+{{- end }}
+
+<div class="archive-toolbar">
+  <input id="archive-filter" class="archive-search" type="search" placeholder="Filter archive by title..." aria-label="Filter archive">
+  <button id="archive-toggle-all" class="archive-btn" type="button">Expand All</button>
+  <span id="archive-total" class="archive-total"></span>
+</div>
+
+<div id="archive-container">
+{{- $yearIdx := 0 }}
+{{- range $pages.GroupByPublishDate "2006" }}
+{{- if ne .Key "0001" }}
+{{- $year := replace .Key "0001" "" }}
+<details class="archive-year-group" {{ if eq $yearIdx 0 }}open{{ end }}>
+  <summary class="archive-year-summary" id="{{ $year }}">
+    <span class="archive-summary-left">
+      <svg class="archive-chevron" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+      <span>{{ $year }}</span>
+    </span>
+    <span class="archive-badge"><span class="year-visible-count">{{ len .Pages }}</span></span>
+  </summary>
+  <div class="archive-year-body">
+    {{- range .Pages.GroupByDate "January" }}
+    <details class="archive-month-group">
+      <summary class="archive-month-summary" id="{{ $year }}-{{ .Key }}">
+        <span class="archive-summary-left">
+          <svg class="archive-chevron" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          <span>{{ .Key }}</span>
+        </span>
+        <span class="archive-badge"><span class="month-visible-count">{{ len .Pages }}</span></span>
+      </summary>
+      <div class="archive-posts">
+        {{- range .Pages }}
+        {{- if eq .Kind "page" }}
+        <div class="archive-entry" data-title="{{ .Title | plainify | lower }}">
+          <h3 class="archive-entry-title entry-hint-parent">
+            {{- .Title | markdownify }}
+            {{- if .Draft }}
+            <span class="entry-hint" title="Draft">
+              <svg xmlns="http://www.w3.org/2000/svg" height="15" viewBox="0 -960 960 960" fill="currentColor">
+                <path
+                  d="M160-410v-60h300v60H160Zm0-165v-60h470v60H160Zm0-165v-60h470v60H160Zm360 580v-123l221-220q9-9 20-13t22-4q12 0 23 4.5t20 13.5l37 37q9 9 13 20t4 22q0 11-4.5 22.5T862.09-380L643-160H520Zm300-263-37-37 37 37ZM580-220h38l121-122-18-19-19-18-122 121v38Zm141-141-19-18 37 37-18-19Z" />
+              </svg>
+            </span>
+            {{- end }}
+          </h3>
+          <div class="archive-meta">
+            {{- partial "post_meta.html" . -}}
+          </div>
+          <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
+        </div>
+        {{- end }}
+        {{- end }}
+      </div>
+    </details>
+    {{- end }}
+  </div>
+</details>
+{{- $yearIdx = add $yearIdx 1 }}
+{{- end }}
+{{- end }}
+</div>
+
+<script>
+(function () {
+  const input = document.getElementById('archive-filter');
+  const toggleBtn = document.getElementById('archive-toggle-all');
+  const totalEl = document.getElementById('archive-total');
+  const years = Array.from(document.querySelectorAll('#archive-container .archive-year-group'));
+  const totalEntries = document.querySelectorAll('#archive-container .archive-entry').length;
+  let allExpanded = false;
+
+  function updateTotal(visible) {
+    totalEl.textContent = visible === totalEntries
+      ? `${totalEntries} entries`
+      : `Showing ${visible} of ${totalEntries}`;
+  }
+
+  updateTotal(totalEntries);
+
+  input.addEventListener('input', function () {
+    const q = input.value.trim().toLowerCase();
+    let visibleTotal = 0;
+
+    years.forEach((yearEl, yIdx) => {
+      const months = Array.from(yearEl.querySelectorAll('.archive-month-group'));
+      let yearVisible = 0;
+
+      months.forEach(monthEl => {
+        const entries = Array.from(monthEl.querySelectorAll('.archive-entry'));
+        let monthVisible = 0;
+
+        entries.forEach(entry => {
+          const match = !q || entry.dataset.title.includes(q);
+          entry.classList.toggle('archive-hidden', !match);
+          if (match) {
+            monthVisible++;
+            yearVisible++;
+            visibleTotal++;
+          }
+        });
+
+        monthEl.classList.toggle('archive-hidden', monthVisible === 0);
+        monthEl.querySelector('.month-visible-count').textContent = monthVisible;
+        if (q && monthVisible > 0) monthEl.open = true;
+        if (!q) monthEl.open = allExpanded;
+      });
+
+      yearEl.classList.toggle('archive-hidden', yearVisible === 0);
+      yearEl.querySelector('.year-visible-count').textContent = yearVisible;
+      if (q && yearVisible > 0) yearEl.open = true;
+      if (!q) yearEl.open = allExpanded || yIdx === 0;
+    });
+
+    updateTotal(visibleTotal);
+  });
+
+  toggleBtn.addEventListener('click', function () {
+    allExpanded = !allExpanded;
+    years.forEach(yearEl => {
+      if (!yearEl.classList.contains('archive-hidden')) {
+        yearEl.open = allExpanded;
+        yearEl.querySelectorAll('.archive-month-group').forEach(monthEl => {
+          if (!monthEl.classList.contains('archive-hidden')) {
+            monthEl.open = allExpanded;
+          }
+        });
+      }
+    });
+    toggleBtn.textContent = allExpanded ? 'Collapse All' : 'Expand All';
+  });
+})();
+</script>
+
+{{- end }}{{/* end main */}}
