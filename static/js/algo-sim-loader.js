@@ -63,10 +63,17 @@
         return;
       }
 
+      const bust = Date.now();
       const script = document.createElement('script');
-      script.src = `${baseUrl}_framework/blazor.webassembly.js`;
+      script.src = `${baseUrl}_framework/blazor.webassembly.js?v=${bust}`;
       script.setAttribute('autostart', 'false');
       script.onload = async () => {
+        if ('caches' in window) {
+          try {
+            const keys = await caches.keys();
+            await Promise.all(keys.filter((k) => k.startsWith('blazor-resources-')).map((k) => caches.delete(k)));
+          } catch (_) { }
+        }
         const existingBase = document.querySelector('base');
         const prevHref = existingBase ? existingBase.getAttribute('href') : null;
         const baseEl = existingBase || document.createElement('base');
@@ -85,6 +92,10 @@
                 } else {
                   resolved = `${baseUrl}_framework/${name}`;
                 }
+              }
+
+              if (type === 'dotnetjs' || name === 'dotnet.js') {
+                return `${resolved}${resolved.includes('?') ? '&' : '?'}v=${bust}`;
               }
 
               // Throttle and retry .wasm / .dat / assembly fetches so GitHub Pages doesn't 503 under burst load
