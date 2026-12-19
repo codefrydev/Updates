@@ -1,0 +1,303 @@
+{{- define "main" }}
+
+<header class="page-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>
+    {{ .Title }}
+    {{- if (.Param "ShowRssButtonInSectionTermList") }}
+    {{- with .OutputFormats.Get "rss" }}
+    <a href="{{ .RelPermalink }}" title="RSS" aria-label="RSS">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" height="23">
+        <path d="M4 11a9 9 0 0 1 9 9" />
+        <path d="M4 4a16 16 0 0 1 16 16" />
+        <circle cx="5" cy="19" r="1" />
+      </svg>
+    </a>
+    {{- end }}
+    {{- end }}
+  </h1>
+  {{- if .Description }}
+  <div class="post-description">
+    {{ .Description | markdownify }}
+  </div>
+  {{- end }}
+</header>
+
+<style>
+  .algo-hub {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+  .algo-section-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0 0 0.75rem 0;
+    color: var(--primary);
+  }
+  .algo-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 0.75rem;
+  }
+  .algo-card {
+    display: block;
+    padding: 0.9rem 1rem;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    text-decoration: none;
+    transition: transform 0.12s ease, border-color 0.12s ease;
+  }
+  .algo-card:hover {
+    transform: translateY(-1px);
+    border-color: var(--secondary);
+  }
+  .algo-card-title {
+    font-weight: 600;
+    font-size: 0.98rem;
+    color: var(--primary);
+    margin-bottom: 0.25rem;
+  }
+  .algo-card-desc {
+    font-size: 0.84rem;
+    color: var(--secondary);
+    line-height: 1.4;
+  }
+  .algo-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .algo-search {
+    flex: 1 1 260px;
+    padding: 0.6rem 0.9rem;
+    font-size: 0.95rem;
+    color: var(--primary);
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    outline: none;
+  }
+  .algo-search:focus {
+    border-color: var(--primary);
+  }
+  .algo-btn {
+    padding: 0.55rem 0.85rem;
+    font-size: 0.84rem;
+    font-weight: 500;
+    color: var(--primary);
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  .algo-btn:hover {
+    border-color: var(--secondary);
+  }
+  .algo-count {
+    font-size: 0.84rem;
+    color: var(--secondary);
+  }
+  .algo-group {
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+  }
+  .algo-group > summary {
+    padding: 0.85rem 1rem;
+    font-weight: 600;
+    font-size: 0.98rem;
+    color: var(--primary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    user-select: none;
+  }
+  .algo-group > summary::-webkit-details-marker {
+    display: none;
+  }
+  .algo-group-badge {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--secondary);
+    background: var(--code-bg);
+    padding: 0.15rem 0.55rem;
+    border-radius: 999px;
+  }
+  .algo-links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 0.4rem 0.75rem;
+    padding: 0.25rem 1rem 1rem 1rem;
+    border-top: 1px solid var(--border);
+  }
+  .algo-link-item {
+    display: block;
+    padding: 0.35rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    color: var(--primary);
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .algo-link-item:hover {
+    background: var(--code-bg);
+    text-decoration: underline;
+  }
+  .algo-hidden {
+    display: none !important;
+  }
+</style>
+
+{{- $guides := slice
+  "sorting-and-selection"
+  "graph-and-pathfinding"
+  "compression-and-encoding"
+  "optimization-and-metaheuristics"
+  "searching-trees-and-data-structures"
+  "numerical-signal-and-vision"
+  "paradigms-and-foundations"
+  "scheduling-and-concurrency"
+-}}
+
+{{- $featured := slice
+  "dijkstras-algorithm"
+  "strassen-algorithm"
+  "newtons-method"
+  "matrix-multiplication"
+  "quicksort"
+  "fast-fourier-transform"
+-}}
+
+<div class="algo-hub">
+  <section>
+    <h2 class="algo-section-title">Featured Deep-Dives (C# &amp; Math)</h2>
+    <div class="algo-cards-grid">
+      {{- range $slug := $featured }}
+        {{- with site.GetPage (printf "/algorithms/%s" $slug) }}
+        <a class="algo-card" href="{{ .RelPermalink }}">
+          <div class="algo-card-title">{{ .Title }}</div>
+          <div class="algo-card-desc">{{ .Description }}</div>
+        </a>
+        {{- end }}
+      {{- end }}
+    </div>
+  </section>
+
+  <section>
+    <h2 class="algo-section-title">Guides by Category</h2>
+    <div class="algo-cards-grid">
+      {{- range $slug := $guides }}
+        {{- with site.GetPage (printf "/algorithms/%s" $slug) }}
+        <a class="algo-card" href="{{ .RelPermalink }}">
+          <div class="algo-card-title">{{ .Title }}</div>
+          <div class="algo-card-desc">{{ .Description }}</div>
+        </a>
+        {{- end }}
+      {{- end }}
+    </div>
+  </section>
+
+  <section>
+    <h2 class="algo-section-title">All Algorithms Directory</h2>
+    <div class="algo-toolbar" style="margin-bottom: 0.9rem;">
+      <input id="algo-filter" class="algo-search" type="search" placeholder="Filter algorithms (e.g. Dijkstra, Sort, FFT, Huffman, C#)..." aria-label="Filter algorithms">
+      <button id="algo-toggle-all" class="algo-btn" type="button">Expand All</button>
+      <span id="algo-count" class="algo-count"></span>
+    </div>
+
+    {{- $categories := slice
+      (dict "title" "Sorting & Selection" "tag" "Sorting" "open" true)
+      (dict "title" "Graph & Pathfinding" "tag" "Graphs" "open" false)
+      (dict "title" "Compression, Coding & Codecs" "tag" "Compression" "open" false)
+      (dict "title" "Optimization & Metaheuristics" "tag" "Optimization" "open" false)
+      (dict "title" "Searching, Trees & Data Structures" "tag" "Data Structures" "open" false)
+      (dict "title" "Numerical, Signal & Computer Vision" "tag" "Numerical" "open" false)
+      (dict "title" "Algorithm Design & Foundations" "tag" "Foundations" "open" false)
+      (dict "title" "Scheduling, Networking & Concurrency" "tag" "Systems" "open" false)
+    -}}
+
+    {{- $algoPages := where .RegularPages "File.ContentBaseName" "not in" $guides -}}
+    {{- $assigned := slice -}}
+
+    <div id="algo-groups">
+      {{- range $cat := $categories }}
+        {{- $items := where $algoPages "Params.tags" "intersect" (slice $cat.tag) -}}
+        {{- if gt (len $items) 0 }}
+        <details class="algo-group" {{ if $cat.open }}open{{ end }}>
+          <summary>
+            <span>{{ $cat.title }}</span>
+            <span class="algo-group-badge"><span class="group-visible-count">{{ len $items }}</span></span>
+          </summary>
+          <div class="algo-links-grid">
+            {{- range $items.ByTitle }}
+              <a class="algo-link-item" href="{{ .RelPermalink }}" data-title="{{ .Title | lower }}" title="{{ .Title }}">{{ .Title }}</a>
+            {{- end }}
+          </div>
+        </details>
+        {{- end }}
+      {{- end }}
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  const input = document.getElementById('algo-filter');
+  const toggleBtn = document.getElementById('algo-toggle-all');
+  const countEl = document.getElementById('algo-count');
+  const groups = Array.from(document.querySelectorAll('#algo-groups .algo-group'));
+  const totalLinks = document.querySelectorAll('#algo-groups .algo-link-item').length;
+  let allExpanded = false;
+
+  function updateCount(visible) {
+    countEl.textContent = visible === totalLinks
+      ? `${totalLinks} entries`
+      : `Showing ${visible} of ${totalLinks}`;
+  }
+
+  updateCount(totalLinks);
+
+  input.addEventListener('input', function () {
+    const q = input.value.trim().toLowerCase();
+    let visibleTotal = 0;
+
+    groups.forEach(group => {
+      const links = Array.from(group.querySelectorAll('.algo-link-item'));
+      let groupVisible = 0;
+
+      links.forEach(link => {
+        const match = !q || link.dataset.title.includes(q);
+        link.classList.toggle('algo-hidden', !match);
+        if (match) {
+          groupVisible++;
+          visibleTotal++;
+        }
+      });
+
+      group.classList.toggle('algo-hidden', groupVisible === 0);
+      group.querySelector('.group-visible-count').textContent = groupVisible;
+      if (q && groupVisible > 0) group.open = true;
+    });
+
+    updateCount(visibleTotal);
+  });
+
+  toggleBtn.addEventListener('click', function () {
+    allExpanded = !allExpanded;
+    groups.forEach(g => { if (!g.classList.contains('algo-hidden')) g.open = allExpanded; });
+    toggleBtn.textContent = allExpanded ? 'Collapse All' : 'Expand All';
+  });
+})();
+</script>
+
+{{- end }}{{- /* end main */ -}}
