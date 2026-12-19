@@ -15,7 +15,7 @@ The **nonlinear conjugate gradient (NCG) method** generalizes the linear conjuga
 
 ## Algorithm
 
-![Step-by-step visualization of Nonlinear conjugate gradient method](../../algorithms/gifs/nonlinear-conjugate-gradient-method.gif)
+{{< algo-sim algo="nonlinear-conjugate-gradient-method" family="optimization" gif="../../algorithms/gifs/nonlinear-conjugate-gradient-method.gif" alt="Step-by-step visualization of Nonlinear conjugate gradient method" >}}
 
 Starting from an initial guess $\mathbf{x}_0$, set the initial steepest-descent direction $\mathbf{s}_0 = \Delta \mathbf{x}_0 = -\nabla f(\mathbf{x}_0)$. At each iteration $k \ge 0$:
 

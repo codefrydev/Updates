@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Stupid sort](../../algorithms/gifs/stupid-sort.gif)
+{{< algo-sim algo="stupid-sort" family="sorting" gif="../../algorithms/gifs/stupid-sort.gif" alt="Step-by-step visualization of Stupid sort" >}}
 
 Two variants exist:
 1. **Randomized Bogosort:** While the array is not sorted, apply a uniformly random permutation (such as the Fisher–Yates shuffle) and check whether the array is in non-decreasing order.

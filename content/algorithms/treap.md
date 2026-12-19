@@ -20,7 +20,7 @@ Because inserting nodes in decreasing order of random priority yields the exact 
 
 ## Operations
 
-![Step-by-step visualization of Treap](../../algorithms/gifs/treap.gif)
+{{< algo-sim algo="treap" family="numerical" gif="../../algorithms/gifs/treap.gif" alt="Step-by-step visualization of Treap" >}}
 
 ### Search, Insert, and Delete
 - **Search**: Standard BST search ignoring priorities.

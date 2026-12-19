@@ -15,7 +15,7 @@ A **dictionary coder** (or **substitution coder**) is a lossless data compressio
 
 ## Dictionary Strategies
 
-![Step-by-step visualization of Dictionary coder](../../algorithms/gifs/dictionary-coder.gif)
+{{< algo-sim algo="dictionary-coder" family="compression" gif="../../algorithms/gifs/dictionary-coder.gif" alt="Step-by-step visualization of Dictionary coder" >}}
 
 ### 1. Static Dictionaries
 The dictionary is constructed *before* compression begins and remains fixed during coding:

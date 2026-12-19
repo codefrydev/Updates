@@ -15,7 +15,7 @@ cover:
 
 ## Definitions and Properties
 
-![Step-by-step visualization of Universal hashing](../../algorithms/gifs/universal-hashing.gif)
+{{< algo-sim algo="universal-hashing" family="numerical" gif="../../algorithms/gifs/universal-hashing.gif" alt="Step-by-step visualization of Universal hashing" >}}
 
 A family $\mathcal{H} = \{h : U \to [m]\}$ is **universal** if for every pair of distinct keys $x, y \in U$ ($x \neq y$), the probability of a collision when $h$ is drawn uniformly at random from $\mathcal{H}$ is at most $1/m$:
 

@@ -15,7 +15,7 @@ The **Coppersmith–Winograd algorithm**, introduced by Don Coppersmith and Shmu
 
 ## Core Idea: Bilinear Tensor Rank and Laser Method
 
-![Step-by-step visualization of Coppersmith–Winograd algorithm](../../algorithms/gifs/coppersmith-winograd-algorithm.gif)
+{{< algo-sim algo="coppersmith-winograd-algorithm" family="numerical" gif="../../algorithms/gifs/coppersmith-winograd-algorithm.gif" alt="Step-by-step visualization of Coppersmith–Winograd algorithm" >}}
 
 Matrix multiplication of an $n \times n$ pair $(A, B)$ is a bilinear map whose algebraic complexity is governed by the **tensor rank** of the $n \times n \times n$ matrix multiplication tensor $\langle n, n, n \rangle$.
 

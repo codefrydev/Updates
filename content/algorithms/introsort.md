@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Introsort](../../algorithms/gifs/introsort.gif)
+{{< algo-sim algo="introsort" family="sorting" gif="../../algorithms/gifs/introsort.gif" alt="Step-by-step visualization of Introsort" >}}
 
 Introsort combines three algorithms, each handling the regime where it is strongest:
 

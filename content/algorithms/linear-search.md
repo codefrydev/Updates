@@ -15,7 +15,7 @@ cover:
 
 ## Variants
 
-![Step-by-step visualization of Linear search](../../algorithms/gifs/linear-search.gif)
+{{< algo-sim algo="linear-search" family="search" gif="../../algorithms/gifs/linear-search.gif" alt="Step-by-step visualization of Linear search" >}}
 
 1. **Standard linear search:** Checks both the loop bound ($i < n$) and the equality condition ($L[i] = T$) on every iteration.
 2. **Sentinel linear search:** Places $T$ at the end of a mutable buffer ($L[n] = T$) so the loop only checks $L[i] = T$. Once the loop exits, a single check ($i < n$) determines whether $T$ was found in the original data. This halves the number of comparisons per iteration.

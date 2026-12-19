@@ -1,0 +1,117 @@
+@namespace AlgoSimWasm.Components
+@implements IDisposable
+
+<div class="algosim-card">
+    <div class="algosim-header">
+        <div>
+            <div class="algosim-title">@Title &bull; Step @Current.StepNumber / @(Math.Max(0, _steps.Count - 1)): @Current.Title</div>
+            <div class="algosim-detail">@Current.Detail</div>
+        </div>
+        <div class="algosim-controls">
+            <button type="button" class="algosim-btn" @onclick="StepBack" disabled="@(_index <= 0)">&lsaquo; Back</button>
+            <button type="button" class="algosim-btn algosim-btn-primary" @onclick="TogglePlay">
+                @(_isPlaying ? "Pause" : (_index >= _steps.Count - 1 ? "Replay" : "Play"))
+            </button>
+            <button type="button" class="algosim-btn" @onclick="StepForward" disabled="@(_index >= _steps.Count - 1)">Next &rsaquo;</button>
+            <button type="button" class="algosim-btn" @onclick="Reset">Reset</button>
+        </div>
+    </div>
+
+    <div class="algosim-toolbar">
+        <label class="algosim-field">
+            Parameter N:
+            <input type="range" min="6" max="20" step="1" value="@_paramN" @oninput="OnParamChanged" />
+            <span>@_paramN</span>
+        </label>
+    </div>
+
+    <div class="algosim-panel algosim-bars-panel">
+        <div class="algosim-bars">
+            @{
+                double maxVal = Math.Max(1.0, Current.Bars.Max(b => b.Value));
+            }
+            @foreach (var (lbl, val, hl) in Current.Bars)
+            {
+                double pct = Math.Clamp(val * 100.0 / maxVal, 12, 100);
+                <div class="algosim-bar-col">
+                    <div class="algosim-bar @(hl ? "bar-sorted" : "bar-compare")" style="height: @(pct.ToString("0.#", CultureInfo.InvariantCulture))%">
+                        <span class="algosim-bar-val">@val</span>
+                    </div>
+                    <span class="algosim-bar-idx">@lbl</span>
+                </div>
+            }
+        </div>
+        <div class="algosim-stats">
+            @foreach (var (k, v) in Current.Info)
+            {
+                <span>@k: <strong>@v</strong></span>
+            }
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public string Algorithm { get; set; } = "fast-fourier-transform";
+    [Parameter] public string Title { get; set; } = "Numerical";
+
+    private int _paramN = 12;
+    private IReadOnlyList<NumericalStep> _steps = [];
+    private int _index;
+    private bool _isPlaying;
+    private PeriodicTimer? _timer;
+    private CancellationTokenSource? _cts;
+
+    private NumericalStep Current => _steps[_index];
+
+    protected override void OnInitialized() => Recompute();
+
+    private void Recompute()
+    {
+        StopPlayback();
+        _steps = NumericalEngine.Run(Algorithm, _paramN);
+        _index = 0;
+    }
+
+    private void OnParamChanged(ChangeEventArgs e)
+    {
+        if (int.TryParse(e.Value?.ToString(), out int v))
+        {
+            _paramN = v;
+            Recompute();
+        }
+    }
+
+    private void StepBack() { StopPlayback(); if (_index > 0) _index--; }
+    private void StepForward() { StopPlayback(); if (_index < _steps.Count - 1) _index++; }
+    private void Reset() { StopPlayback(); _index = 0; }
+
+    private async Task TogglePlay()
+    {
+        if (_isPlaying) { StopPlayback(); return; }
+        if (_index >= _steps.Count - 1) _index = 0;
+        _isPlaying = true;
+        _cts = new CancellationTokenSource();
+        _timer = new PeriodicTimer(TimeSpan.FromMilliseconds(850));
+        try
+        {
+            while (await _timer.WaitForNextTickAsync(_cts.Token))
+            {
+                if (_index < _steps.Count - 1) { _index++; StateHasChanged(); }
+                else { StopPlayback(); StateHasChanged(); break; }
+            }
+        }
+        catch (OperationCanceledException) { }
+    }
+
+    private void StopPlayback()
+    {
+        _isPlaying = false;
+        _cts?.Cancel();
+        _cts?.Dispose();
+        _cts = null;
+        _timer?.Dispose();
+        _timer = null;
+    }
+
+    public void Dispose() => StopPlayback();
+}

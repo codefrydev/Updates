@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Shadow paging](../../algorithms/gifs/shadow-paging.gif)
+{{< algo-sim algo="shadow-paging" family="numerical" gif="../../algorithms/gifs/shadow-paging.gif" alt="Step-by-step visualization of Shadow paging" >}}
 
 Storage is divided into fixed-size **pages** (typically $4\text{ KiB}$ to $64\text{ KiB}$). A **page table** maps each logical page ID to a physical block address on disk.
 

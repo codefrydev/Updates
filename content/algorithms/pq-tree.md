@@ -20,7 +20,7 @@ The **frontier** of a PQ tree is the sequence of leaves read from left to right.
 
 ## Notation and Example
 
-![Step-by-step visualization of PQ tree](../../algorithms/gifs/pq-tree.gif)
+{{< algo-sim algo="pq-tree" family="numerical" gif="../../algorithms/gifs/pq-tree.gif" alt="Step-by-step visualization of PQ tree" >}}
 
 In compact parenthesized notation, `( ... )` denotes a P-node and `[ ... ]` denotes a Q-node.
 

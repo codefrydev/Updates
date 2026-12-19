@@ -17,7 +17,7 @@ The name historically refers to two closely related 1948–1949 methods: Claude 
 
 ## How Fano's Algorithm Works
 
-![Step-by-step visualization of Shannon–Fano coding](../../algorithms/gifs/shannon-fano-coding.gif)
+{{< algo-sim algo="shannon-fano-coding" family="compression" gif="../../algorithms/gifs/shannon-fano-coding.gif" alt="Step-by-step visualization of Shannon–Fano coding" >}}
 
 Given a set of $n$ symbols with probabilities or frequency counts:
 

@@ -15,7 +15,7 @@ The **Lempel–Ziv–Markov chain algorithm** (**LZMA**) is a lossless data comp
 
 ## Architecture Overview
 
-![Step-by-step visualization of Lempel–Ziv–Markov chain algorithm](../../algorithms/gifs/lempel-ziv-markov-chain-algorithm.gif)
+{{< algo-sim algo="lempel-ziv-markov-chain-algorithm" family="compression" gif="../../algorithms/gifs/lempel-ziv-markov-chain-algorithm.gif" alt="Step-by-step visualization of Lempel–Ziv–Markov chain algorithm" >}}
 
 LZMA pairs two stages:
 

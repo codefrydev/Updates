@@ -23,7 +23,7 @@ The function has a unique global minimum at $(x, y) = (a, a^2)$, where $f(a, a^2
 
 ## Why It Is Hard to Optimize
 
-![Step-by-step visualization of Rosenbrock function](../../algorithms/gifs/rosenbrock-function.gif)
+{{< algo-sim algo="rosenbrock-function" family="optimization" gif="../../algorithms/gifs/rosenbrock-function.gif" alt="Step-by-step visualization of Rosenbrock function" >}}
 
 The global minimum lies inside a long, narrow, parabolic valley along the curve $y = x^2$.
 - **Finding the valley** is easy because the walls $(y - x^2)^2$ are steep ($b = 100$).

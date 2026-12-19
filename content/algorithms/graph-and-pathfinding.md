@@ -15,7 +15,7 @@ Graph algorithms model networks, dependencies, routing, and resource allocation.
 
 ## Traversal & Pathfinding
 
-![Step-by-step visualization of Graph and Pathfinding Algorithms](../../algorithms/gifs/graph-and-pathfinding.gif)
+{{< algo-sim algo="graph-and-pathfinding" family="graph" gif="../../algorithms/gifs/graph-and-pathfinding.gif" alt="Step-by-step visualization of Graph and Pathfinding Algorithms" >}}
 
 - **Breadth-first search (BFS)**: Level-order traversal; finds shortest paths in unweighted graphs in `O(V + E)`.
 - **Depth-first search (DFS)**: Explores as deep as possible before backtracking; underpins cycle detection and topological sorting.

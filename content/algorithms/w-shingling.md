@@ -15,7 +15,7 @@ In natural language processing and information retrieval, a **$w$-shingling** of
 
 ## Example
 
-![Step-by-step visualization of W-shingling](../../algorithms/gifs/w-shingling.gif)
+{{< algo-sim algo="w-shingling" family="numerical" gif="../../algorithms/gifs/w-shingling.gif" alt="Step-by-step visualization of W-shingling" >}}
 
 Consider the tokenized document:
 

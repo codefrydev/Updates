@@ -17,7 +17,7 @@ Its counterpart is **external sorting**, where data resides on slower secondary 
 
 ## Why Memory Locality Matters
 
-![Step-by-step visualization of Internal sort](../../algorithms/gifs/internal-sort.gif)
+{{< algo-sim algo="internal-sort" family="sorting" gif="../../algorithms/gifs/internal-sort.gif" alt="Step-by-step visualization of Internal sort" >}}
 
 In an internal sort, any element can be accessed in $O(1)$ time (modulo CPU cache hierarchy). Algorithms that rely on frequent random-access swaps or non-sequential comparisons—such as Quicksort, Heapsort, and Insertion Sort—perform well in main memory.
 

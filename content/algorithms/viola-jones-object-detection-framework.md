@@ -15,7 +15,7 @@ The **Viola–Jones object detection framework** (2001) is a classical machine l
 
 ## Core Components
 
-![Step-by-step visualization of Viola–Jones object detection framework](../../algorithms/gifs/viola-jones-object-detection-framework.gif)
+{{< algo-sim algo="viola-jones-object-detection-framework" family="numerical" gif="../../algorithms/gifs/viola-jones-object-detection-framework.gif" alt="Step-by-step visualization of Viola–Jones object detection framework" >}}
 
 ### 1. Integral Image (Summed-Area Table)
 

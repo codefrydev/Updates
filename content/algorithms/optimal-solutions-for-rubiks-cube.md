@@ -15,7 +15,7 @@ Finding **optimal solutions for the Rubik's Cube** means computing the shortest 
 
 ## Turn Metrics and God's Number
 
-![Step-by-step visualization of Optimal solutions for Rubik's Cube](../../algorithms/gifs/optimal-solutions-for-rubiks-cube.gif)
+{{< algo-sim algo="optimal-solutions-for-rubiks-cube" family="optimization" gif="../../algorithms/gifs/optimal-solutions-for-rubiks-cube.gif" alt="Step-by-step visualization of Optimal solutions for Rubik's Cube" >}}
 
 In Singmaster notation, $U, D, L, R, F, B$ denote $90^\circ$ clockwise turns of the Up, Down, Left, Right, Front, and Back faces; `'` denotes a $90^\circ$ counterclockwise turn; and `2` denotes a $180^\circ$ half-turn.
 

@@ -17,7 +17,7 @@ In interactive applications such as Telnet or SSH, a single keystroke produces 1
 
 ## How the Algorithm Works
 
-![Step-by-step visualization of Nagle's algorithm](../../algorithms/gifs/nagles-algorithm.gif)
+{{< algo-sim algo="nagles-algorithm" family="numerical" gif="../../algorithms/gifs/nagles-algorithm.gif" alt="Step-by-step visualization of Nagle's algorithm" >}}
 
 Let $\text{MSS}$ be the connection's Maximum Segment Size and $W$ be the receiver's advertised window. Whenever new application data is queued for transmission:
 

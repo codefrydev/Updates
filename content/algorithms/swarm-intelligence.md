@@ -15,7 +15,7 @@ cover:
 
 ## Core Models and Metaheuristics
 
-![Step-by-step visualization of Swarm intelligence](../../algorithms/gifs/swarm-intelligence.gif)
+{{< algo-sim algo="swarm-intelligence" family="optimization" gif="../../algorithms/gifs/swarm-intelligence.gif" alt="Step-by-step visualization of Swarm intelligence" >}}
 
 ### Boids (Reynolds, 1987)
 A foundational simulation of flocking behavior where each agent steers according to three local rules within a neighborhood radius:

@@ -15,7 +15,7 @@ A **Markov algorithm** (or **normal algorithm**) is a deterministic string-rewri
 
 ## Formal Definition
 
-![Step-by-step visualization of Markov algorithm](../../algorithms/gifs/markov-algorithm.gif)
+{{< algo-sim algo="markov-algorithm" family="numerical" gif="../../algorithms/gifs/markov-algorithm.gif" alt="Step-by-step visualization of Markov algorithm" >}}
 
 A Markov algorithm is defined by a finite alphabet $\Sigma$ and an ordered list of $m$ substitution rules:
 

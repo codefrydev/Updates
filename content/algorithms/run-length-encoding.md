@@ -29,7 +29,7 @@ RLE excels on data with long contiguous runs (e.g., monochrome/palette bitmaps, 
 
 ## Avoiding Expansion on Non-Repeating Data
 
-![Step-by-step visualization of Run-length encoding](../../algorithms/gifs/run-length-encoding.gif)
+{{< algo-sim algo="run-length-encoding" family="compression" gif="../../algorithms/gifs/run-length-encoding.gif" alt="Step-by-step visualization of Run-length encoding" >}}
 
 Naive RLE doubles the size of inputs that have no runs (e.g., `ABCD` becomes `1A1B1C1D`). Practical binary formats—such as Apple's **PackBits** or TGA RLE—avoid this by tagging each packet with a 1-byte header $h$:
 - **Run packet ($h \ge 128$):** repeat the next single byte $(h - 128) + 3$ times (runs of length $3 \dots 130$).

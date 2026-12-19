@@ -15,7 +15,7 @@ The **Davis–Putnam–Logemann–Loveland (DPLL)** algorithm (1961) is a comple
 
 ## How It Works
 
-![Step-by-step visualization of DPLL algorithm](../../algorithms/gifs/dpll-algorithm.gif)
+{{< algo-sim algo="dpll-algorithm" family="numerical" gif="../../algorithms/gifs/dpll-algorithm.gif" alt="Step-by-step visualization of DPLL algorithm" >}}
 
 A naive backtracking solver picks an unassigned variable, tries `true`, and if that leads to a contradiction, backtracks and tries `false`. DPLL improves dramatically on naive backtracking by eagerly applying two simplification rules at every node of the search tree:
 

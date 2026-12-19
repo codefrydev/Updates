@@ -13,7 +13,7 @@ cover:
 
 **Depth-first search (DFS)** explores a graph or tree by following each branch as far as possible before backtracking.
 
-![Step-by-step visualization of Depth-First Search (DFS)](../../algorithms/gifs/depth-first-search.gif)
+{{< algo-sim algo="depth-first-search" family="graph" gif="../../algorithms/gifs/depth-first-search.gif" alt="Step-by-step visualization of Depth-First Search (DFS)" >}}
 
 ## Properties & Complexity
 

@@ -15,7 +15,7 @@ cover:
 
 ## Mathematical Idea
 
-![Step-by-step visualization of Golden-section search](../../algorithms/gifs/golden-section-search.gif)
+{{< algo-sim algo="golden-section-search" family="optimization" gif="../../algorithms/gifs/golden-section-search.gif" alt="Step-by-step visualization of Golden-section search" >}}
 
 Unlike root-finding (where two points of opposite sign bracket a zero), bracketing a minimum requires **three** points $a < c < b$ such that $f(c) \le f(a)$ and $f(c) \le f(b)$.
 

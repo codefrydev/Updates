@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Brotli](../../algorithms/gifs/brotli.gif)
+{{< algo-sim algo="brotli" family="compression" gif="../../algorithms/gifs/brotli.gif" alt="Step-by-step visualization of Brotli" >}}
 
 Brotli divides an input stream into **meta-blocks** (up to $16\text{ MiB}$ each) and compresses each block using several coordinated techniques:
 

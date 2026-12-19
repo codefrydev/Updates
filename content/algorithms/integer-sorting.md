@@ -15,7 +15,7 @@ cover:
 
 ## Practical Integer Sorting Algorithms
 
-![Step-by-step visualization of Integer sorting](../../algorithms/gifs/integer-sorting.gif)
+{{< algo-sim algo="integer-sorting" family="sorting" gif="../../algorithms/gifs/integer-sorting.gif" alt="Step-by-step visualization of Integer sorting" >}}
 
 ### 1. Counting Sort and Pigeonhole Sort
 When the key universe $K$ is small ($K = O(n)$), **counting sort** counts occurrences of each key in a frequency array of size $K$, computes prefix sums to determine starting output offsets, and places each element in its final position in a single stable pass.

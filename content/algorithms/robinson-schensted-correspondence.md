@@ -25,7 +25,7 @@ where $f^\lambda$ is the number of standard Young tableaux of shape $\lambda$.
 
 ## The Schensted Algorithm
 
-![Step-by-step visualization of Robinson–Schensted correspondence](../../algorithms/gifs/robinson-schensted-correspondence.gif)
+{{< algo-sim algo="robinson-schensted-correspondence" family="numerical" gif="../../algorithms/gifs/robinson-schensted-correspondence.gif" alt="Step-by-step visualization of Robinson–Schensted correspondence" >}}
 
 Given a permutation $\sigma = (\sigma_1, \sigma_2, \dots, \sigma_n)$ of $\{1, 2, \dots, n\}$, start with empty tableaux $P_0 = Q_0 = \varnothing$. For $i = 1, \dots, n$:
 

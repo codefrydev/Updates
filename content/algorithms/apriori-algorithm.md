@@ -15,7 +15,7 @@ The **Apriori algorithm**, introduced by Rakesh Agrawal and Ramakrishnan Srikant
 
 ## The Apriori Property (Downward Closure)
 
-![Step-by-step visualization of Apriori algorithm](../../algorithms/gifs/apriori-algorithm.gif)
+{{< algo-sim algo="apriori-algorithm" family="numerical" gif="../../algorithms/gifs/apriori-algorithm.gif" alt="Step-by-step visualization of Apriori algorithm" >}}
 
 Apriori relies on the **anti-monotonicity** (downward closure) of support:
 

@@ -15,7 +15,7 @@ A **quasi-Newton method** is an iterative algorithm for finding zeros of a vecto
 
 ## The Secant Equation and Update Schemes
 
-![Step-by-step visualization of Quasi-Newton method](../../algorithms/gifs/quasi-newton-method.gif)
+{{< algo-sim algo="quasi-newton-method" family="optimization" gif="../../algorithms/gifs/quasi-newton-method.gif" alt="Step-by-step visualization of Quasi-Newton method" >}}
 
 Given a quadratic model around $x_k$:
 

@@ -15,7 +15,7 @@ cover:
 
 ## Key Characteristics
 
-![Step-by-step visualization of ADX](../../algorithms/gifs/adx.gif)
+{{< algo-sim algo="adx" family="compression" gif="../../algorithms/gifs/adx.gif" alt="Step-by-step visualization of ADX" >}}
 
 - **Fixed-size 18-byte frames**: Each frame encodes **32** 16-bit PCM samples as 32 4-bit nibbles (16 bytes) plus a 2-byte scale factor (`~4.5:1` compression ratio).
 - **Predictor filter**: Uses a 2-tap second-order linear prediction filter derived from the cutoff frequency stored in the header.

@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Kosaraju's algorithm](../../algorithms/gifs/kosarajus-algorithm.gif)
+{{< algo-sim algo="kosarajus-algorithm" family="graph" gif="../../algorithms/gifs/kosarajus-algorithm.gif" alt="Step-by-step visualization of Kosaraju's algorithm" >}}
 
 The algorithm exploits the fact that the **transpose graph** $G^T$ (obtained by reversing the direction of every edge in $G$) has the exact same strongly connected components as $G$:
 

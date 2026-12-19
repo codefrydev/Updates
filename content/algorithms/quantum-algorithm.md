@@ -17,7 +17,7 @@ Quantum computers do not change *computability*—undecidable problems remain un
 
 ## Core Algorithmic Paradigms
 
-![Step-by-step visualization of Quantum algorithm](../../algorithms/gifs/quantum-algorithm.gif)
+{{< algo-sim algo="quantum-algorithm" family="numerical" gif="../../algorithms/gifs/quantum-algorithm.gif" alt="Step-by-step visualization of Quantum algorithm" >}}
 
 ### 1. Quantum Fourier Transform (QFT) and Phase Estimation
 

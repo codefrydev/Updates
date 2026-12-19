@@ -17,7 +17,7 @@ By transmitting and decoding the subimages in pass order ($1$ through $7$), a de
 
 ## The $8 \times 8$ Interlacing Pattern
 
-![Step-by-step visualization of Adam7 algorithm](../../algorithms/gifs/adam7-algorithm.gif)
+{{< algo-sim algo="adam7-algorithm" family="compression" gif="../../algorithms/gifs/adam7-algorithm.gif" alt="Step-by-step visualization of Adam7 algorithm" >}}
 
 Every pixel at coordinates $(x, y)$ belongs to pass $M[y \bmod 8][x \bmod 8]$, where $M$ is the $8 \times 8$ matrix:
 

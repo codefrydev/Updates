@@ -15,7 +15,7 @@ cover:
 
 ## Metropolis Acceptance Criterion
 
-![Step-by-step visualization of Simulated annealing](../../algorithms/gifs/simulated-annealing.gif)
+{{< algo-sim algo="simulated-annealing" family="optimization" gif="../../algorithms/gifs/simulated-annealing.gif" alt="Step-by-step visualization of Simulated annealing" >}}
 
 When moving from state $s$ with energy (cost) $E(s)$ to a neighbor $s'$ with cost $E(s')$, let $\Delta E = E(s') - E(s)$:
 

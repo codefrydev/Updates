@@ -17,7 +17,7 @@ Classic examples include merge sort, quicksort, binary search (often categorized
 
 ## How It Works
 
-![Step-by-step visualization of Divide-and-conquer algorithm](../../algorithms/gifs/divide-and-conquer-algorithm.gif)
+{{< algo-sim algo="divide-and-conquer-algorithm" family="numerical" gif="../../algorithms/gifs/divide-and-conquer-algorithm.gif" alt="Step-by-step visualization of Divide-and-conquer algorithm" >}}
 
 Every divide-and-conquer algorithm follows three steps:
 

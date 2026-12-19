@@ -17,7 +17,7 @@ A directed graph is itself **strongly connected** if it consists of a single SCC
 
 ## Condensation Graph
 
-![Step-by-step visualization of Strongly connected component](../../algorithms/gifs/strongly-connected-component.gif)
+{{< algo-sim algo="strongly-connected-component" family="graph" gif="../../algorithms/gifs/strongly-connected-component.gif" alt="Step-by-step visualization of Strongly connected component" >}}
 
 Contracting each SCC $C_i$ into a single super-vertex yields the **condensation graph** $G^{\text{SCC}}$, which is always a **directed acyclic graph (DAG)**. Any directed cycle in $G$ must lie entirely within a single SCC; conversely, $G$ is a DAG if and only if every SCC is trivial (a single vertex with no self-loop).
 

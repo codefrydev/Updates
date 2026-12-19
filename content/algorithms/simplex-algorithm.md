@@ -15,7 +15,7 @@ The **simplex algorithm** (or **simplex method**), developed by George Dantzig i
 
 ## Standard Form and Tableau
 
-![Step-by-step visualization of Simplex algorithm](../../algorithms/gifs/simplex-algorithm.gif)
+{{< algo-sim algo="simplex-algorithm" family="optimization" gif="../../algorithms/gifs/simplex-algorithm.gif" alt="Step-by-step visualization of Simplex algorithm" >}}
 
 Any linear program can be converted into standard form by shifting lower bounds, introducing non-negative **slack** (or **surplus**) variables for inequalities, and splitting unrestricted variables into $x = x^+ - x^-$ with $x^+, x^- \ge 0$:
 

@@ -15,7 +15,7 @@ The **A-law algorithm** is a standard companding algorithm defined in **ITU-T G.
 
 ## Encoding & Expansion Equations
 
-![Step-by-step visualization of A-law algorithm](../../algorithms/gifs/a-law-algorithm.gif)
+{{< algo-sim algo="a-law-algorithm" family="compression" gif="../../algorithms/gifs/a-law-algorithm.gif" alt="Step-by-step visualization of A-law algorithm" >}}
 
 For a normalized input signal $x \in [-1, 1]$ and compression parameter $A$ (standardized at $A = 87.6$):
 

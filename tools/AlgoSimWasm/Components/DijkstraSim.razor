@@ -1,0 +1,337 @@
+@namespace AlgoSimWasm.Components
+@implements IDisposable
+
+<div class="algosim-card">
+    <div class="algosim-header">
+        <div>
+            <div class="algosim-title">@Title &bull; Step @Current.StepNumber / @(Math.Max(0, _steps.Count - 1)): @Current.Title</div>
+            <div class="algosim-detail">@Current.Detail</div>
+        </div>
+        <div class="algosim-controls">
+            <button type="button" class="algosim-btn" @onclick="StepBack" disabled="@(_index <= 0)" title="Previous step">&lsaquo; Back</button>
+            <button type="button" class="algosim-btn algosim-btn-primary" @onclick="TogglePlay">
+                @(_isPlaying ? "Pause" : (_index >= _steps.Count - 1 ? "Replay" : "Play"))
+            </button>
+            <button type="button" class="algosim-btn" @onclick="StepForward" disabled="@(_index >= _steps.Count - 1)" title="Next step">Next &rsaquo;</button>
+            <button type="button" class="algosim-btn" @onclick="Reset">Reset</button>
+        </div>
+    </div>
+
+    <div class="algosim-toolbar">
+        <label class="algosim-field">
+            Source:
+            <select value="@_source" @onchange="OnSourceChanged">
+                @foreach (var n in _nodes)
+                {
+                    <option value="@n.Id">Node @n.Id</option>
+                }
+            </select>
+        </label>
+        <label class="algosim-field">
+            Target:
+            <select value="@_target" @onchange="OnTargetChanged">
+                @foreach (var n in _nodes)
+                {
+                    <option value="@n.Id">Node @n.Id</option>
+                }
+            </select>
+        </label>
+        <label class="algosim-field">
+            Speed:
+            <input type="range" min="300" max="1800" step="100" value="@_delayMs" @oninput="OnSpeedChanged" />
+            <span>@((1000.0 / _delayMs).ToString("0.0", CultureInfo.InvariantCulture))x</span>
+        </label>
+        <span class="algosim-hint">Tip: click any edge weight to +1 (cycles 1..9)</span>
+    </div>
+
+    <div class="algosim-grid-dijkstra">
+        <div class="algosim-panel">
+            <svg viewBox="0 0 600 410" class="algosim-svg">
+                <defs>
+                    <marker id="arrow-default" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+                    </marker>
+                    <marker id="arrow-relaxed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#F59E0B" />
+                    </marker>
+                    <marker id="arrow-rejected" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#F43F5E" />
+                    </marker>
+                    <marker id="arrow-path" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#10B981" />
+                    </marker>
+                </defs>
+
+                @for (int ei = 0; ei < _edges.Length; ei++)
+                {
+                    var edge = _edges[ei];
+                    int edgeIdx = ei;
+                    var from = _nodes[edge.From];
+                    var to = _nodes[edge.To];
+                    var (sx, sy, ex, ey, mx, my) = ComputeEdgeGeometry(from, to, edge.From, edge.To);
+                    var estate = GetEdgeState(edge);
+                    var (color, width, marker) = estate switch
+                    {
+                        GraphEdgeState.Path => ("#10B981", "4", "url(#arrow-path)"),
+                        GraphEdgeState.Relaxed => ("#F59E0B", "3.5", "url(#arrow-relaxed)"),
+                        GraphEdgeState.Rejected => ("#F43F5E", "3", "url(#arrow-rejected)"),
+                        _ => ("#475569", "2", "url(#arrow-default)")
+                    };
+
+                    <line x1="@Fmt(sx)" y1="@Fmt(sy)" x2="@Fmt(ex)" y2="@Fmt(ey)"
+                          stroke="@color" stroke-width="@width" marker-end="@marker" />
+
+                    <g class="algosim-clickable" @onclick="() => CycleEdgeWeight(edgeIdx)">
+                        <rect x="@Fmt(mx - 12)" y="@Fmt(my - 11)" width="24" height="22" rx="6"
+                              fill="@(estate == GraphEdgeState.Default ? "#0F172A" : color)"
+                              stroke="@color" stroke-width="1.3" />
+                        @SvgText(mx, my + 4, 12, "700", estate == GraphEdgeState.Default ? "#E2E8F0" : "#0F172A", edge.Weight.ToString())
+                    </g>
+                }
+
+                @foreach (var node in _nodes)
+                {
+                    var (fill, ring, textCol) = GetNodeColors(node.Id);
+                    string distText = Current.Dist.TryGetValue(node.Id, out int dVal) ? $"d={dVal}" : "d=INF";
+
+                    @if (node.Id == _source || node.Id == _target)
+                    {
+                        @SvgText(node.X, node.Y - 33, 10.5, "700", "#38BDF8", node.Id == _source ? "SRC" : "DST")
+                    }
+                    <circle cx="@Fmt(node.X)" cy="@Fmt(node.Y)" r="25" fill="@fill" stroke="@ring" stroke-width="2.5" />
+                    @SvgText(node.X, node.Y + 6, 18, "700", textCol, node.Id.ToString())
+                    <rect x="@Fmt(node.X - 24)" y="@Fmt(node.Y + 30)" width="48" height="18" rx="5" fill="#0F172A" stroke="@ring" stroke-width="1.2" />
+                    @SvgText(node.X, node.Y + 43, 11, "400", "#F8FAFC", distText)
+                }
+            </svg>
+        </div>
+
+        <div class="algosim-sidebar">
+            <div class="algosim-panel">
+                <div class="algosim-panel-title">PriorityQueue (node, dist)</div>
+                <div class="algosim-pq-list">
+                    @if (Current.QueueItems.Count == 0)
+                    {
+                        <span class="algosim-muted">(empty)</span>
+                    }
+                    else
+                    {
+                        @for (int i = 0; i < Current.QueueItems.Count; i++)
+                        {
+                            var q = Current.QueueItems[i];
+                            <span class="algosim-chip @(i == 0 ? "algosim-chip-top" : "")">(@q.Node, @q.Dist)</span>
+                        }
+                    }
+                </div>
+            </div>
+
+            <div class="algosim-panel">
+                <div class="algosim-panel-title">State Table (dist[] / prev[])</div>
+                <table class="algosim-table">
+                    <thead>
+                        <tr><th>Node</th><th>dist</th><th>prev</th><th>state</th></tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var node in _nodes)
+                        {
+                            bool hl = Current.HighlightedNodes.Contains(node.Id);
+                            string dStr = Current.Dist.TryGetValue(node.Id, out int d) ? d.ToString() : "INF";
+                            string pStr = Current.Prev.TryGetValue(node.Id, out int p) ? p.ToString() : "-";
+                            string sStr = Current.FinalPath.Contains(node.Id) ? "path"
+                                : Current.ActiveNode == node.Id ? "active"
+                                : Current.SettledNodes.Contains(node.Id) ? "settled"
+                                : Current.QueueItems.Any(q => q.Node == node.Id) ? "queued"
+                                : "unseen";
+
+                            <tr class="@(hl ? "algosim-row-hl" : "")">
+                                <td>@node.Id</td>
+                                <td>@dStr</td>
+                                <td>@pStr</td>
+                                <td class="algosim-state-@sStr">@sStr</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public string Algorithm { get; set; } = "dijkstras-algorithm";
+    [Parameter] public string Title { get; set; } = "Dijkstra's Algorithm";
+
+    private readonly GraphNode[] _nodes = DijkstraEngine.DefaultNodes;
+    private readonly GraphEdge[] _edges = [.. DijkstraEngine.DefaultEdges];
+    private IReadOnlyList<DijkstraStep> _steps = [];
+    private int _source = 0;
+    private int _target = 5;
+    private int _index;
+    private int _delayMs = 900;
+    private bool _isPlaying;
+    private PeriodicTimer? _timer;
+    private CancellationTokenSource? _cts;
+
+    private DijkstraStep Current => _steps[_index];
+
+    protected override void OnInitialized()
+    {
+        Recompute();
+    }
+
+    private void Recompute()
+    {
+        StopPlayback();
+        _steps = GraphFamilyEngine.Run(Algorithm, _nodes, _edges, _source, _target);
+        _index = 0;
+    }
+
+    private void CycleEdgeWeight(int edgeIdx)
+    {
+        var e = _edges[edgeIdx];
+        int nextW = (e.Weight % 9) + 1;
+        _edges[edgeIdx] = e with { Weight = nextW };
+        Recompute();
+    }
+
+    private void OnSourceChanged(ChangeEventArgs e)
+    {
+        if (int.TryParse(e.Value?.ToString(), out int s))
+        {
+            _source = s;
+            Recompute();
+        }
+    }
+
+    private void OnTargetChanged(ChangeEventArgs e)
+    {
+        if (int.TryParse(e.Value?.ToString(), out int t))
+        {
+            _target = t;
+            Recompute();
+        }
+    }
+
+    private void OnSpeedChanged(ChangeEventArgs e)
+    {
+        if (int.TryParse(e.Value?.ToString(), out int ms))
+            _delayMs = Math.Clamp(ms, 300, 1800);
+    }
+
+    private void StepBack()
+    {
+        StopPlayback();
+        if (_index > 0) _index--;
+    }
+
+    private void StepForward()
+    {
+        StopPlayback();
+        if (_index < _steps.Count - 1) _index++;
+    }
+
+    private void Reset()
+    {
+        StopPlayback();
+        _index = 0;
+    }
+
+    private async Task TogglePlay()
+    {
+        if (_isPlaying)
+        {
+            StopPlayback();
+            return;
+        }
+
+        if (_index >= _steps.Count - 1)
+            _index = 0;
+
+        _isPlaying = true;
+        _cts = new CancellationTokenSource();
+        var token = _cts.Token;
+        _timer = new PeriodicTimer(TimeSpan.FromMilliseconds(_delayMs));
+
+        try
+        {
+            while (await _timer.WaitForNextTickAsync(token))
+            {
+                if (_index < _steps.Count - 1)
+                {
+                    _index++;
+                    StateHasChanged();
+                }
+                else
+                {
+                    StopPlayback();
+                    StateHasChanged();
+                    break;
+                }
+            }
+        }
+        catch (OperationCanceledException) { }
+    }
+
+    private void StopPlayback()
+    {
+        _isPlaying = false;
+        _cts?.Cancel();
+        _cts?.Dispose();
+        _cts = null;
+        _timer?.Dispose();
+        _timer = null;
+    }
+
+    private GraphEdgeState GetEdgeState(GraphEdge edge)
+    {
+        for (int i = 0; i + 1 < Current.FinalPath.Count; i++)
+        {
+            if (Current.FinalPath[i] == edge.From && Current.FinalPath[i + 1] == edge.To)
+                return GraphEdgeState.Path;
+        }
+        if (Current.ActiveEdge == (edge.From, edge.To))
+            return Current.ActiveEdgeState;
+        return GraphEdgeState.Default;
+    }
+
+    private (string Fill, string Ring, string Text) GetNodeColors(int id)
+    {
+        if (Current.FinalPath.Contains(id))
+            return ("#10B981", "#6EE7B7", "#0F172A");
+        if (Current.ActiveNode == id)
+            return ("#38BDF8", "#E0F2FE", "#0F172A");
+        if (Current.SettledNodes.Contains(id))
+            return ("#065F46", "#10B981", "#F8FAFC");
+        if (Current.QueueItems.Any(q => q.Node == id))
+            return ("#78350F", "#F59E0B", "#F8FAFC");
+        return ("#334155", "#64748B", "#F8FAFC");
+    }
+
+    private static (double Sx, double Sy, double Ex, double Ey, double Mx, double My) ComputeEdgeGeometry(
+        GraphNode from, GraphNode to, int fromId, int toId)
+    {
+        const double r = 25.0;
+        double dx = to.X - from.X;
+        double dy = to.Y - from.Y;
+        double len = Math.Sqrt(dx * dx + dy * dy);
+        double ux = dx / len;
+        double uy = dy / len;
+
+        double sx = from.X + ux * (r + 2);
+        double sy = from.Y + uy * (r + 2);
+        double ex = to.X - ux * (r + 6);
+        double ey = to.Y - uy * (r + 6);
+
+        double t = (fromId, toId) is (1, 4) or (2, 3) ? 0.32 : 0.50;
+        double mx = sx + (ex - sx) * t;
+        double my = sy + (ey - sy) * t;
+        return (sx, sy, ex, ey, mx, my);
+    }
+
+    private static string Fmt(double v) => v.ToString("0.##", CultureInfo.InvariantCulture);
+
+    private static MarkupString SvgText(double x, double y, double size, string weight, string fill, string text) =>
+        new($"<text x=\"{Fmt(x)}\" y=\"{Fmt(y)}\" text-anchor=\"middle\" font-size=\"{Fmt(size)}\" font-weight=\"{weight}\" fill=\"{fill}\">{System.Net.WebUtility.HtmlEncode(text)}</text>");
+
+    public void Dispose() => StopPlayback();
+}

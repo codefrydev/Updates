@@ -15,7 +15,7 @@ cover:
 
 ## Definition
 
-![Step-by-step visualization of Matrix multiplication](../../algorithms/gifs/matrix-multiplication.gif)
+{{< algo-sim algo="matrix-multiplication" family="numerical" gif="../../algorithms/gifs/matrix-multiplication.gif" alt="Step-by-step visualization of Matrix multiplication" >}}
 
 Each entry $C_{ij}$ is the dot product of the $i$-th row of $A$ and the $j$-th column of $B$:
 

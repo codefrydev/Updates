@@ -17,7 +17,7 @@ Unlike **backtracking** or **branch and bound**, which discard entire subspaces 
 
 ## Abstract Structure
 
-![Step-by-step visualization of Brute-force search](../../algorithms/gifs/brute-force-search.gif)
+{{< algo-sim algo="brute-force-search" family="optimization" gif="../../algorithms/gifs/brute-force-search.gif" alt="Step-by-step visualization of Brute-force search" >}}
 
 Any brute-force search over an instance $P$ can be expressed using four domain-specific operations and a sentinel $\Lambda$ indicating exhaustion:
 

@@ -17,7 +17,7 @@ Lossless compression works because real-world data exhibits statistical redundan
 
 ## Theoretical Limits
 
-![Step-by-step visualization of Lossless compression](../../algorithms/gifs/lossless-compression.gif)
+{{< algo-sim algo="lossless-compression" family="compression" gif="../../algorithms/gifs/lossless-compression.gif" alt="Step-by-step visualization of Lossless compression" >}}
 
 ### Shannon's Source Coding Theorem
 

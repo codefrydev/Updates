@@ -15,7 +15,7 @@ cover:
 
 ## Algebraic Foundation
 
-![Step-by-step visualization of Berlekamp's algorithm](../../algorithms/gifs/berlekamps-algorithm.gif)
+{{< algo-sim algo="berlekamps-algorithm" family="numerical" gif="../../algorithms/gifs/berlekamps-algorithm.gif" alt="Step-by-step visualization of Berlekamp's algorithm" >}}
 
 Let $R = \mathbb{F}_q[x] / \langle f(x) \rangle$ be the quotient ring modulo $f(x)$. If $f(x) = f_1(x) f_2(x) \cdots f_r(x)$ is the factorization into distinct monic irreducible polynomials, the Chinese Remainder Theorem gives a ring isomorphism:
 

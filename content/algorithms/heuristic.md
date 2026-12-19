@@ -15,7 +15,7 @@ A **heuristic** in computer science and mathematical optimization is a practical
 
 ## Categories of Heuristics
 
-![Step-by-step visualization of Heuristic](../../algorithms/gifs/heuristic.gif)
+{{< algo-sim algo="heuristic" family="optimization" gif="../../algorithms/gifs/heuristic.gif" alt="Step-by-step visualization of Heuristic" >}}
 
 ### 1. Informed Search Heuristics ($h(n)$)
 In graph search algorithms like **A\*** and **Greedy Best-First Search**, a heuristic function $h(n)$ estimates the remaining cost from state $n$ to a goal state. Nodes are prioritized by:

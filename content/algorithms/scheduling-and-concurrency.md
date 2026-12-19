@@ -15,7 +15,7 @@ Systems algorithms coordinate shared CPUs, network links, concurrent threads, an
 
 ## CPU & Job Scheduling
 
-![Step-by-step visualization of Scheduling, Networking, Concurrency, and Storage Algorithms](../../algorithms/gifs/scheduling-and-concurrency.gif)
+{{< algo-sim algo="scheduling-and-concurrency" family="numerical" gif="../../algorithms/gifs/scheduling-and-concurrency.gif" alt="Step-by-step visualization of Scheduling, Networking, Concurrency, and Storage Algorithms" >}}
 
 - **Round-robin scheduling**: Assigns fixed time slices (quanta) to runnable tasks in circular order, ensuring fairness and bounded response time.
 - **Shortest job next (SJN)**: Non-preemptive scheduling prioritizing the task with the smallest execution time, minimizing average waiting time.

@@ -15,7 +15,7 @@ cover:
 
 ## Key Enhancements Over DEFLATE
 
-![Step-by-step visualization of LZX](../../algorithms/gifs/lzx.gif)
+{{< algo-sim algo="lzx" family="compression" gif="../../algorithms/gifs/lzx.gif" alt="Step-by-step visualization of LZX" >}}
 
 While DEFLATE is limited to a $32\text{ KiB}$ sliding window and encodes every match distance independently, LZX improves compression ratio on both general data and executable binaries through four mechanisms:
 

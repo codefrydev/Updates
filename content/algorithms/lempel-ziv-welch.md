@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Lempel–Ziv–Welch](../../algorithms/gifs/lempel-ziv-welch.gif)
+{{< algo-sim algo="lempel-ziv-welch" family="compression" gif="../../algorithms/gifs/lempel-ziv-welch.gif" alt="Step-by-step visualization of Lempel–Ziv–Welch" >}}
 
 ### Encoding
 

@@ -15,7 +15,7 @@ The **Expectation–Maximization (EM) algorithm** (Dempster, Laird, Rubin, 1977)
 
 ## Two-Step Iteration
 
-![Step-by-step visualization of Expectation–maximization algorithm](../../algorithms/gifs/expectation-maximization-algorithm.gif)
+{{< algo-sim algo="expectation-maximization-algorithm" family="numerical" gif="../../algorithms/gifs/expectation-maximization-algorithm.gif" alt="Step-by-step visualization of Expectation–maximization algorithm" >}}
 
 Starting from initial parameters $\boldsymbol{\theta}^{(0)}$, EM alternates until log-likelihood converges:
 

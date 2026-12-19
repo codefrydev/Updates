@@ -19,7 +19,7 @@ $$\operatorname{dist}(u, v) = \operatorname{depth}(u) + \operatorname{depth}(v) 
 
 ## Algorithmic Approaches
 
-![Step-by-step visualization of Lowest common ancestor](../../algorithms/gifs/lowest-common-ancestor.gif)
+{{< algo-sim algo="lowest-common-ancestor" family="graph" gif="../../algorithms/gifs/lowest-common-ancestor.gif" alt="Step-by-step visualization of Lowest common ancestor" >}}
 
 | Method | Preprocessing | Query Time | Space | Notes |
 | :--- | :--- | :--- | :--- | :--- |

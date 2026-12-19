@@ -15,7 +15,7 @@ cover:
 
 ## Numeric Delta Encoding
 
-![Step-by-step visualization of Delta encoding](../../algorithms/gifs/delta-encoding.gif)
+{{< algo-sim algo="delta-encoding" family="compression" gif="../../algorithms/gifs/delta-encoding.gif" alt="Step-by-step visualization of Delta encoding" >}}
 
 Given a sequence $x_0, x_1, \dots, x_{n-1}$, the first-order delta sequence is:
 

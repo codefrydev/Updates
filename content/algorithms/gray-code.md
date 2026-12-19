@@ -15,7 +15,7 @@ A **Gray code**—most commonly the **binary-reflected Gray code (BRGC)** patent
 
 ## Why Gray Code Matters
 
-![Step-by-step visualization of Gray code](../../algorithms/gifs/gray-code.gif)
+{{< algo-sim algo="gray-code" family="compression" gif="../../algorithms/gifs/gray-code.gif" alt="Step-by-step visualization of Gray code" >}}
 
 In standard weighted binary, incrementing from `011` ($3$) to `100` ($4$) flips three bits simultaneously. In physical hardware (rotary encoders, mechanical switches, or multi-bit signals crossing asynchronous clock domains), bits rarely transition at the exact same instant. A skewed read during `011` $\to$ `100` can transiently produce any value (`001`, `101`, `111`, etc.), causing catastrophic position or state errors.
 

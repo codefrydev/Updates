@@ -15,7 +15,7 @@ An **identification key** (or *taxonomic key*) is a structured decision procedur
 
 ## Single-Access vs. Multi-Access Keys
 
-![Step-by-step visualization of Identification key](../../algorithms/gifs/identification-key.gif)
+{{< algo-sim algo="identification-key" family="numerical" gif="../../algorithms/gifs/identification-key.gif" alt="Step-by-step visualization of Identification key" >}}
 
 | Key Type | Structure | Query Order | Worst-Case Steps |
 | :--- | :--- | :--- | :--- |

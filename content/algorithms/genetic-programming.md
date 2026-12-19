@@ -15,7 +15,7 @@ cover:
 
 ## Program Representation
 
-![Step-by-step visualization of Genetic programming](../../algorithms/gifs/genetic-programming.gif)
+{{< algo-sim algo="genetic-programming" family="optimization" gif="../../algorithms/gifs/genetic-programming.gif" alt="Step-by-step visualization of Genetic programming" >}}
 
 In **tree-based GP** (popularized by John Koza):
 - **Internal nodes** are drawn from a **function set** $\mathcal{F}$ (e.g., $\{+, -, \times, \div, \sin, \text{if}\}$), each with a fixed arity.

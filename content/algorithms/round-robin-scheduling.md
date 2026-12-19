@@ -17,7 +17,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Round-robin scheduling](../../algorithms/gifs/round-robin-scheduling.gif)
+{{< algo-sim algo="round-robin-scheduling" family="numerical" gif="../../algorithms/gifs/round-robin-scheduling.gif" alt="Step-by-step visualization of Round-robin scheduling" >}}
 
 1. Maintain a FIFO **ready queue** of runnable processes.
 2. Dequeue the front process $P$ and run it for at most $q$ time units.

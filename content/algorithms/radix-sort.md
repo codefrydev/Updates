@@ -15,7 +15,7 @@ cover:
 
 ## LSD vs. MSD Radix Sort
 
-![Step-by-step visualization of Radix sort](../../algorithms/gifs/radix-sort.gif)
+{{< algo-sim algo="radix-sort" family="sorting" gif="../../algorithms/gifs/radix-sort.gif" alt="Step-by-step visualization of Radix sort" >}}
 
 Radix sort can process digits in two directions:
 

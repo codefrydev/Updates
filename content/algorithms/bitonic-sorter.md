@@ -19,7 +19,7 @@ A sequence $x_0, x_1, \dots, x_{n-1}$ is **bitonic** if it is either:
 
 ## How It Works
 
-![Step-by-step visualization of Bitonic sorter](../../algorithms/gifs/bitonic-sorter.gif)
+{{< algo-sim algo="bitonic-sorter" family="sorting" gif="../../algorithms/gifs/bitonic-sorter.gif" alt="Step-by-step visualization of Bitonic sorter" >}}
 
 The standard formulation assumes the input length is a power of two, $n = 2^k$ (arbitrary lengths can be padded with sentinel values or handled via generalized half-cleaner splits).
 

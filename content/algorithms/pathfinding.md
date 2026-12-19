@@ -15,7 +15,7 @@ Pathfinding is the problem of finding a valid—and usually minimum-cost—route
 
 ## Core Algorithms
 
-![Step-by-step visualization of Pathfinding](../../algorithms/gifs/pathfinding.gif)
+{{< algo-sim algo="pathfinding" family="graph" gif="../../algorithms/gifs/pathfinding.gif" alt="Step-by-step visualization of Pathfinding" >}}
 
 Different pathfinding algorithms trade off optimality, preprocessing cost, and support for negative weights or dynamic graphs:
 

@@ -17,7 +17,7 @@ Because it does not compare elements against each other, counting sort bypasses 
 
 ## How Counting Sort Works
 
-![Step-by-step visualization of Counting Sort](../../algorithms/gifs/counting-sort.gif)
+{{< algo-sim algo="counting-sort" family="sorting" gif="../../algorithms/gifs/counting-sort.gif" alt="Step-by-step visualization of Counting Sort" >}}
 
 1. **Count Frequencies:** Allocate an integer array `count` of length $k + 1$ initialized to $0$. Scan the input and increment `count[key(item)]` for each item.
 2. **Prefix Sums:** Replace each entry with its cumulative sum:

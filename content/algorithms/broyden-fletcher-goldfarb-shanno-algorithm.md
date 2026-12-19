@@ -19,7 +19,7 @@ where $f : \mathbb{R}^n \to \mathbb{R}$ is a continuously differentiable scalar 
 
 ## Mathematical Formulation
 
-![Step-by-step visualization of Broyden–Fletcher–Goldfarb–Shanno algorithm](../../algorithms/gifs/broyden-fletcher-goldfarb-shanno-algorithm.gif)
+{{< algo-sim algo="broyden-fletcher-goldfarb-shanno-algorithm" family="optimization" gif="../../algorithms/gifs/broyden-fletcher-goldfarb-shanno-algorithm.gif" alt="Step-by-step visualization of Broyden–Fletcher–Goldfarb–Shanno algorithm" >}}
 
 At iteration $k$, given the current point $\mathbf{x}_k$, gradient $\mathbf{g}_k = \nabla f(\mathbf{x}_k)$, and inverse Hessian approximation $H_k$ (typically initialized to $H_0 = I$):
 

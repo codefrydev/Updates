@@ -15,7 +15,7 @@ cover:
 
 ## Stream and Frame Structure
 
-![Step-by-step visualization of FLAC](../../algorithms/gifs/flac.gif)
+{{< algo-sim algo="flac" family="compression" gif="../../algorithms/gifs/flac.gif" alt="Step-by-step visualization of FLAC" >}}
 
 A FLAC bitstream begins with the 4-byte magic signature `fLaC`, followed by metadata blocks (`STREAMINFO`, seek tables, Vorbis comments, cover art) and a sequence of independently decodable **frames**:
 

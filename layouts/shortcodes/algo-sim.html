@@ -1,0 +1,18 @@
+{{- $algo := .Get "algo" -}}
+{{- $family := .Get "family" | default "numerical" -}}
+{{- $title := .Get "title" | default $.Page.Title -}}
+{{- $gif := .Get "gif" -}}
+{{- $alt := .Get "alt" | default (printf "Step-by-step visualization of %s" $title) -}}
+{{- $base := "algo-sim/" | relURL -}}
+<div class="algosim-facade" data-algosim-wrap data-algo="{{ $algo }}" data-family="{{ $family }}" data-title="{{ $title }}" data-base="{{ $base }}" data-mode="gif" style="margin:1rem 0;">
+  <div data-algosim-gif>
+    <img src="{{ $gif }}" alt="{{ $alt }}" loading="lazy" decoding="async" width="900" height="500" style="width:100%;height:auto;border-radius:10px;display:block;" />
+  </div>
+  <div data-algosim-sim hidden></div>
+  <div style="display:flex;justify-content:flex-end;margin-top:0.5rem;">
+    <button type="button" data-algosim-btn style="background:#0284c7;color:#f8fafc;border:1px solid #38bdf8;border-radius:6px;padding:6px 12px;font-size:0.84rem;font-weight:600;cursor:pointer;">
+      Interactive
+    </button>
+  </div>
+</div>
+<script defer src="{{ "js/algo-sim-loader.js" | relURL }}"></script>

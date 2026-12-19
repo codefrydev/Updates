@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Binary Search](../../algorithms/gifs/binary-search-algorithm.gif)
+{{< algo-sim algo="binary-search-algorithm" family="search" gif="../../algorithms/gifs/binary-search-algorithm.gif" alt="Step-by-step visualization of Binary Search" >}}
 
 Given a sorted array $A[0 \dots n-1]$ and target $T$:
 

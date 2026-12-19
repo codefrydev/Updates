@@ -13,7 +13,7 @@ cover:
 
 **Selection sort** divides the array into a sorted prefix and an unsorted suffix, repeatedly selecting the minimum element from the unsorted suffix and swapping it into place.
 
-![Step-by-step visualization of Selection Sort](../../algorithms/gifs/selection-sort.gif)
+{{< algo-sim algo="selection-sort" family="sorting" gif="../../algorithms/gifs/selection-sort.gif" alt="Step-by-step visualization of Selection Sort" >}}
 
 ## Complexity
 

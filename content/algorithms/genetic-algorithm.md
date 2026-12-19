@@ -15,7 +15,7 @@ A **genetic algorithm (GA)** is a population-based metaheuristic inspired by nat
 
 ## Core Loop
 
-![Step-by-step visualization of Genetic algorithm](../../algorithms/gifs/genetic-algorithm.gif)
+{{< algo-sim algo="genetic-algorithm" family="optimization" gif="../../algorithms/gifs/genetic-algorithm.gif" alt="Step-by-step visualization of Genetic algorithm" >}}
 
 1. **Initialization**: Generate a random population of candidate chromosomes.
 2. **Evaluation**: Score each individual with a fitness function $f(x)$.

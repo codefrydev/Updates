@@ -15,7 +15,7 @@ cover:
 
 ## Logarithmic Barrier and the Central Path
 
-![Step-by-step visualization of Interior-point method](../../algorithms/gifs/interior-point-method.gif)
+{{< algo-sim algo="interior-point-method" family="optimization" gif="../../algorithms/gifs/interior-point-method.gif" alt="Step-by-step visualization of Interior-point method" >}}
 
 Consider a linear program in inequality form:
 

@@ -15,7 +15,7 @@ cover:
 
 ## How DEFLATE Works
 
-![Step-by-step visualization of DEFLATE](../../algorithms/gifs/deflate.gif)
+{{< algo-sim algo="deflate" family="compression" gif="../../algorithms/gifs/deflate.gif" alt="Step-by-step visualization of DEFLATE" >}}
 
 DEFLATE processes an input byte stream as a sequence of independent or linked **blocks**. Bitstreams are packed in little-endian bit order (least significant bit first within each byte).
 

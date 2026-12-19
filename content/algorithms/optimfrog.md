@@ -15,7 +15,7 @@ cover:
 
 ## Codec Modes
 
-![Step-by-step visualization of OptimFROG](../../algorithms/gifs/optimfrog.gif)
+{{< algo-sim algo="optimfrog" family="compression" gif="../../algorithms/gifs/optimfrog.gif" alt="Step-by-step visualization of OptimFROG" >}}
 
 OptimFROG provides three compression modes:
 

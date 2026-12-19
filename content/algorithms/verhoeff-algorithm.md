@@ -15,7 +15,7 @@ The **Verhoeff algorithm**, published by Jacobus Verhoeff in 1969, is a decimal 
 
 ## Mathematical Foundation
 
-![Step-by-step visualization of Verhoeff algorithm](../../algorithms/gifs/verhoeff-algorithm.gif)
+{{< algo-sim algo="verhoeff-algorithm" family="numerical" gif="../../algorithms/gifs/verhoeff-algorithm.gif" alt="Step-by-step visualization of Verhoeff algorithm" >}}
 
 The algorithm maps the decimal digits $\{0, \dots, 9\}$ to the 10 elements of $D_5$ (the symmetry group of a regular pentagon) and uses three precomputed lookup tables:
 

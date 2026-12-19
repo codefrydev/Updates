@@ -1,0 +1,139 @@
+@namespace AlgoSimWasm.Components
+@implements IDisposable
+
+<div class="algosim-card">
+    <div class="algosim-header">
+        <div>
+            <div class="algosim-title">@Title &bull; Step @Current.StepNumber / @(Math.Max(0, _steps.Count - 1)): @Current.Title</div>
+            <div class="algosim-detail">@Current.Detail</div>
+        </div>
+        <div class="algosim-controls">
+            <button type="button" class="algosim-btn" @onclick="StepBack" disabled="@(_index <= 0)">&lsaquo; Back</button>
+            <button type="button" class="algosim-btn algosim-btn-primary" @onclick="TogglePlay">
+                @(_isPlaying ? "Pause" : (_index >= _steps.Count - 1 ? "Replay" : "Play"))
+            </button>
+            <button type="button" class="algosim-btn" @onclick="StepForward" disabled="@(_index >= _steps.Count - 1)">Next &rsaquo;</button>
+            <button type="button" class="algosim-btn" @onclick="Reset">Reset</button>
+        </div>
+    </div>
+
+    <div class="algosim-toolbar">
+        <label class="algosim-field">
+            Input Text:
+            <input type="text" class="algosim-input-wide" value="@_text" @onchange="OnTextChanged" maxlength="24" />
+        </label>
+        <span class="algosim-hint">Try typing e.g. AAABBBCC or BANANA</span>
+    </div>
+
+    <div class="algosim-panel">
+        <div class="algosim-panel-title">Input Stream</div>
+        <div class="algosim-cells">
+            @for (int i = 0; i < Current.InputText.Length; i++)
+            {
+                string cls = i == Current.Cursor ? "cell-mid" : (i < Current.Cursor ? "cell-found" : "cell-range");
+                <div class="algosim-cell @cls" style="width:36px;height:36px;font-size:0.88rem;">@Current.InputText[i]</div>
+            }
+        </div>
+    </div>
+
+    <div class="algosim-grid-dijkstra">
+        <div class="algosim-panel">
+            <div class="algosim-panel-title">Dictionary / Code Table</div>
+            <table class="algosim-table">
+                <tbody>
+                    @foreach (var (k, v) in Current.TableRows)
+                    {
+                        <tr><td class="algosim-muted">@k</td><td>@v</td></tr>
+                    }
+                    @if (Current.TableRows.Count == 0)
+                    {
+                        <tr><td class="algosim-muted">(building...)</td></tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+        <div class="algosim-panel">
+            <div class="algosim-panel-title">Emitted Tokens / Bits</div>
+            <div class="algosim-pq-list">
+                @if (Current.OutputTokens.Count == 0)
+                {
+                    <span class="algosim-muted">(none yet)</span>
+                }
+                else
+                {
+                    @foreach (var tok in Current.OutputTokens)
+                    {
+                        <span class="algosim-chip">@tok</span>
+                    }
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public string Algorithm { get; set; } = "huffman-coding";
+    [Parameter] public string Title { get; set; } = "Compression";
+
+    private string _text = "ABRACADABRA";
+    private IReadOnlyList<CompressionStep> _steps = [];
+    private int _index;
+    private bool _isPlaying;
+    private PeriodicTimer? _timer;
+    private CancellationTokenSource? _cts;
+
+    private CompressionStep Current => _steps[_index];
+
+    protected override void OnInitialized() => Recompute();
+
+    private void Recompute()
+    {
+        StopPlayback();
+        _steps = CompressionEngine.Run(Algorithm, _text);
+        _index = 0;
+    }
+
+    private void OnTextChanged(ChangeEventArgs e)
+    {
+        var val = (e.Value?.ToString() ?? string.Empty).Trim();
+        if (val.Length >= 2)
+        {
+            _text = val;
+            Recompute();
+        }
+    }
+
+    private void StepBack() { StopPlayback(); if (_index > 0) _index--; }
+    private void StepForward() { StopPlayback(); if (_index < _steps.Count - 1) _index++; }
+    private void Reset() { StopPlayback(); _index = 0; }
+
+    private async Task TogglePlay()
+    {
+        if (_isPlaying) { StopPlayback(); return; }
+        if (_index >= _steps.Count - 1) _index = 0;
+        _isPlaying = true;
+        _cts = new CancellationTokenSource();
+        _timer = new PeriodicTimer(TimeSpan.FromMilliseconds(900));
+        try
+        {
+            while (await _timer.WaitForNextTickAsync(_cts.Token))
+            {
+                if (_index < _steps.Count - 1) { _index++; StateHasChanged(); }
+                else { StopPlayback(); StateHasChanged(); break; }
+            }
+        }
+        catch (OperationCanceledException) { }
+    }
+
+    private void StopPlayback()
+    {
+        _isPlaying = false;
+        _cts?.Cancel();
+        _cts?.Dispose();
+        _cts = null;
+        _timer?.Dispose();
+        _timer = null;
+    }
+
+    public void Dispose() => StopPlayback();
+}

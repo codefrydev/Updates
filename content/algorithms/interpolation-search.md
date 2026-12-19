@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Interpolation search](../../algorithms/gifs/interpolation-search.gif)
+{{< algo-sim algo="interpolation-search" family="search" gif="../../algorithms/gifs/interpolation-search.gif" alt="Step-by-step visualization of Interpolation search" >}}
 
 Given a sorted array $A$ and a target value $x$ within $[A[\text{low}], A[\text{high}]]$:
 

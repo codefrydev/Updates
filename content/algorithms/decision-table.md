@@ -15,7 +15,7 @@ A **decision table** is a tabular model for specifying which actions to execute 
 
 ## Structure
 
-![Step-by-step visualization of Decision table](../../algorithms/gifs/decision-table.gif)
+{{< algo-sim algo="decision-table" family="numerical" gif="../../algorithms/gifs/decision-table.gif" alt="Step-by-step visualization of Decision table" >}}
 
 A standard decision table is divided into four quadrants:
 

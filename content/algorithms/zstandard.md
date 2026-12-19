@@ -15,7 +15,7 @@ cover:
 
 ## Architecture
 
-![Step-by-step visualization of Zstandard](../../algorithms/gifs/zstandard.gif)
+{{< algo-sim algo="zstandard" family="compression" gif="../../algorithms/gifs/zstandard.gif" alt="Step-by-step visualization of Zstandard" >}}
 
 Zstandard processes data in independent **frames** containing one or more **blocks** (raw, RLE, or compressed). Inside each compressed block, the data is split into two streams:
 

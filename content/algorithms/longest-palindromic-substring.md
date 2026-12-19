@@ -17,7 +17,7 @@ Note that this differs from the *longest palindromic subsequence* problem, where
 
 ## Naive Approaches vs. Manacher's Algorithm
 
-![Step-by-step visualization of Longest palindromic substring](../../algorithms/gifs/longest-palindromic-substring.gif)
+{{< algo-sim algo="longest-palindromic-substring" family="numerical" gif="../../algorithms/gifs/longest-palindromic-substring.gif" alt="Step-by-step visualization of Longest palindromic substring" >}}
 
 A brute-force check over all $\binom{n}{2}$ substrings takes $O(n^3)$ time. Expanding outward from each of the $2n - 1$ possible centers (each character for odd-length palindromes and each gap between characters for even-length palindromes) improves this to $O(n^2)$ time and $O(1)$ auxiliary space.
 

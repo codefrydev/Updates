@@ -17,7 +17,7 @@ Introduced by Aho, Garey, and Ullman (1972), transitive reduction is the inverse
 
 ## Properties by Graph Class
 
-![Step-by-step visualization of Transitive reduction](../../algorithms/gifs/transitive-reduction.gif)
+{{< algo-sim algo="transitive-reduction" family="graph" gif="../../algorithms/gifs/transitive-reduction.gif" alt="Step-by-step visualization of Transitive reduction" >}}
 
 ### Directed Acyclic Graphs (DAGs)
 

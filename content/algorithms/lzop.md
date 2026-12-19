@@ -15,7 +15,7 @@ cover:
 
 ## Design and Mechanics
 
-![Step-by-step visualization of Lzop](../../algorithms/gifs/lzop.gif)
+{{< algo-sim algo="lzop" family="compression" gif="../../algorithms/gifs/lzop.gif" alt="Step-by-step visualization of Lzop" >}}
 
 LZO is an LZ77-family byte-aligned compressor that encodes each independent block as a sequence of **literal runs** and **match copies** (references to earlier bytes in the same block):
 

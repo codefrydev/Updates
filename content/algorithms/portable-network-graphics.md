@@ -15,7 +15,7 @@ cover:
 
 ## Format Structure
 
-![Step-by-step visualization of Portable Network Graphics](../../algorithms/gifs/portable-network-graphics.gif)
+{{< algo-sim algo="portable-network-graphics" family="compression" gif="../../algorithms/gifs/portable-network-graphics.gif" alt="Step-by-step visualization of Portable Network Graphics" >}}
 
 Every PNG file begins with the 8-byte signature `89 50 4E 47 0D 0A 1A 0A`, followed by self-describing **chunks**:
 

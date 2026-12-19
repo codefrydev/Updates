@@ -15,7 +15,7 @@ A **rainbow table** (Philippe Oechslin, 2003) is a precomputed data structure fo
 
 ## How Chains Work
 
-![Step-by-step visualization of Rainbow table](../../algorithms/gifs/rainbow-table.gif)
+{{< algo-sim algo="rainbow-table" family="numerical" gif="../../algorithms/gifs/rainbow-table.gif" alt="Step-by-step visualization of Rainbow table" >}}
 
 Starting from a plaintext $p_0$, a chain of length $k$ computes:
 

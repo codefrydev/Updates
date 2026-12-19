@@ -15,7 +15,7 @@ In cryptography, a **sponge function** (or **sponge construction**) is a class o
 
 ## Construction
 
-![Step-by-step visualization of Sponge function](../../algorithms/gifs/sponge-function.gif)
+{{< algo-sim algo="sponge-function" family="numerical" gif="../../algorithms/gifs/sponge-function.gif" alt="Step-by-step visualization of Sponge function" >}}
 
 A sponge function is defined by three components:
 

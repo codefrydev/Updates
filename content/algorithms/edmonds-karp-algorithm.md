@@ -15,7 +15,7 @@ The **Edmonds–Karp algorithm** is a concrete specialization of the Ford–Fulk
 
 ## How It Works
 
-![Step-by-step visualization of Edmonds–Karp algorithm](../../algorithms/gifs/edmonds-karp-algorithm.gif)
+{{< algo-sim algo="edmonds-karp-algorithm" family="graph" gif="../../algorithms/gifs/edmonds-karp-algorithm.gif" alt="Step-by-step visualization of Edmonds–Karp algorithm" >}}
 
 Given a flow network, the algorithm maintains a **residual network** $G_f$ where each edge $(u, v)$ has residual capacity:
 

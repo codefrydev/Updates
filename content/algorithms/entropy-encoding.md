@@ -15,7 +15,7 @@ cover:
 
 ## Shannon's Source Coding Theorem
 
-![Step-by-step visualization of Entropy encoding](../../algorithms/gifs/entropy-encoding.gif)
+{{< algo-sim algo="entropy-encoding" family="compression" gif="../../algorithms/gifs/entropy-encoding.gif" alt="Step-by-step visualization of Entropy encoding" >}}
 
 For a discrete memoryless source $X$ emitting symbols with probability distribution $P(x)$, the **Shannon entropy** in base $b$ (typically $b = 2$ for bits) is:
 

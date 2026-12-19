@@ -15,7 +15,7 @@ Sorting rearranges a collection into a defined order, enabling fast binary searc
 
 ## Core Comparison Sorts
 
-![Step-by-step visualization of Sorting, Selection, and Join Algorithms](../../algorithms/gifs/sorting-and-selection.gif)
+{{< algo-sim algo="sorting-and-selection" family="sorting" gif="../../algorithms/gifs/sorting-and-selection.gif" alt="Step-by-step visualization of Sorting, Selection, and Join Algorithms" >}}
 
 | Algorithm | Average Time | Worst Time | Space | Stable | Notes |
 | --- | --- | --- | --- | --- | --- |

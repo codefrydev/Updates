@@ -15,7 +15,7 @@ An **algorithm** is a finite, unambiguous sequence of well-defined operations th
 
 ## Core Design Paradigms
 
-![Step-by-step visualization of Algorithm design](../../algorithms/gifs/algorithm-design.gif)
+{{< algo-sim algo="algorithm-design" family="numerical" gif="../../algorithms/gifs/algorithm-design.gif" alt="Step-by-step visualization of Algorithm design" >}}
 
 Most algorithmic solutions are built from a small set of foundational paradigms:
 

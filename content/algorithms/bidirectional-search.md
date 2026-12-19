@@ -15,7 +15,7 @@ cover:
 
 ## Why It Works
 
-![Step-by-step visualization of Bidirectional search](../../algorithms/gifs/bidirectional-search.gif)
+{{< algo-sim algo="bidirectional-search" family="graph" gif="../../algorithms/gifs/bidirectional-search.gif" alt="Step-by-step visualization of Bidirectional search" >}}
 
 In a graph with uniform branching factor $b$ and shortest-path distance $d$ between $s$ and $t$:
 

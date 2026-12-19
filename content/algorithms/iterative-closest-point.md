@@ -17,7 +17,7 @@ $$E(R, t) = \sum_{i=1}^{N} \lVert R p_i + t - q_{\text{match}(i)} \rVert^2$$
 
 ## Algorithm Steps
 
-![Step-by-step visualization of Iterative closest point](../../algorithms/gifs/iterative-closest-point.gif)
+{{< algo-sim algo="iterative-closest-point" family="numerical" gif="../../algorithms/gifs/iterative-closest-point.gif" alt="Step-by-step visualization of Iterative closest point" >}}
 
 Starting from an initial pose estimate (often the identity transform):
 

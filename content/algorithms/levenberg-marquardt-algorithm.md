@@ -15,7 +15,7 @@ The **Levenberg–Marquardt algorithm** (**LMA**), also known as **damped least-
 
 ## Problem Formulation
 
-![Step-by-step visualization of Levenberg–Marquardt algorithm](../../algorithms/gifs/levenberg-marquardt-algorithm.gif)
+{{< algo-sim algo="levenberg-marquardt-algorithm" family="optimization" gif="../../algorithms/gifs/levenberg-marquardt-algorithm.gif" alt="Step-by-step visualization of Levenberg–Marquardt algorithm" >}}
 
 Given $m$ data points $(x_i, y_i)$ and a model $f(x, \boldsymbol{\beta})$ parameterized by $\boldsymbol{\beta} \in \mathbb{R}^n$, we seek $\boldsymbol{\beta}$ minimizing the sum of squared residuals:
 

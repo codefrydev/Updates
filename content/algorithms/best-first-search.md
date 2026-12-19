@@ -19,7 +19,7 @@ cover:
 
 ## How Greedy Best-First Search Works
 
-![Step-by-step visualization of Best-first search](../../algorithms/gifs/best-first-search.gif)
+{{< algo-sim algo="best-first-search" family="graph" gif="../../algorithms/gifs/best-first-search.gif" alt="Step-by-step visualization of Best-first search" >}}
 
 1. Insert the `start` node into a min-priority queue with priority $h(\text{start})$ and mark it visited.
 2. While the priority queue is non-empty:

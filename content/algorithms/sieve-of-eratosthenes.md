@@ -15,7 +15,7 @@ The **Sieve of Eratosthenes** finds all prime numbers up to a given limit $n$ by
 
 ## Key Optimizations
 
-![Step-by-step visualization of Sieve of Eratosthenes](../../algorithms/gifs/sieve-of-eratosthenes.gif)
+{{< algo-sim algo="sieve-of-eratosthenes" family="numerical" gif="../../algorithms/gifs/sieve-of-eratosthenes.gif" alt="Step-by-step visualization of Sieve of Eratosthenes" >}}
 
 1. **Start marking at $p^2$**: Any composite multiple $k \cdot p$ with $k < p$ already has a prime factor smaller than $p$ and was marked earlier.
 2. **Stop outer loop at $\lfloor \sqrt{n} \rfloor$**: Every composite $\le n$ has at least one prime factor $\le \sqrt{n}$.

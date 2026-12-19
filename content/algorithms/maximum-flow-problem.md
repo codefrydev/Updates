@@ -17,7 +17,7 @@ By the **max-flow min-cut theorem**, the maximum value of an $s$-$t$ flow equals
 
 ## Formal Definition
 
-![Step-by-step visualization of Maximum flow problem](../../algorithms/gifs/maximum-flow-problem.gif)
+{{< algo-sim algo="maximum-flow-problem" family="graph" gif="../../algorithms/gifs/maximum-flow-problem.gif" alt="Step-by-step visualization of Maximum flow problem" >}}
 
 Let $N = (V, E)$ be a directed flow network with source $s \in V$, sink $t \in V$, and edge capacities $c: E \to \mathbb{R}_{\ge 0}$. A **feasible flow** is a function $f: V \times V \to \mathbb{R}$ satisfying:
 

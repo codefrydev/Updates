@@ -19,7 +19,7 @@ Instead of solving a nonlinear implicit equation at every step, the method pairs
 
 ## How It Works
 
-![Step-by-step visualization of Predictor–corrector method](../../algorithms/gifs/predictor-corrector-method.gif)
+{{< algo-sim algo="predictor-corrector-method" family="numerical" gif="../../algorithms/gifs/predictor-corrector-method.gif" alt="Step-by-step visualization of Predictor–corrector method" >}}
 
 Given a step size $h = t_{i+1} - t_i$ and the current state $(t_i, y_i)$:
 

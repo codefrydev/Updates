@@ -15,7 +15,7 @@ The **shortest path problem** finds a path between vertices in a graph minimizin
 
 ## Algorithm Selection Guide
 
-![Step-by-step visualization of Shortest path problem](../../algorithms/gifs/shortest-path-problem.gif)
+{{< algo-sim algo="shortest-path-problem" family="graph" gif="../../algorithms/gifs/shortest-path-problem.gif" alt="Step-by-step visualization of Shortest path problem" >}}
 
 | Graph / Query Type | Best Algorithm | Time Complexity |
 | --- | --- | --- |

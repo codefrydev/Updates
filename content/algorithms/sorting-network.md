@@ -17,7 +17,7 @@ Unlike general comparison sorts such as quicksort or mergesort, the sequence of 
 
 ## Size, Depth, and Constructions
 
-![Step-by-step visualization of Sorting network](../../algorithms/gifs/sorting-network.gif)
+{{< algo-sim algo="sorting-network" family="sorting" gif="../../algorithms/gifs/sorting-network.gif" alt="Step-by-step visualization of Sorting network" >}}
 
 Two metrics measure the efficiency of an $n$-wire sorting network:
 

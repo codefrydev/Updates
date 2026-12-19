@@ -17,7 +17,7 @@ CDCL extends the classic DPLL algorithm with two key mechanisms: **conflict anal
 
 ## Background
 
-![Step-by-step visualization of Conflict-driven clause learning](../../algorithms/gifs/conflict-driven-clause-learning.gif)
+{{< algo-sim algo="conflict-driven-clause-learning" family="numerical" gif="../../algorithms/gifs/conflict-driven-clause-learning.gif" alt="Step-by-step visualization of Conflict-driven clause learning" >}}
 
 A CNF formula $\Phi$ is a conjunction of clauses, where each clause is a disjunction of literals (a variable $x$ or its negation $\neg x$):
 

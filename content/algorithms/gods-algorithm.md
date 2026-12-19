@@ -15,7 +15,7 @@ cover:
 
 ## Formal Definition
 
-![Step-by-step visualization of God's algorithm](../../algorithms/gifs/gods-algorithm.gif)
+{{< algo-sim algo="gods-algorithm" family="optimization" gif="../../algorithms/gifs/gods-algorithm.gif" alt="Step-by-step visualization of God's algorithm" >}}
 
 A finite deterministic puzzle can be modeled as a directed (or undirected) **state-space graph** $G = (V, E)$:
 - **Vertices $V$:** All reachable configurations of the puzzle.

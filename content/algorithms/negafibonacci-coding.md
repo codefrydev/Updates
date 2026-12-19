@@ -23,7 +23,7 @@ Just like Zeckendorf's theorem for positive Fibonacci numbers, every nonzero int
 
 ## Encoding and Decoding
 
-![Step-by-step visualization of NegaFibonacci coding](../../algorithms/gifs/negafibonacci-coding.gif)
+{{< algo-sim algo="negafibonacci-coding" family="compression" gif="../../algorithms/gifs/negafibonacci-coding.gif" alt="Step-by-step visualization of NegaFibonacci coding" >}}
 
 ### Encoding a Nonzero Integer $x$
 

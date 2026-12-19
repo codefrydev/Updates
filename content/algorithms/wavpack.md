@@ -15,7 +15,7 @@ cover:
 
 ## Core Algorithmic Pipeline
 
-![Step-by-step visualization of WavPack](../../algorithms/gifs/wavpack.gif)
+{{< algo-sim algo="wavpack" family="compression" gif="../../algorithms/gifs/wavpack.gif" alt="Step-by-step visualization of WavPack" >}}
 
 ### 1. Integer-Only Adaptive Decorrelation
 

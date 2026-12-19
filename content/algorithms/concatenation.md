@@ -17,7 +17,7 @@ While conceptually simple, concatenation has important algebraic properties in f
 
 ## Formal Definition and Algebraic Properties
 
-![Step-by-step visualization of Concatenation](../../algorithms/gifs/concatenation.gif)
+{{< algo-sim algo="concatenation" family="numerical" gif="../../algorithms/gifs/concatenation.gif" alt="Step-by-step visualization of Concatenation" >}}
 
 Let $\Sigma$ be a finite alphabet and $\Sigma^*$ be the set of all finite strings over $\Sigma$, including the empty string $\varepsilon$. For two strings $u, v \in \Sigma^*$ with lengths $\lvert u \rvert = m$ and $\lvert v \rvert = n$, their concatenation $u \cdot v$ (often written simply as $uv$ or $u \mathbin{\Vert} v$) is the string of length $m + n$ formed by the symbols of $u$ followed by the symbols of $v$.
 

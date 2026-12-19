@@ -15,7 +15,7 @@ cover:
 
 ## Algorithm
 
-![Step-by-step visualization of Stooge sort](../../algorithms/gifs/stooge-sort.gif)
+{{< algo-sim algo="stooge-sort" family="sorting" gif="../../algorithms/gifs/stooge-sort.gif" alt="Step-by-step visualization of Stooge sort" >}}
 
 Given a subarray $A[l \dots r]$ of length $n = r - l + 1$:
 

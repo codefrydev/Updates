@@ -1,0 +1,36 @@
+@namespace AlgoSimWasm.Components
+
+<div class="algosim-root">
+    @{
+        var slug = (Algo ?? string.Empty).Trim().ToLowerInvariant();
+        var fam = (Family ?? string.Empty).Trim().ToLowerInvariant();
+        var displayTitle = string.IsNullOrWhiteSpace(Title) ? slug : Title!;
+    }
+    @switch (fam)
+    {
+        case "graph":
+            <DijkstraSim Algorithm="@slug" Title="@displayTitle" />
+            break;
+        case "sorting":
+            <SortingSim Algorithm="@slug" Title="@displayTitle" />
+            break;
+        case "search":
+            <BinarySearchSim />
+            break;
+        case "compression":
+            <CompressionSim Algorithm="@slug" Title="@displayTitle" />
+            break;
+        case "optimization":
+            <OptimizationSim Algorithm="@slug" Title="@displayTitle" />
+            break;
+        default:
+            <NumericalSim Algorithm="@slug" Title="@displayTitle" />
+            break;
+    }
+</div>
+
+@code {
+    [Parameter] public string? Algo { get; set; }
+    [Parameter] public string? Family { get; set; }
+    [Parameter] public string? Title { get; set; }
+}

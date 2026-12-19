@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Incremental encoding](../../algorithms/gifs/incremental-encoding.gif)
+{{< algo-sim algo="incremental-encoding" family="compression" gif="../../algorithms/gifs/incremental-encoding.gif" alt="Step-by-step visualization of Incremental encoding" >}}
 
 Given a lexicographically sorted sequence of strings $s_0, s_1, \dots, s_{n-1}$, define $p_0 = 0$, and for each $i \ge 1$:
 

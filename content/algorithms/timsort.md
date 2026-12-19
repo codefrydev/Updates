@@ -17,7 +17,7 @@ Timsort served as Python's standard `list.sort` from 2.3 until 3.11 (when it was
 
 ## How It Works
 
-![Step-by-step visualization of Timsort](../../algorithms/gifs/timsort.gif)
+{{< algo-sim algo="timsort" family="sorting" gif="../../algorithms/gifs/timsort.gif" alt="Step-by-step visualization of Timsort" >}}
 
 1. **Minimum Run Size (`minrun`)**:  
    Timsort computes $\text{minrun} \in [32, 64]$ from the array length $n$ by taking the 6 most significant bits of $n$ and adding $1$ if any remaining lower bits are set. This ensures $n / \text{minrun}$ is a power of two (or slightly less), keeping the merge tree balanced. For $n < 64$, $\text{minrun} = n$ and the algorithm reduces to insertion sort.

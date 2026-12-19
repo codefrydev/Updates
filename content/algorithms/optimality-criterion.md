@@ -17,7 +17,7 @@ Because different criteria weight fit, robustness, and complexity differently, t
 
 ## Common Optimality Criteria
 
-![Step-by-step visualization of Optimality criterion](../../algorithms/gifs/optimality-criterion.gif)
+{{< algo-sim algo="optimality-criterion" family="optimization" gif="../../algorithms/gifs/optimality-criterion.gif" alt="Step-by-step visualization of Optimality criterion" >}}
 
 | Criterion | Formula / Definition | Purpose & Trade-offs |
 | :--- | :--- | :--- |

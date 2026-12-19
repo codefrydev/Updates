@@ -17,7 +17,7 @@ Coined by Fred Glover in 1986, the term reflects a procedure that sits *above* d
 
 ## Core Principles
 
-![Step-by-step visualization of Metaheuristic](../../algorithms/gifs/metaheuristic.gif)
+{{< algo-sim algo="metaheuristic" family="optimization" gif="../../algorithms/gifs/metaheuristic.gif" alt="Step-by-step visualization of Metaheuristic" >}}
 
 Every effective metaheuristic balances two competing forces:
 

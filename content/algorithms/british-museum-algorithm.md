@@ -17,7 +17,7 @@ The name originates from a 1950s analogy (attributed to Allen Newell, J. C. Shaw
 
 ## How It Works
 
-![Step-by-step visualization of British Museum algorithm](../../algorithms/gifs/british-museum-algorithm.gif)
+{{< algo-sim algo="british-museum-algorithm" family="optimization" gif="../../algorithms/gifs/british-museum-algorithm.gif" alt="Step-by-step visualization of British Museum algorithm" >}}
 
 In formal search terms, the British Museum algorithm is **uninformed breadth-first (or iterative-deepening) exhaustive search** over a countable state space ordered by solution size $k = 0, 1, 2, \dots$:
 

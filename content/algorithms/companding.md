@@ -17,7 +17,7 @@ In digital telephony (ITU-T **G.711**), companding allows 13- to 14-bit linear P
 
 ## Mathematical Formulation
 
-![Step-by-step visualization of Companding](../../algorithms/gifs/companding.gif)
+{{< algo-sim algo="companding" family="compression" gif="../../algorithms/gifs/companding.gif" alt="Step-by-step visualization of Companding" >}}
 
 ### $\mu$-law Companding (North America & Japan)
 

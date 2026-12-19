@@ -17,7 +17,7 @@ Its primary advantage over batch sorting algorithms is **online sorting**: after
 
 ## How It Works
 
-![Step-by-step visualization of Tree sort](../../algorithms/gifs/tree-sort.gif)
+{{< algo-sim algo="tree-sort" family="sorting" gif="../../algorithms/gifs/tree-sort.gif" alt="Step-by-step visualization of Tree sort" >}}
 
 1. **Build the BST**: Starting from an empty tree, insert each element $x_i$ into the BST according to the binary search tree property (smaller elements go to the left subtree; greater or equal elements go to the right subtree to preserve stability when traversed in-order).
 2. **In-Order Traversal**: Traverse the left subtree, emit the current node's value, and traverse the right subtree. Because every left descendant is $\le$ the node and every right descendant is $\ge$ the node, the emitted sequence is sorted.

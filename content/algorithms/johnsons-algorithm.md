@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Johnson's algorithm](../../algorithms/gifs/johnsons-algorithm.gif)
+{{< algo-sim algo="johnsons-algorithm" family="graph" gif="../../algorithms/gifs/johnsons-algorithm.gif" alt="Step-by-step visualization of Johnson's algorithm" >}}
 
 Dijkstra's algorithm is fast on sparse graphs but requires non-negative edge weights. Johnson's algorithm uses **Bellman–Ford** once to compute vertex potentials $h(v)$ that reweight all edges to be non-negative while preserving shortest paths:
 

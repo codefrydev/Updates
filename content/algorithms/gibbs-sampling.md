@@ -15,7 +15,7 @@ cover:
 
 ## How the Algorithm Works
 
-![Step-by-step visualization of Gibbs sampling](../../algorithms/gifs/gibbs-sampling.gif)
+{{< algo-sim algo="gibbs-sampling" family="numerical" gif="../../algorithms/gifs/gibbs-sampling.gif" alt="Step-by-step visualization of Gibbs sampling" >}}
 
 Let $\mathbf{X} = (X_1, \dots, X_n)$ be a random vector, and let $X_{-j}$ denote all components except $X_j$. Starting from an initial state $\mathbf{x}^{(0)} = (x_1^{(0)}, \dots, x_n^{(0)})$, each iteration $t = 0, 1, \dots$ performs one full sweep across all $n$ coordinates:
 

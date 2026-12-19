@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Shortest job next](../../algorithms/gifs/shortest-job-next.gif)
+{{< algo-sim algo="shortest-job-next" family="numerical" gif="../../algorithms/gifs/shortest-job-next.gif" alt="Step-by-step visualization of Shortest job next" >}}
 
 1. Maintain a ready queue of jobs that have arrived and are waiting for execution, ordered by burst time (typically a min-heap / priority queue).
 2. Whenever the processor becomes idle:

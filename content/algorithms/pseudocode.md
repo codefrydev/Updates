@@ -15,7 +15,7 @@ cover:
 
 ## Core Conventions
 
-![Step-by-step visualization of Pseudocode](../../algorithms/gifs/pseudocode.gif)
+{{< algo-sim algo="pseudocode" family="numerical" gif="../../algorithms/gifs/pseudocode.gif" alt="Step-by-step visualization of Pseudocode" >}}
 
 Although no universal syntax standard exists, clear pseudocode consistently uses a small set of conventions:
 

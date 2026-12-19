@@ -15,7 +15,7 @@ cover:
 
 ## Leonardo Heaps
 
-![Step-by-step visualization of Smoothsort](../../algorithms/gifs/smoothsort.gif)
+{{< algo-sim algo="smoothsort" family="sorting" gif="../../algorithms/gifs/smoothsort.gif" alt="Step-by-step visualization of Smoothsort" >}}
 
 Standard heapsort stores a binary tree in breadth-first order, placing the root at index $0$. Every extracted maximum must pass through index $0$ and be swapped to the end of the array, destroying any existing sorted order.
 

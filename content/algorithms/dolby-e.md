@@ -15,7 +15,7 @@ cover:
 
 ## Key Design Principles
 
-![Step-by-step visualization of Dolby E](../../algorithms/gifs/dolby-e.gif)
+{{< algo-sim algo="dolby-e" family="compression" gif="../../algorithms/gifs/dolby-e.gif" alt="Step-by-step visualization of Dolby E" >}}
 
 1. **Video-Frame Alignment**: Unlike consumer codecs whose audio frames ($32\text{ ms}$ for AC-3) drift relative to video frames, Dolby E aligns every coded audio frame to a single video frame ($23.976$, $24$, $25$, $29.97$, or $30\text{ fps}$). A short guard band around each frame allows broadcast switchers and nonlinear editors to **splice or edit** the compressed bitstream cleanly at video frame boundaries without decoding.
 2. **AES3 Bit-Depth Packing**: Dolby E encapsulates its compressed bitstream inside the PCM sample slots of a $48\text{ kHz}$ stereo AES3 link:

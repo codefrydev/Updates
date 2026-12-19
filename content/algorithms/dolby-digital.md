@@ -15,7 +15,7 @@ cover:
 
 ## Core Coding Pipeline
 
-![Step-by-step visualization of Dolby Digital](../../algorithms/gifs/dolby-digital.gif)
+{{< algo-sim algo="dolby-digital" family="compression" gif="../../algorithms/gifs/dolby-digital.gif" alt="Step-by-step visualization of Dolby Digital" >}}
 
 AC-3 achieves roughly $10:1$ to $12:1$ compression by exploiting both temporal/spectral redundancy and human auditory masking:
 

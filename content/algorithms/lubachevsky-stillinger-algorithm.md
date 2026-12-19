@@ -15,7 +15,7 @@ The **Lubachevsky–Stillinger (LS) algorithm** is an event-driven molecular dyn
 
 ## How the Algorithm Works
 
-![Step-by-step visualization of Lubachevsky–Stillinger algorithm](../../algorithms/gifs/lubachevsky-stillinger-algorithm.gif)
+{{< algo-sim algo="lubachevsky-stillinger-algorithm" family="numerical" gif="../../algorithms/gifs/lubachevsky-stillinger-algorithm.gif" alt="Step-by-step visualization of Lubachevsky–Stillinger algorithm" >}}
 
 Rather than advancing the system in small fixed time steps $\Delta t$, the LS algorithm jumps directly from one collision event to the next:
 

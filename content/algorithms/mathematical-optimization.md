@@ -19,7 +19,7 @@ $$
 
 ## Problem Classification
 
-![Step-by-step visualization of Mathematical optimization](../../algorithms/gifs/mathematical-optimization.gif)
+{{< algo-sim algo="mathematical-optimization" family="optimization" gif="../../algorithms/gifs/mathematical-optimization.gif" alt="Step-by-step visualization of Mathematical optimization" >}}
 
 | Class | Objective & Constraints | Typical Solvers |
 | --- | --- | --- |

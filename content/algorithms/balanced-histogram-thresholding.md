@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Balanced histogram thresholding](../../algorithms/gifs/balanced-histogram-thresholding.gif)
+{{< algo-sim algo="balanced-histogram-thresholding" family="numerical" gif="../../algorithms/gifs/balanced-histogram-thresholding.gif" alt="Step-by-step visualization of Balanced histogram thresholding" >}}
 
 Given a histogram $H[0 \dots L-1]$ (typically $L = 256$ for 8-bit grayscale images):
 

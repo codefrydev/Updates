@@ -15,7 +15,7 @@ cover:
 
 ## Compression Pipeline
 
-![Step-by-step visualization of Bzip2](../../algorithms/gifs/bzip2.gif)
+{{< algo-sim algo="bzip2" family="compression" gif="../../algorithms/gifs/bzip2.gif" alt="Step-by-step visualization of Bzip2" >}}
 
 During compression, each block passes through the following stages (decompression executes them in reverse):
 

@@ -15,7 +15,7 @@ cover:
 
 ## Mathematical Formulation
 
-![Step-by-step visualization of Quantum annealing](../../algorithms/gifs/quantum-annealing.gif)
+{{< algo-sim algo="quantum-annealing" family="optimization" gif="../../algorithms/gifs/quantum-annealing.gif" alt="Step-by-step visualization of Quantum annealing" >}}
 
 A target optimization problem over spins $s_i \in \{-1, +1\}$ is encoded in a diagonal problem Hamiltonian:
 

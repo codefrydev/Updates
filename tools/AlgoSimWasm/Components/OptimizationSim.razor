@@ -1,0 +1,148 @@
+@namespace AlgoSimWasm.Components
+@implements IDisposable
+
+<div class="algosim-card">
+    <div class="algosim-header">
+        <div>
+            <div class="algosim-title">@Title &bull; Step @Current.StepNumber / @(Math.Max(0, _steps.Count - 1)): @Current.Title</div>
+            <div class="algosim-detail">@Current.Detail</div>
+        </div>
+        <div class="algosim-controls">
+            <button type="button" class="algosim-btn" @onclick="StepBack" disabled="@(_index <= 0)">&lsaquo; Back</button>
+            <button type="button" class="algosim-btn algosim-btn-primary" @onclick="TogglePlay">
+                @(_isPlaying ? "Pause" : (_index >= _steps.Count - 1 ? "Replay" : "Play"))
+            </button>
+            <button type="button" class="algosim-btn" @onclick="StepForward" disabled="@(_index >= _steps.Count - 1)">Next &rsaquo;</button>
+            <button type="button" class="algosim-btn" @onclick="Reset">Reset</button>
+        </div>
+    </div>
+
+    <div class="algosim-toolbar">
+        <label class="algosim-field">
+            Start X:
+            <input type="range" min="0.6" max="9.2" step="0.2" value="@_startX.ToString(CultureInfo.InvariantCulture)" @oninput="OnStartChanged" />
+            <span>@_startX.ToString("0.0", CultureInfo.InvariantCulture)</span>
+        </label>
+        <label class="algosim-field">
+            Step Size:
+            <input type="range" min="0.1" max="1.2" step="0.1" value="@_stepSize.ToString(CultureInfo.InvariantCulture)" @oninput="OnStepChanged" />
+            <span>@_stepSize.ToString("0.0", CultureInfo.InvariantCulture)</span>
+        </label>
+    </div>
+
+    <div class="algosim-panel">
+        <svg viewBox="0 0 820 260" class="algosim-svg">
+            <path d="@BuildCurvePath()" fill="none" stroke="#38BDF8" stroke-width="2.6" />
+            @if (Current.Trail.Count > 1)
+            {
+                <polyline points="@BuildTrailPoints()" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 3" />
+            }
+            @foreach (var pt in Current.Trail)
+            {
+                <circle cx="@Fmt(MapX(pt.X))" cy="@Fmt(MapY(pt.Y))" r="4" fill="#F59E0B" />
+            }
+            <circle cx="@Fmt(MapX(Current.BestX))" cy="@Fmt(MapY(Current.BestFx))" r="7" fill="#10B981" stroke="#ECFDF5" stroke-width="1.5" />
+            <circle cx="@Fmt(MapX(Current.X))" cy="@Fmt(MapY(Current.Fx))" r="7.5" fill="#F43F5E" stroke="#FFF1F2" stroke-width="1.5" />
+        </svg>
+        <div class="algosim-stats">
+            <span>Current: <strong>(@Current.X.ToString("0.00", CultureInfo.InvariantCulture), @Current.Fx.ToString("0.00", CultureInfo.InvariantCulture))</strong></span>
+            <span>Best Found: <strong style="color:#10B981">(@Current.BestX.ToString("0.00", CultureInfo.InvariantCulture), @Current.BestFx.ToString("0.00", CultureInfo.InvariantCulture))</strong></span>
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public string Algorithm { get; set; } = "gradient-descent";
+    [Parameter] public string Title { get; set; } = "Optimization";
+
+    private double _startX = 1.4;
+    private double _stepSize = 0.3;
+    private IReadOnlyList<OptimizationStep> _steps = [];
+    private int _index;
+    private bool _isPlaying;
+    private PeriodicTimer? _timer;
+    private CancellationTokenSource? _cts;
+
+    private OptimizationStep Current => _steps[_index];
+
+    protected override void OnInitialized() => Recompute();
+
+    private void Recompute()
+    {
+        StopPlayback();
+        _steps = OptimizationEngine.Run(Algorithm, _startX, _stepSize);
+        _index = 0;
+    }
+
+    private void OnStartChanged(ChangeEventArgs e)
+    {
+        if (double.TryParse(e.Value?.ToString(), CultureInfo.InvariantCulture, out double v))
+        {
+            _startX = v;
+            Recompute();
+        }
+    }
+
+    private void OnStepChanged(ChangeEventArgs e)
+    {
+        if (double.TryParse(e.Value?.ToString(), CultureInfo.InvariantCulture, out double v))
+        {
+            _stepSize = v;
+            Recompute();
+        }
+    }
+
+    private static double MapX(double x) => 30 + (x - 0.5) / 9.0 * 760;
+    private static double MapY(double y) => 235 - Math.Clamp((y + 0.2) / 5.2, 0, 1) * 210;
+    private static string Fmt(double v) => v.ToString("0.#", CultureInfo.InvariantCulture);
+
+    private static string BuildCurvePath()
+    {
+        var sb = new System.Text.StringBuilder();
+        for (int i = 0; i <= 90; i++)
+        {
+            double x = 0.5 + i * 9.0 / 90.0;
+            double y = OptimizationEngine.Eval(x);
+            sb.Append(i == 0 ? "M " : " L ");
+            sb.Append(Fmt(MapX(x))).Append(' ').Append(Fmt(MapY(y)));
+        }
+        return sb.ToString();
+    }
+
+    private string BuildTrailPoints() =>
+        string.Join(" ", Current.Trail.Select(p => $"{Fmt(MapX(p.X))},{Fmt(MapY(p.Y))}"));
+
+    private void StepBack() { StopPlayback(); if (_index > 0) _index--; }
+    private void StepForward() { StopPlayback(); if (_index < _steps.Count - 1) _index++; }
+    private void Reset() { StopPlayback(); _index = 0; }
+
+    private async Task TogglePlay()
+    {
+        if (_isPlaying) { StopPlayback(); return; }
+        if (_index >= _steps.Count - 1) _index = 0;
+        _isPlaying = true;
+        _cts = new CancellationTokenSource();
+        _timer = new PeriodicTimer(TimeSpan.FromMilliseconds(700));
+        try
+        {
+            while (await _timer.WaitForNextTickAsync(_cts.Token))
+            {
+                if (_index < _steps.Count - 1) { _index++; StateHasChanged(); }
+                else { StopPlayback(); StateHasChanged(); break; }
+            }
+        }
+        catch (OperationCanceledException) { }
+    }
+
+    private void StopPlayback()
+    {
+        _isPlaying = false;
+        _cts?.Cancel();
+        _cts?.Dispose();
+        _cts = null;
+        _timer?.Dispose();
+        _timer = null;
+    }
+
+    public void Dispose() => StopPlayback();
+}

@@ -20,7 +20,7 @@ $$\forall u, v \in S, \quad \{u, v\} \notin E$$
 
 ## Fundamental Dualities
 
-![Step-by-step visualization of Independent set](../../algorithms/gifs/independent-set.gif)
+{{< algo-sim algo="independent-set" family="graph" gif="../../algorithms/gifs/independent-set.gif" alt="Step-by-step visualization of Independent set" >}}
 
 Independent sets are closely tied to other classic graph parameters:
 

@@ -17,7 +17,7 @@ Whereas the **Simplex method** walks along boundary vertices of the feasible pol
 
 ## Canonical Formulation
 
-![Step-by-step visualization of Karmarkar's algorithm](../../algorithms/gifs/karmarkars-algorithm.gif)
+{{< algo-sim algo="karmarkars-algorithm" family="optimization" gif="../../algorithms/gifs/karmarkars-algorithm.gif" alt="Step-by-step visualization of Karmarkar's algorithm" >}}
 
 Karmarkar's algorithm solves linear programs in standard projective (simplex) form:
 

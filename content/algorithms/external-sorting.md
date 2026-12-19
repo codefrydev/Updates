@@ -15,7 +15,7 @@ cover:
 
 ## External Memory Model
 
-![Step-by-step visualization of External sorting](../../algorithms/gifs/external-sorting.gif)
+{{< algo-sim algo="external-sorting" family="sorting" gif="../../algorithms/gifs/external-sorting.gif" alt="Step-by-step visualization of External sorting" >}}
 
 In the standard external memory (I/O) model:
 - $N$ is the total number of records to sort.

@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Backtracking](../../algorithms/gifs/backtracking.gif)
+{{< algo-sim algo="backtracking" family="optimization" gif="../../algorithms/gifs/backtracking.gif" alt="Step-by-step visualization of Backtracking" >}}
 
 Conceptually, backtracking performs a **depth-first traversal** of an implicit *state-space tree* (or *search tree*):
 

@@ -15,7 +15,7 @@ A **Fast Fourier Transform (FFT)** computes the Discrete Fourier Transform (DFT)
 
 ## Discrete Fourier Transform
 
-![Step-by-step visualization of Fast Fourier transform](../../algorithms/gifs/fast-fourier-transform.gif)
+{{< algo-sim algo="fast-fourier-transform" family="numerical" gif="../../algorithms/gifs/fast-fourier-transform.gif" alt="Step-by-step visualization of Fast Fourier transform" >}}
 
 For $N$ complex samples $x_0, x_1, \dots, x_{N-1}$, the DFT is:
 

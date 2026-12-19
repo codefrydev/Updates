@@ -17,7 +17,7 @@ Unlike Prediction by Partial Matching (PPM), which backs off to shorter contiguo
 
 ## Core Architecture
 
-![Step-by-step visualization of PAQ](../../algorithms/gifs/paq.gif)
+{{< algo-sim algo="paq" family="compression" gif="../../algorithms/gifs/paq.gif" alt="Step-by-step visualization of PAQ" >}}
 
 Every bit $y \in \{0, 1\}$ is processed through a four-stage pipeline:
 

@@ -15,7 +15,7 @@ cover:
 
 ## Formal Definition
 
-![Step-by-step visualization of Local search](../../algorithms/gifs/local-search.gif)
+{{< algo-sim algo="local-search" family="optimization" gif="../../algorithms/gifs/local-search.gif" alt="Step-by-step visualization of Local search" >}}
 
 For a maximization problem, a solution $x^* \in S$ is a **global optimum** if $f(x^*) \ge f(u)$ for all $u \in S$. A solution $\hat{x} \in S$ is a **local optimum** with respect to neighborhood $N$ if:
 

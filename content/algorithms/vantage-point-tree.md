@@ -17,7 +17,7 @@ Because it relies solely on a distance function $d$ satisfying the **triangle in
 
 ## Search Algorithm and Triangle Inequality Pruning
 
-![Step-by-step visualization of Vantage-point tree](../../algorithms/gifs/vantage-point-tree.gif)
+{{< algo-sim algo="vantage-point-tree" family="numerical" gif="../../algorithms/gifs/vantage-point-tree.gif" alt="Step-by-step visualization of Vantage-point tree" >}}
 
 Given a query point $q$ and the current best neighbor distance $r$ (for $k$-NN, the distance to the $k$-th closest candidate found so far):
 

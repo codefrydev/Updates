@@ -15,7 +15,7 @@ cover:
 
 ## Algorithmic Pipeline
 
-![Step-by-step visualization of Apple Lossless](../../algorithms/gifs/apple-lossless.gif)
+{{< algo-sim algo="apple-lossless" family="compression" gif="../../algorithms/gifs/apple-lossless.gif" alt="Step-by-step visualization of Apple Lossless" >}}
 
 Like FLAC and other modern lossless audio codecs, ALAC does not discard perceptual frequencies (unlike lossy AAC or MP3). Instead, it removes statistical redundancy in three stages:
 

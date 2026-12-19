@@ -15,7 +15,7 @@ Data compression reduces storage and bandwidth by exploiting statistical redunda
 
 ## Entropy & Variable-Length Coding
 
-![Step-by-step visualization of Compression, Coding, and Media Codecs](../../algorithms/gifs/compression-and-encoding.gif)
+{{< algo-sim algo="compression-and-encoding" family="compression" gif="../../algorithms/gifs/compression-and-encoding.gif" alt="Step-by-step visualization of Compression, Coding, and Media Codecs" >}}
 
 **Entropy encoding** assigns shorter bit sequences to more frequent symbols:
 

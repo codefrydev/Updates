@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Tarjan's strongly connected components algorithm](../../algorithms/gifs/tarjans-strongly-connected-components-algorithm.gif)
+{{< algo-sim algo="tarjans-strongly-connected-components-algorithm" family="graph" gif="../../algorithms/gifs/tarjans-strongly-connected-components-algorithm.gif" alt="Step-by-step visualization of Tarjan's strongly connected components algorithm" >}}
 
 During DFS, vertices are visited and pushed onto an active stack $S$ (not the recursion call stack). Each vertex $v$ maintains two integers and one boolean flag:
 

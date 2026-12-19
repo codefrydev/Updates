@@ -15,7 +15,7 @@ The **$\mu$-law algorithm** (**mu-law**, standardized as **PCMU** in **ITU-T G.7
 
 ## Mathematical Formulation
 
-![Step-by-step visualization of Μ-law algorithm](../../algorithms/gifs/mu-law-algorithm.gif)
+{{< algo-sim algo="mu-law-algorithm" family="compression" gif="../../algorithms/gifs/mu-law-algorithm.gif" alt="Step-by-step visualization of Μ-law algorithm" >}}
 
 ### Continuous Form
 

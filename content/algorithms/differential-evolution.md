@@ -15,7 +15,7 @@ cover:
 
 ## How DE/rand/1/bin Works
 
-![Step-by-step visualization of Differential evolution](../../algorithms/gifs/differential-evolution.gif)
+{{< algo-sim algo="differential-evolution" family="optimization" gif="../../algorithms/gifs/differential-evolution.gif" alt="Step-by-step visualization of Differential evolution" >}}
 
 DE maintains a population of $NP \ge 4$ candidate vectors $\mathbf{x} \in \mathbb{R}^n$ and evolves them over generations using three hyperparameters:
 - **Population size** $NP \ge 4$ (commonly $5n$ to $10n$).

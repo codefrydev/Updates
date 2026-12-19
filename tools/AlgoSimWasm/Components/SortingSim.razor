@@ -1,0 +1,161 @@
+@namespace AlgoSimWasm.Components
+@implements IDisposable
+
+<div class="algosim-card">
+    <div class="algosim-header">
+        <div>
+            <div class="algosim-title">@DisplayName &bull; Step @Current.StepNumber / @(Math.Max(0, _steps.Count - 1)): @Current.Title</div>
+            <div class="algosim-detail">@Current.Detail</div>
+        </div>
+        <div class="algosim-controls">
+            <button type="button" class="algosim-btn" @onclick="StepBack" disabled="@(_index <= 0)">&lsaquo; Back</button>
+            <button type="button" class="algosim-btn algosim-btn-primary" @onclick="TogglePlay">
+                @(_isPlaying ? "Pause" : (_index >= _steps.Count - 1 ? "Replay" : "Play"))
+            </button>
+            <button type="button" class="algosim-btn" @onclick="StepForward" disabled="@(_index >= _steps.Count - 1)">Next &rsaquo;</button>
+            <button type="button" class="algosim-btn" @onclick="Reset">Reset</button>
+        </div>
+    </div>
+
+    <div class="algosim-toolbar">
+        <label class="algosim-field">
+            Array:
+            <input type="text" class="algosim-input-wide" value="@_arrayInput" @onchange="OnArrayChanged" />
+        </label>
+        <button type="button" class="algosim-btn" @onclick="Randomize">Randomize</button>
+        <label class="algosim-field">
+            Speed:
+            <input type="range" min="250" max="1500" step="50" value="@_delayMs" @oninput="OnSpeedChanged" />
+            <span>@((800.0 / _delayMs).ToString("0.0", CultureInfo.InvariantCulture))x</span>
+        </label>
+    </div>
+
+    <div class="algosim-panel algosim-bars-panel">
+        <div class="algosim-bars">
+            @{
+                int maxVal = Math.Max(1, Current.Values.Max());
+            }
+            @for (int i = 0; i < Current.Values.Length; i++)
+            {
+                int val = Current.Values[i];
+                double pct = Math.Clamp(val * 100.0 / maxVal, 12, 100);
+                var st = Current.States[i];
+                string cls = st switch
+                {
+                    SortBarState.Sorted => "bar-sorted",
+                    SortBarState.Swap => "bar-swap",
+                    SortBarState.Pivot => "bar-pivot",
+                    SortBarState.Compare => "bar-compare",
+                    SortBarState.ActiveRange => "bar-active",
+                    _ => "bar-default"
+                };
+
+                <div class="algosim-bar-col">
+                    <div class="algosim-bar @cls" style="height: @(pct.ToString("0.#", CultureInfo.InvariantCulture))%">
+                        <span class="algosim-bar-val">@val</span>
+                    </div>
+                    <span class="algosim-bar-idx">[@i]</span>
+                </div>
+            }
+        </div>
+        <div class="algosim-stats">
+            <span>Comparisons: <strong>@Current.Comparisons</strong></span>
+            <span>Swaps / Shifts: <strong>@Current.Swaps</strong></span>
+        </div>
+    </div>
+</div>
+
+@code {
+    [Parameter] public string Algorithm { get; set; } = "quicksort";
+    [Parameter] public string Title { get; set; } = "Sorting";
+
+    private string _arrayInput = string.Join(", ", SortingEngine.DefaultArray);
+    private int[] _values = [.. SortingEngine.DefaultArray];
+    private IReadOnlyList<SortStep> _steps = [];
+    private int _index;
+    private int _delayMs = 650;
+    private bool _isPlaying;
+    private PeriodicTimer? _timer;
+    private CancellationTokenSource? _cts;
+
+    private string DisplayName => string.IsNullOrWhiteSpace(Title) ? Algorithm : Title;
+    private SortStep Current => _steps[_index];
+
+    protected override void OnInitialized() => Recompute();
+
+    private void Recompute()
+    {
+        StopPlayback();
+        _steps = SortingFamilyEngine.Run(Algorithm, _values);
+        _index = 0;
+    }
+
+    private void OnArrayChanged(ChangeEventArgs e)
+    {
+        var parsed = (e.Value?.ToString() ?? string.Empty)
+            .Split([',', ' '], StringSplitOptions.RemoveEmptyEntries)
+            .Select(s => int.TryParse(s, out int v) ? (int?)Math.Clamp(v, 1, 99) : null)
+            .Where(v => v.HasValue)
+            .Select(v => v!.Value)
+            .Take(12)
+            .ToArray();
+
+        if (parsed.Length >= 3)
+        {
+            _values = parsed;
+            _arrayInput = string.Join(", ", _values);
+            Recompute();
+        }
+    }
+
+    private void Randomize()
+    {
+        var rng = Random.Shared;
+        _values = Enumerable.Range(0, 9).Select(_ => rng.Next(8, 85)).ToArray();
+        _arrayInput = string.Join(", ", _values);
+        Recompute();
+    }
+
+    private void OnSpeedChanged(ChangeEventArgs e)
+    {
+        if (int.TryParse(e.Value?.ToString(), out int ms))
+            _delayMs = Math.Clamp(ms, 250, 1500);
+    }
+
+    private void StepBack() { StopPlayback(); if (_index > 0) _index--; }
+    private void StepForward() { StopPlayback(); if (_index < _steps.Count - 1) _index++; }
+    private void Reset() { StopPlayback(); _index = 0; }
+
+    private async Task TogglePlay()
+    {
+        if (_isPlaying) { StopPlayback(); return; }
+        if (_index >= _steps.Count - 1) _index = 0;
+
+        _isPlaying = true;
+        _cts = new CancellationTokenSource();
+        var token = _cts.Token;
+        _timer = new PeriodicTimer(TimeSpan.FromMilliseconds(_delayMs));
+
+        try
+        {
+            while (await _timer.WaitForNextTickAsync(token))
+            {
+                if (_index < _steps.Count - 1) { _index++; StateHasChanged(); }
+                else { StopPlayback(); StateHasChanged(); break; }
+            }
+        }
+        catch (OperationCanceledException) { }
+    }
+
+    private void StopPlayback()
+    {
+        _isPlaying = false;
+        _cts?.Cancel();
+        _cts?.Dispose();
+        _cts = null;
+        _timer?.Dispose();
+        _timer = null;
+    }
+
+    public void Dispose() => StopPlayback();
+}

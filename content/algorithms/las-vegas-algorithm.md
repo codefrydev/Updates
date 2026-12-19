@@ -17,7 +17,7 @@ Las Vegas algorithms were introduced by László Babai in 1979 as a counterpart 
 
 ## Las Vegas vs. Monte Carlo
 
-![Step-by-step visualization of Las Vegas algorithm](../../algorithms/gifs/las-vegas-algorithm.gif)
+{{< algo-sim algo="las-vegas-algorithm" family="numerical" gif="../../algorithms/gifs/las-vegas-algorithm.gif" alt="Step-by-step visualization of Las Vegas algorithm" >}}
 
 | Property | Las Vegas Algorithm | Monte Carlo Algorithm |
 | :--- | :--- | :--- |

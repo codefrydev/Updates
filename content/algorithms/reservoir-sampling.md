@@ -17,7 +17,7 @@ cover:
 
 ## Algorithm R (Vitter / Waterman)
 
-![Step-by-step visualization of Reservoir sampling](../../algorithms/gifs/reservoir-sampling.gif)
+{{< algo-sim algo="reservoir-sampling" family="numerical" gif="../../algorithms/gifs/reservoir-sampling.gif" alt="Step-by-step visualization of Reservoir sampling" >}}
 
 The simplest and most widely used method is **Algorithm R**, which processes every item in $O(1)$ time and $O(n)$ total time:
 

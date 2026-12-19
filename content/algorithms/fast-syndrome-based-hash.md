@@ -15,7 +15,7 @@ cover:
 
 ## Compression Function
 
-![Step-by-step visualization of Fast syndrome-based hash](../../algorithms/gifs/fast-syndrome-based-hash.gif)
+{{< algo-sim algo="fast-syndrome-based-hash" family="numerical" gif="../../algorithms/gifs/fast-syndrome-based-hash.gif" alt="Step-by-step visualization of Fast syndrome-based hash" >}}
 
 FSB is parameterized by integers $n, r, w$ where $n > w$, $n / w$ is a power of two, and the input block size $s = w \log_2(n / w) > r$ ensures compression from $s$ bits to $r$ bits.
 

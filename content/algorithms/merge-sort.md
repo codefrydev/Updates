@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Merge Sort](../../algorithms/gifs/merge-sort.gif)
+{{< algo-sim algo="merge-sort" family="sorting" gif="../../algorithms/gifs/merge-sort.gif" alt="Step-by-step visualization of Merge Sort" >}}
 
 1. **Divide**: Split the array of length $n$ into two halves of size $\lfloor n/2 \rfloor$ and $\lceil n/2 \rceil$.
 2. **Conquer**: Recursively sort each half (base case: length $\le 1$).

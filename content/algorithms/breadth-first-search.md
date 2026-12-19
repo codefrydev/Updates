@@ -13,7 +13,7 @@ cover:
 
 **Breadth-first search (BFS)** explores a graph or tree level by level from a starting vertex, visiting all neighbors at distance $k$ before any vertex at distance $k + 1$.
 
-![Step-by-step visualization of Breadth-First Search](../../algorithms/gifs/breadth-first-search.gif)
+{{< algo-sim algo="breadth-first-search" family="graph" gif="../../algorithms/gifs/breadth-first-search.gif" alt="Step-by-step visualization of Breadth-First Search" >}}
 
 ## Properties & Complexity
 

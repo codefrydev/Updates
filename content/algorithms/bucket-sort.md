@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Bucket sort](../../algorithms/gifs/bucket-sort.gif)
+{{< algo-sim algo="bucket-sort" family="sorting" gif="../../algorithms/gifs/bucket-sort.gif" alt="Step-by-step visualization of Bucket sort" >}}
 
 Given an input array $A$ of length $n$ with keys in a known or scanned range $[\min, \max]$ and $k$ buckets:
 

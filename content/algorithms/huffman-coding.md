@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Huffman coding](../../algorithms/gifs/huffman-coding.gif)
+{{< algo-sim algo="huffman-coding" family="compression" gif="../../algorithms/gifs/huffman-coding.gif" alt="Step-by-step visualization of Huffman coding" >}}
 
 1. Count symbol frequencies in the input.
 2. Insert every symbol as a leaf node into a min-priority queue keyed by frequency.

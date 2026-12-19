@@ -15,7 +15,7 @@ The **sort-merge join** (or **merge join**) is a core physical join operator in 
 
 ## How It Works
 
-![Step-by-step visualization of Sort-merge join](../../algorithms/gifs/sort-merge-join.gif)
+{{< algo-sim algo="sort-merge-join" family="sorting" gif="../../algorithms/gifs/sort-merge-join.gif" alt="Step-by-step visualization of Sort-merge join" >}}
 
 1. **Sort Phase:** If $R$ or $S$ is not already sorted on the join key, sort it (typically using external merge sort for disk-resident tables).
    - If an input already arrives in sorted order—for example, from a B+ tree index scan or an upstream operator—the optimizer exploits this **interesting order** and skips the sort.

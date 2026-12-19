@@ -15,7 +15,7 @@ Peterson's algorithm (1981) is a concurrent programming algorithm for **mutual e
 
 ## How It Works
 
-![Step-by-step visualization of Peterson's algorithm](../../algorithms/gifs/petersons-algorithm.gif)
+{{< algo-sim algo="petersons-algorithm" family="numerical" gif="../../algorithms/gifs/petersons-algorithm.gif" alt="Step-by-step visualization of Peterson's algorithm" >}}
 
 The algorithm uses two shared variables:
 - `flag[0]`, `flag[1]`: boolean flags indicating whether process $0$ or $1$ wants to enter the critical section.

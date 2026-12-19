@@ -15,7 +15,7 @@ The **Luhn algorithm** (Hans Peter Luhn, 1954), also known as the **mod-10** alg
 
 ## How It Works
 
-![Step-by-step visualization of Luhn algorithm](../../algorithms/gifs/luhn-algorithm.gif)
+{{< algo-sim algo="luhn-algorithm" family="numerical" gif="../../algorithms/gifs/luhn-algorithm.gif" alt="Step-by-step visualization of Luhn algorithm" >}}
 
 1. Starting from the **rightmost** digit (the check digit) and moving left, double every **second** digit.
 2. If doubling a digit produces a number $> 9$, subtract $9$ (equivalently, sum its two digits).

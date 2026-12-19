@@ -19,7 +19,7 @@ A direct generalization is **$k$-nearest neighbor ($k$-NN) search**, which retur
 
 ## Exact Methods
 
-![Step-by-step visualization of Nearest neighbor search](../../algorithms/gifs/nearest-neighbor-search.gif)
+{{< algo-sim algo="nearest-neighbor-search" family="numerical" gif="../../algorithms/gifs/nearest-neighbor-search.gif" alt="Step-by-step visualization of Nearest neighbor search" >}}
 
 ### Linear Scan
 

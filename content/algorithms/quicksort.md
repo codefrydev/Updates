@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Quicksort](../../algorithms/gifs/quicksort.gif)
+{{< algo-sim algo="quicksort" family="sorting" gif="../../algorithms/gifs/quicksort.gif" alt="Step-by-step visualization of Quicksort" >}}
 
 1. **Choose a pivot** element from the subarray (e.g., median-of-three or random pivot to avoid worst-case $O(n^2)$ on already-sorted input).
 2. **Partition** the subarray so elements $\le \text{pivot}$ are on the left and elements $\ge \text{pivot}$ are on the right.

@@ -13,7 +13,7 @@ cover:
 
 **Insertion sort** builds the final sorted array one element at a time by taking each unsorted element and shifting larger already-sorted elements one position to the right until it reaches its sorted slot.
 
-![Step-by-step visualization of Insertion Sort](../../algorithms/gifs/insertion-sort.gif)
+{{< algo-sim algo="insertion-sort" family="sorting" gif="../../algorithms/gifs/insertion-sort.gif" alt="Step-by-step visualization of Insertion Sort" >}}
 
 ## Why It Matters in Practice
 

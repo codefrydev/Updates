@@ -15,7 +15,7 @@ cover:
 
 ## How the Algorithm Works
 
-![Step-by-step visualization of Gnome sort](../../algorithms/gifs/gnome-sort.gif)
+{{< algo-sim algo="gnome-sort" family="sorting" gif="../../algorithms/gifs/gnome-sort.gif" alt="Step-by-step visualization of Gnome sort" >}}
 
 Maintain an index `pos` starting at `0` (or `1` for non-empty arrays):
 

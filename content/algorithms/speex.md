@@ -17,7 +17,7 @@ Unlike cellular speech codecs that prioritize resilience to bit errors, Speex ta
 
 ## How CELP in Speex Works
 
-![Step-by-step visualization of Speex](../../algorithms/gifs/speex.gif)
+{{< algo-sim algo="speex" family="compression" gif="../../algorithms/gifs/speex.gif" alt="Step-by-step visualization of Speex" >}}
 
 Human speech can be modeled as an excitation signal (vocal cord pulses or turbulent noise) passed through a time-varying vocal tract filter. Speex encodes short frames of audio (typically $20\text{ ms}$, with a look-ahead window for filter interpolation) through the following stages:
 

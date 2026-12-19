@@ -15,7 +15,7 @@ cover:
 
 ## File Format (RFC 1952)
 
-![Step-by-step visualization of Gzip](../../algorithms/gifs/gzip.gif)
+{{< algo-sim algo="gzip" family="compression" gif="../../algorithms/gifs/gzip.gif" alt="Step-by-step visualization of Gzip" >}}
 
 A gzip stream consists of one or more concatenated *members*. All multi-byte integers are stored in **little-endian** byte order.
 

@@ -15,7 +15,7 @@ cover:
 
 ## Design Properties
 
-![Step-by-step visualization of C3 linearization](../../algorithms/gifs/c3-linearization.gif)
+{{< algo-sim algo="c3-linearization" family="numerical" gif="../../algorithms/gifs/c3-linearization.gif" alt="Step-by-step visualization of C3 linearization" >}}
 
 C3 linearization guarantees three consistency properties whenever a valid linearization exists:
 

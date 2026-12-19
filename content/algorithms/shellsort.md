@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Shellsort](../../algorithms/gifs/shellsort.gif)
+{{< algo-sim algo="shellsort" family="sorting" gif="../../algorithms/gifs/shellsort.gif" alt="Step-by-step visualization of Shellsort" >}}
 
 An array is **$h$-sorted** if every interleaved subsequence starting at index $0, 1, \dots, h - 1$ with stride $h$ is individually sorted. Shellsort works by performing gapped insertion sort for each gap $h$ in a chosen decreasing sequence:
 

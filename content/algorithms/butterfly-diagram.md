@@ -15,7 +15,7 @@ In **Fast Fourier Transform (FFT)** algorithms, a **butterfly** is the elementar
 
 ## Mathematical Formulation
 
-![Step-by-step visualization of Butterfly diagram](../../algorithms/gifs/butterfly-diagram.gif)
+{{< algo-sim algo="butterfly-diagram" family="numerical" gif="../../algorithms/gifs/butterfly-diagram.gif" alt="Step-by-step visualization of Butterfly diagram" >}}
 
 ### Radix-2 Decimation-in-Time (DIT)
 

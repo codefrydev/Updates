@@ -15,7 +15,7 @@ cover:
 
 ## How MLP Works
 
-![Step-by-step visualization of Meridian Lossless Packing](../../algorithms/gifs/meridian-lossless-packing.gif)
+{{< algo-sim algo="meridian-lossless-packing" family="compression" gif="../../algorithms/gifs/meridian-lossless-packing.gif" alt="Step-by-step visualization of Meridian Lossless Packing" >}}
 
 PCM audio typically contains strong inter-channel and temporal correlations. MLP removes these redundancies reversibly before entropy coding:
 

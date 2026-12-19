@@ -15,7 +15,7 @@ Numerical and signal algorithms power scientific computing, graphics, audio/vide
 
 ## Linear Algebra & Arithmetic
 
-![Step-by-step visualization of Numerical, Signal Processing, and Computer Vision Algorithms](../../algorithms/gifs/numerical-signal-and-vision.gif)
+{{< algo-sim algo="numerical-signal-and-vision" family="numerical" gif="../../algorithms/gifs/numerical-signal-and-vision.gif" alt="Step-by-step visualization of Numerical, Signal Processing, and Computer Vision Algorithms" >}}
 
 - **Matrix multiplication**: Standard `O(n³)` inner-product multiplication.
 - **Strassen algorithm**: Divide-and-conquer matrix multiplication in `O(n^2.807)`.

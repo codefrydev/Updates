@@ -17,7 +17,7 @@ Unlike Huffman coding—which assigns each symbol an integer number of bits and 
 
 ## How It Works
 
-![Step-by-step visualization of Range encoding](../../algorithms/gifs/range-encoding.gif)
+{{< algo-sim algo="range-encoding" family="compression" gif="../../algorithms/gifs/range-encoding.gif" alt="Step-by-step visualization of Range encoding" >}}
 
 Given an alphabet with cumulative frequency table $C[s] = \sum_{k < s} f[k]$ and total frequency $T = \sum_k f[k]$:
 

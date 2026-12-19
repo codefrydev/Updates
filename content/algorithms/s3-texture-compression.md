@@ -17,7 +17,7 @@ cover:
 
 ## Block Format Overview
 
-![Step-by-step visualization of S3 Texture Compression](../../algorithms/gifs/s3-texture-compression.gif)
+{{< algo-sim algo="s3-texture-compression" family="compression" gif="../../algorithms/gifs/s3-texture-compression.gif" alt="Step-by-step visualization of S3 Texture Compression" >}}
 
 | Format | Direct3D | Block Size | Bits/Pixel | Ratio (vs. 32-bit RGBA) | Best Suited For |
 | :--- | :--- | :--- | :--- | :--- | :--- |

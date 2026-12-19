@@ -15,7 +15,7 @@ cover:
 
 ## Evaluation Strategies Compared
 
-![Step-by-step visualization of Lazy evaluation](../../algorithms/gifs/lazy-evaluation.gif)
+{{< algo-sim algo="lazy-evaluation" family="numerical" gif="../../algorithms/gifs/lazy-evaluation.gif" alt="Step-by-step visualization of Lazy evaluation" >}}
 
 | Strategy | When Arguments Evaluate | Repeated Evaluations | Typical Languages |
 | :--- | :--- | :--- | :--- |

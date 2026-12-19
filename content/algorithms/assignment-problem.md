@@ -21,7 +21,7 @@ In graph theory, this is equivalent to finding a **minimum-weight perfect matchi
 
 ## Variants and Linear Programming Formulation
 
-![Step-by-step visualization of Assignment problem](../../algorithms/gifs/assignment-problem.gif)
+{{< algo-sim algo="assignment-problem" family="graph" gif="../../algorithms/gifs/assignment-problem.gif" alt="Step-by-step visualization of Assignment problem" >}}
 
 - **Balanced vs. Unbalanced**: If $\lvert A \rvert \ne \lvert T \rvert$, the problem is *unbalanced*. Adding dummy nodes with zero-cost edges (or dummy edges with $\infty$ cost if a matching is forbidden) reduces it to the balanced case.
 - **Maximization**: Maximizing profit $W_{ij}$ reduces to minimization by replacing costs with $C_{ij} = M - W_{ij}$ for $M = \max_{u,v} W_{uv}$.

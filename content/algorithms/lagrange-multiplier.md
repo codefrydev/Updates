@@ -15,7 +15,7 @@ The method of **Lagrange multipliers** finds local maxima and minima of a differ
 
 ## The Lagrangian
 
-![Step-by-step visualization of Lagrange multiplier](../../algorithms/gifs/lagrange-multiplier.gif)
+{{< algo-sim algo="lagrange-multiplier" family="optimization" gif="../../algorithms/gifs/lagrange-multiplier.gif" alt="Step-by-step visualization of Lagrange multiplier" >}}
 
 Introduce one scalar multiplier $\lambda_i$ per constraint and define the **Lagrangian**:
 

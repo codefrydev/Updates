@@ -15,7 +15,7 @@ cover:
 
 ## Update Rule
 
-![Step-by-step visualization of Gradient descent](../../algorithms/gifs/gradient-descent.gif)
+{{< algo-sim algo="gradient-descent" family="optimization" gif="../../algorithms/gifs/gradient-descent.gif" alt="Step-by-step visualization of Gradient descent" >}}
 
 Given an initial guess $\mathbf{x}_0$ and a positive step size (**learning rate**) $\eta_n > 0$:
 

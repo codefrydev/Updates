@@ -13,7 +13,7 @@ cover:
 
 The **Floyd–Warshall algorithm** computes shortest paths between **all pairs** of vertices in a weighted directed graph in $O(\lvert V \rvert^3)$ time, handling positive or negative edge weights (provided there are no negative-weight cycles).
 
-![Step-by-step visualization of Floyd-Warshall Algorithm](../../algorithms/gifs/floyd-warshall-algorithm.gif)
+{{< algo-sim algo="floyd-warshall-algorithm" family="graph" gif="../../algorithms/gifs/floyd-warshall-algorithm.gif" alt="Step-by-step visualization of Floyd-Warshall Algorithm" >}}
 
 ## Dynamic Programming Recurrence
 

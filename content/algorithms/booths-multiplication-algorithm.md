@@ -15,7 +15,7 @@ cover:
 
 ## Mathematical Basis
 
-![Step-by-step visualization of Booth's multiplication algorithm](../../algorithms/gifs/booths-multiplication-algorithm.gif)
+{{< algo-sim algo="booths-multiplication-algorithm" family="numerical" gif="../../algorithms/gifs/booths-multiplication-algorithm.gif" alt="Step-by-step visualization of Booth's multiplication algorithm" >}}
 
 Any contiguous block of $k$ ones in a binary multiplier—say from bit position $j$ down to $i$—can be rewritten as a difference of two powers of two:
 

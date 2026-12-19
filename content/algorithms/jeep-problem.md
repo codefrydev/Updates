@@ -20,7 +20,7 @@ The problem has two standard variants:
 
 ## Optimal Strategy and Closed-Form Distances
 
-![Step-by-step visualization of Jeep problem](../../algorithms/gifs/jeep-problem.gif)
+{{< algo-sim algo="jeep-problem" family="numerical" gif="../../algorithms/gifs/jeep-problem.gif" alt="Step-by-step visualization of Jeep problem" >}}
 
 ### Exploring the Desert
 

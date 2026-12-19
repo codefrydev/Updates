@@ -15,7 +15,7 @@ The **push–relabel algorithm** (also called the **preflow–push algorithm**) 
 
 ## Definitions and Invariants
 
-![Step-by-step visualization of Push–relabel maximum flow algorithm](../../algorithms/gifs/push-relabel-maximum-flow-algorithm.gif)
+{{< algo-sim algo="push-relabel-maximum-flow-algorithm" family="graph" gif="../../algorithms/gifs/push-relabel-maximum-flow-algorithm.gif" alt="Step-by-step visualization of Push–relabel maximum flow algorithm" >}}
 
 For a preflow $f : V \times V \to \mathbb{R}$:
 

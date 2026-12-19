@@ -26,7 +26,7 @@ An analogous condition (with inequalities reversed) defines unimodality for a mi
 
 ## How It Works
 
-![Step-by-step visualization of Ternary search](../../algorithms/gifs/ternary-search.gif)
+{{< algo-sim algo="ternary-search" family="numerical" gif="../../algorithms/gifs/ternary-search.gif" alt="Step-by-step visualization of Ternary search" >}}
 
 At each step, the current interval $[l, r]$ is partitioned into three equal parts using two interior probe points:
 

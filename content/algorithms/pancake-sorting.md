@@ -17,7 +17,7 @@ The minimum number of flips required in the worst case to sort any permutation o
 
 ## How the Baseline Algorithm Works
 
-![Step-by-step visualization of Pancake sorting](../../algorithms/gifs/pancake-sorting.gif)
+{{< algo-sim algo="pancake-sorting" family="sorting" gif="../../algorithms/gifs/pancake-sorting.gif" alt="Step-by-step visualization of Pancake sorting" >}}
 
 A simple $O(n^2)$-time, $(2n - 3)$-flip algorithm mirrors selection sort by placing the largest unsorted element into its final position one at a time:
 

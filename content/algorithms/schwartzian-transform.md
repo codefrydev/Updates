@@ -19,7 +19,7 @@ Popularized by Randal L. Schwartz in Perl in 1994, the same pattern appears acro
 
 ## How It Works
 
-![Step-by-step visualization of Schwartzian transform](../../algorithms/gifs/schwartzian-transform.gif)
+{{< algo-sim algo="schwartzian-transform" family="sorting" gif="../../algorithms/gifs/schwartzian-transform.gif" alt="Step-by-step visualization of Schwartzian transform" >}}
 
 Given an input list $[x_1, x_2, \dots, x_n]$ and a key function $k$:
 

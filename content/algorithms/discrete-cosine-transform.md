@@ -15,7 +15,7 @@ The **Discrete Cosine Transform (DCT)** expresses a finite sequence of real numb
 
 ## Orthonormal DCT-II and Inverse (DCT-III)
 
-![Step-by-step visualization of Discrete cosine transform](../../algorithms/gifs/discrete-cosine-transform.gif)
+{{< algo-sim algo="discrete-cosine-transform" family="numerical" gif="../../algorithms/gifs/discrete-cosine-transform.gif" alt="Step-by-step visualization of Discrete cosine transform" >}}
 
 Among the eight standard DCT variants, **DCT-II** is the standard forward transform and **DCT-III** is its inverse (**IDCT**). For an input sequence $x_0, x_1, \dots, x_{N-1}$, the orthonormal 1D DCT-II is:
 

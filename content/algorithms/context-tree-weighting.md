@@ -15,7 +15,7 @@ cover:
 
 ## How Context Tree Weighting Works
 
-![Step-by-step visualization of Context tree weighting](../../algorithms/gifs/context-tree-weighting.gif)
+{{< algo-sim algo="context-tree-weighting" family="compression" gif="../../algorithms/gifs/context-tree-weighting.gif" alt="Step-by-step visualization of Context tree weighting" >}}
 
 Given a binary sequence $x_1 x_2 \dots x_n$ and a maximum context depth $D$, CTW maintains a binary **context tree** of depth $D$. Each node $s$ corresponds to a suffix (context) of up to $D$ recent bits and stores:
 

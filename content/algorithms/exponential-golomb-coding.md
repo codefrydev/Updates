@@ -15,7 +15,7 @@ cover:
 
 ## Order-0 Unsigned Encoding
 
-![Step-by-step visualization of Exponential-Golomb coding](../../algorithms/gifs/exponential-golomb-coding.gif)
+{{< algo-sim algo="exponential-golomb-coding" family="compression" gif="../../algorithms/gifs/exponential-golomb-coding.gif" alt="Step-by-step visualization of Exponential-Golomb coding" >}}
 
 To encode a nonnegative integer $x \ge 0$ in order-$0$ Exp-Golomb:
 

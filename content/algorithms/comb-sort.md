@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Comb sort](../../algorithms/gifs/comb-sort.gif)
+{{< algo-sim algo="comb-sort" family="sorting" gif="../../algorithms/gifs/comb-sort.gif" alt="Step-by-step visualization of Comb sort" >}}
 
 In standard bubble sort (`gap = 1`), large values near the front ("rabbits") move to the end in one pass, but small values near the end ("turtles") creep toward the front at only one position per pass.
 

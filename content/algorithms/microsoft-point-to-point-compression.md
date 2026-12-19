@@ -15,7 +15,7 @@ cover:
 
 ## How MPPC Works
 
-![Step-by-step visualization of Microsoft Point-to-Point Compression](../../algorithms/gifs/microsoft-point-to-point-compression.gif)
+{{< algo-sim algo="microsoft-point-to-point-compression" family="compression" gif="../../algorithms/gifs/microsoft-point-to-point-compression.gif" alt="Step-by-step visualization of Microsoft Point-to-Point Compression" >}}
 
 MPPC maintains a circular **8,192-byte history buffer** shared between sender and receiver across consecutive packets:
 

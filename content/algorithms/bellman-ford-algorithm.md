@@ -15,7 +15,7 @@ The **Bellman–Ford algorithm** computes shortest paths from a single source ve
 
 ## How It Works
 
-![Step-by-step visualization of Bellman-Ford Algorithm](../../algorithms/gifs/bellman-ford-algorithm.gif)
+{{< algo-sim algo="bellman-ford-algorithm" family="graph" gif="../../algorithms/gifs/bellman-ford-algorithm.gif" alt="Step-by-step visualization of Bellman-Ford Algorithm" >}}
 
 1. Initialize `dist[source] = 0` and `dist[v] = ∞` for all other vertices.
 2. Perform $\lvert V \rvert - 1$ passes over all edges $(u, v, w)$: if `dist[u] + w < dist[v]`, update `dist[v] = dist[u] + w`. (Any simple shortest path has at most $\lvert V \rvert - 1$ edges.)

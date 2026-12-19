@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Xiaolin Wu's line algorithm](../../algorithms/gifs/xiaolin-wus-line-algorithm.gif)
+{{< algo-sim algo="xiaolin-wus-line-algorithm" family="numerical" gif="../../algorithms/gifs/xiaolin-wus-line-algorithm.gif" alt="Step-by-step visualization of Xiaolin Wu's line algorithm" >}}
 
 Assume a shallow line where $\lvert \Delta y \rvert \le \lvert \Delta x \rvert$ and $x_0 < x_1$, with slope
 

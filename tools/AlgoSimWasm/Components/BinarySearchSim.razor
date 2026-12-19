@@ -1,0 +1,120 @@
+@namespace AlgoSimWasm.Components
+@implements IDisposable
+
+<div class="algosim-card">
+    <div class="algosim-header">
+        <div>
+            <div class="algosim-title">Binary Search &bull; Step @Current.StepNumber / @(Math.Max(0, _steps.Count - 1)): @Current.Title</div>
+            <div class="algosim-detail">@Current.Detail</div>
+        </div>
+        <div class="algosim-controls">
+            <button type="button" class="algosim-btn" @onclick="StepBack" disabled="@(_index <= 0)">&lsaquo; Back</button>
+            <button type="button" class="algosim-btn algosim-btn-primary" @onclick="TogglePlay">
+                @(_isPlaying ? "Pause" : (_index >= _steps.Count - 1 ? "Replay" : "Play"))
+            </button>
+            <button type="button" class="algosim-btn" @onclick="StepForward" disabled="@(_index >= _steps.Count - 1)">Next &rsaquo;</button>
+            <button type="button" class="algosim-btn" @onclick="Reset">Reset</button>
+        </div>
+    </div>
+
+    <div class="algosim-toolbar">
+        <label class="algosim-field">
+            Target:
+            <input type="number" class="algosim-input-sm" value="@_target" @onchange="OnTargetChanged" />
+        </label>
+        <span class="algosim-hint">Try any number (e.g. 41, 12, or 50 for not-found)</span>
+    </div>
+
+    <div class="algosim-panel">
+        <div class="algosim-cells">
+            @for (int i = 0; i < _array.Length; i++)
+            {
+                bool inRange = i >= Current.Left && i <= Current.Right;
+                bool isMid = Current.Mid == i;
+                bool isFound = Current.Found && isMid;
+
+                string cls = isFound ? "cell-found"
+                    : isMid ? "cell-mid"
+                    : inRange ? "cell-range"
+                    : "cell-discarded";
+
+                <div class="algosim-cell-wrap">
+                    <span class="algosim-cell-idx">@i</span>
+                    <div class="algosim-cell @cls">@_array[i]</div>
+                    <div class="algosim-ptrs">
+                        @if (i == Current.Left) { <span class="ptr ptr-lr">L</span> }
+                        @if (i == Current.Mid) { <span class="ptr @(isFound ? "ptr-found" : "ptr-mid")">M</span> }
+                        @if (i == Current.Right) { <span class="ptr ptr-lr">R</span> }
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@code {
+    private readonly int[] _array = BinarySearchEngine.DefaultArray;
+    private IReadOnlyList<BinarySearchStep> _steps = [];
+    private int _target = 41;
+    private int _index;
+    private bool _isPlaying;
+    private PeriodicTimer? _timer;
+    private CancellationTokenSource? _cts;
+
+    private BinarySearchStep Current => _steps[_index];
+
+    protected override void OnInitialized() => Recompute();
+
+    private void Recompute()
+    {
+        StopPlayback();
+        _steps = BinarySearchEngine.Run(_array, _target);
+        _index = 0;
+    }
+
+    private void OnTargetChanged(ChangeEventArgs e)
+    {
+        if (int.TryParse(e.Value?.ToString(), out int t))
+        {
+            _target = t;
+            Recompute();
+        }
+    }
+
+    private void StepBack() { StopPlayback(); if (_index > 0) _index--; }
+    private void StepForward() { StopPlayback(); if (_index < _steps.Count - 1) _index++; }
+    private void Reset() { StopPlayback(); _index = 0; }
+
+    private async Task TogglePlay()
+    {
+        if (_isPlaying) { StopPlayback(); return; }
+        if (_index >= _steps.Count - 1) _index = 0;
+
+        _isPlaying = true;
+        _cts = new CancellationTokenSource();
+        var token = _cts.Token;
+        _timer = new PeriodicTimer(TimeSpan.FromMilliseconds(950));
+
+        try
+        {
+            while (await _timer.WaitForNextTickAsync(token))
+            {
+                if (_index < _steps.Count - 1) { _index++; StateHasChanged(); }
+                else { StopPlayback(); StateHasChanged(); break; }
+            }
+        }
+        catch (OperationCanceledException) { }
+    }
+
+    private void StopPlayback()
+    {
+        _isPlaying = false;
+        _cts?.Cancel();
+        _cts?.Dispose();
+        _cts = null;
+        _timer?.Dispose();
+        _timer = null;
+    }
+
+    public void Dispose() => StopPlayback();
+}

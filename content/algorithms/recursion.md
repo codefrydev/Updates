@@ -15,7 +15,7 @@ cover:
 
 ## Key Principles
 
-![Step-by-step visualization of Recursion](../../algorithms/gifs/recursion.gif)
+{{< algo-sim algo="recursion" family="numerical" gif="../../algorithms/gifs/recursion.gif" alt="Step-by-step visualization of Recursion" >}}
 
 1. **Base case**: Terminates recursion; omitting or missing it causes a `StackOverflowException`.
 2. **Progress toward base case**: Every recursive step must strictly reduce the problem size.

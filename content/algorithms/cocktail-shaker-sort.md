@@ -17,7 +17,7 @@ Standard bubble sort moves large elements ("rabbits") to the end in a single pas
 
 ## How It Works
 
-![Step-by-step visualization of Cocktail shaker sort](../../algorithms/gifs/cocktail-shaker-sort.gif)
+{{< algo-sim algo="cocktail-shaker-sort" family="sorting" gif="../../algorithms/gifs/cocktail-shaker-sort.gif" alt="Step-by-step visualization of Cocktail shaker sort" >}}
 
 Maintain active bounds $[\text{left}, \text{right}]$ initialized to $[0, n - 1]$:
 

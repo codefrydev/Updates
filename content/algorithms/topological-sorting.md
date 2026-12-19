@@ -13,7 +13,7 @@ cover:
 
 A **topological sort** of a Directed Acyclic Graph (DAG) is a linear ordering of its vertices such that for every directed edge $u \to v$, vertex $u$ appears before $v$. A graph has a topological ordering if and only if it is a **DAG** (contains no directed cycles).
 
-![Step-by-step visualization of Topological Sorting](../../algorithms/gifs/topological-sorting.gif)
+{{< algo-sim algo="topological-sorting" family="graph" gif="../../algorithms/gifs/topological-sorting.gif" alt="Step-by-step visualization of Topological Sorting" >}}
 
 ## Common Uses & Complexity
 

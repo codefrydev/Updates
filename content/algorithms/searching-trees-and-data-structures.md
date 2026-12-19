@@ -15,7 +15,7 @@ Efficient lookup, range queries, and integrity verification rely on choosing the
 
 ## Searching Algorithms
 
-![Step-by-step visualization of Searching, Trees, Hashing, and Data Structures](../../algorithms/gifs/searching-trees-and-data-structures.gif)
+{{< algo-sim algo="searching-trees-and-data-structures" family="search" gif="../../algorithms/gifs/searching-trees-and-data-structures.gif" alt="Step-by-step visualization of Searching, Trees, Hashing, and Data Structures" >}}
 
 - **Linear search**: Sequential scan (`O(n)`), works on unsorted data.
 - **Binary search algorithm**: Halves sorted search intervals (`O(log n)`).

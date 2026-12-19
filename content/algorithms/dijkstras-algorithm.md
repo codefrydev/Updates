@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Dijkstra's algorithm](../../algorithms/gifs/dijkstras-algorithm.gif)
+{{< algo-sim algo="dijkstras-algorithm" family="graph" gif="../../algorithms/gifs/dijkstras-algorithm.gif" alt="Step-by-step visualization of Dijkstra's algorithm" >}}
 
 The algorithm maintains a tentative distance `dist[v]` for each vertex (initialized to $0$ for `source` and $\infty$ elsewhere) and a min-priority queue of candidate vertices:
 

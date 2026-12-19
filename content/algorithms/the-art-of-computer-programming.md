@@ -15,7 +15,7 @@ cover:
 
 ## Structure of the Monograph
 
-![Step-by-step visualization of The Art of Computer Programming](../../algorithms/gifs/the-art-of-computer-programming.gif)
+{{< algo-sim algo="the-art-of-computer-programming" family="numerical" gif="../../algorithms/gifs/the-art-of-computer-programming.gif" alt="Step-by-step visualization of The Art of Computer Programming" >}}
 
 | Volume | Title | Core Topics |
 | --- | --- | --- |

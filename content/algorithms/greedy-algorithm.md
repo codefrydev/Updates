@@ -15,7 +15,7 @@ A **greedy algorithm** builds a solution step by step, always making the choice 
 
 ## When Greedy Is Optimal
 
-![Step-by-step visualization of Greedy algorithm](../../algorithms/gifs/greedy-algorithm.gif)
+{{< algo-sim algo="greedy-algorithm" family="numerical" gif="../../algorithms/gifs/greedy-algorithm.gif" alt="Step-by-step visualization of Greedy algorithm" >}}
 
 A greedy strategy yields a global optimum when the problem exhibits both:
 

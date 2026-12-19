@@ -15,7 +15,7 @@ The **Lucas–Kanade method** is a differential optical flow algorithm that esti
 
 ## Mathematical Formulation
 
-![Step-by-step visualization of Lucas–Kanade method](../../algorithms/gifs/lucas-kanade-method.gif)
+{{< algo-sim algo="lucas-kanade-method" family="numerical" gif="../../algorithms/gifs/lucas-kanade-method.gif" alt="Step-by-step visualization of Lucas–Kanade method" >}}
 
 ### Brightness Constancy and Linearization
 

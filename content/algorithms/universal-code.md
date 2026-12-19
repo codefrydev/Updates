@@ -31,7 +31,7 @@ $$
 
 ## Common Universal Codes
 
-![Step-by-step visualization of Universal code](../../algorithms/gifs/universal-code.gif)
+{{< algo-sim algo="universal-code" family="compression" gif="../../algorithms/gifs/universal-code.gif" alt="Step-by-step visualization of Universal code" >}}
 
 | Code | Codeword Length $\ell(n)$ for $n \ge 1$ | Asymptotically Optimal? | Key Property |
 | --- | --- | --- | --- |

@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Dekker's algorithm](../../algorithms/gifs/dekkers-algorithm.gif)
+{{< algo-sim algo="dekkers-algorithm" family="numerical" gif="../../algorithms/gifs/dekkers-algorithm.gif" alt="Step-by-step visualization of Dekker's algorithm" >}}
 
 Two threads, $P_0$ and $P_1$, share three variables:
 - `wantsToEnter[0]` and `wantsToEnter[1]`: booleans initialized to `false`, indicating intent to enter the critical section.

@@ -17,7 +17,7 @@ Its standard variant, **Reverse Cuthill–McKee (RCM)** (George and Liu, 1971), 
 
 ## Bandwidth and Level Structures
 
-![Step-by-step visualization of Cuthill–McKee algorithm](../../algorithms/gifs/cuthill-mckee-algorithm.gif)
+{{< algo-sim algo="cuthill-mckee-algorithm" family="graph" gif="../../algorithms/gifs/cuthill-mckee-algorithm.gif" alt="Step-by-step visualization of Cuthill–McKee algorithm" >}}
 
 Given an $n \times n$ symmetric matrix $A$, define its adjacency graph $G = (V, E)$ where $(u, v) \in E$ iff $A_{uv} \neq 0$ and $u \neq v$. The **bandwidth** of $A$ under a vertex ordering $\pi$ is:
 

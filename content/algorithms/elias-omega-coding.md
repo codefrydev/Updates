@@ -15,7 +15,7 @@ cover:
 
 ## Encoding & Decoding
 
-![Step-by-step visualization of Elias omega coding](../../algorithms/gifs/elias-omega-coding.gif)
+{{< algo-sim algo="elias-omega-coding" family="compression" gif="../../algorithms/gifs/elias-omega-coding.gif" alt="Step-by-step visualization of Elias omega coding" >}}
 
 **Encoding a positive integer $N \ge 1$**:
 1. Start with a terminating `0` bit at the end of the code.

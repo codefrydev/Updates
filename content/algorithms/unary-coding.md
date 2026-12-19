@@ -23,7 +23,7 @@ cover:
 
 ## Mathematical Properties
 
-![Step-by-step visualization of Unary coding](../../algorithms/gifs/unary-coding.gif)
+{{< algo-sim algo="unary-coding" family="compression" gif="../../algorithms/gifs/unary-coding.gif" alt="Step-by-step visualization of Unary coding" >}}
 
 - **Optimality**: For strictly positive integers, unary coding is an optimal symbol-by-symbol prefix code for the dyadic geometric distribution:
   $$

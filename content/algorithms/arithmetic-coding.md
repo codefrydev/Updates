@@ -21,7 +21,7 @@ even when symbol probabilities are highly skewed or are not powers of $2$.
 
 ## How It Works
 
-![Step-by-step visualization of Arithmetic coding](../../algorithms/gifs/arithmetic-coding.gif)
+{{< algo-sim algo="arithmetic-coding" family="compression" gif="../../algorithms/gifs/arithmetic-coding.gif" alt="Step-by-step visualization of Arithmetic coding" >}}
 
 Starting with the unit interval $[\text{low}, \text{high}) = [0, 1)$, each symbol narrows the active interval to a subinterval proportional to its probability. Given a cumulative probability distribution where symbol $s$ occupies $[C_s, C_s + P_s)$:
 

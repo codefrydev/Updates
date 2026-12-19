@@ -15,7 +15,7 @@ cover:
 
 ## Schemata, Order, and Defining Length
 
-![Step-by-step visualization of Holland's schema theorem](../../algorithms/gifs/hollands-schema-theorem.gif)
+{{< algo-sim algo="hollands-schema-theorem" family="optimization" gif="../../algorithms/gifs/hollands-schema-theorem.gif" alt="Step-by-step visualization of Holland's schema theorem" >}}
 
 A **schema** $H$ is a template over the alphabet $\{0, 1, *\}$ of length $\ell$, where `*` acts as a wildcard matching either `0` or `1`. For example, with $\ell = 6$, the schema `1*10*1` matches the $2^2 = 4$ strings `{101001, 101011, 111001, 111011}`.
 

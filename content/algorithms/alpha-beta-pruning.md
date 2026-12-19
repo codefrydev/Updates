@@ -15,7 +15,7 @@ cover:
 
 ## How It Works
 
-![Step-by-step visualization of Alpha–beta pruning](../../algorithms/gifs/alpha-beta-pruning.gif)
+{{< algo-sim algo="alpha-beta-pruning" family="optimization" gif="../../algorithms/gifs/alpha-beta-pruning.gif" alt="Step-by-step visualization of Alpha–beta pruning" >}}
 
 Minimax alternates between a **maximizing** player (trying to maximize the evaluation score) and a **minimizing** player (trying to minimize it). Alpha–beta pruning tracks two bounds along the current search path:
 

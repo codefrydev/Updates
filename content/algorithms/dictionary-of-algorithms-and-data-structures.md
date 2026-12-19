@@ -15,7 +15,7 @@ A **data structure** is a concrete organization of data in memory together with 
 
 ## Memory Layout Paradigms
 
-![Step-by-step visualization of Dictionary of Algorithms and Data Structures](../../algorithms/gifs/dictionary-of-algorithms-and-data-structures.gif)
+{{< algo-sim algo="dictionary-of-algorithms-and-data-structures" family="numerical" gif="../../algorithms/gifs/dictionary-of-algorithms-and-data-structures.gif" alt="Step-by-step visualization of Dictionary of Algorithms and Data Structures" >}}
 
 Nearly all data structures are built from two physical memory strategies:
 

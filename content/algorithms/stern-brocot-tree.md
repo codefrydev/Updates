@@ -15,7 +15,7 @@ The **Stern–Brocot tree** is an infinite complete binary search tree whose ver
 
 ## Generating Rule via Mediants
 
-![Step-by-step visualization of Stern–Brocot tree](../../algorithms/gifs/stern-brocot-tree.gif)
+{{< algo-sim algo="stern-brocot-tree" family="numerical" gif="../../algorithms/gifs/stern-brocot-tree.gif" alt="Step-by-step visualization of Stern–Brocot tree" >}}
 
 Every node in the tree is associated with a triple of fractions $\left(\frac{a}{b}, \frac{c}{d}, \frac{e}{f}\right)$, where $\frac{c}{d}$ is the node's value, $\frac{a}{b}$ is its closest smaller ancestor (initially $\frac{0}{1}$), and $\frac{e}{f}$ is its closest larger ancestor (initially $\frac{1}{0}$, representing $+\infty$). The node's value is always the **mediant** of its bounds:
 

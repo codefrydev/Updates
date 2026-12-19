@@ -15,7 +15,7 @@ cover:
 
 ## Encoding & Decoding
 
-![Step-by-step visualization of Elias delta coding](../../algorithms/gifs/elias-delta-coding.gif)
+{{< algo-sim algo="elias-delta-coding" family="compression" gif="../../algorithms/gifs/elias-delta-coding.gif" alt="Step-by-step visualization of Elias delta coding" >}}
 
 Let $N = \lfloor \log_2 x \rfloor$ (so $2^N \le x < 2^{N+1}$), and let $L = \lfloor \log_2 (N + 1) \rfloor$.
 

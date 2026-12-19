@@ -18,7 +18,7 @@ A **$k$-d tree** (short for *$k$-dimensional tree*) is a space-partitioning bina
 
 ## Construction
 
-![Step-by-step visualization of K-d tree](../../algorithms/gifs/k-d-tree.gif)
+{{< algo-sim algo="k-d-tree" family="numerical" gif="../../algorithms/gifs/k-d-tree.gif" alt="Step-by-step visualization of K-d tree" >}}
 
 A balanced $k$-d tree is built recursively from a static point set:
 

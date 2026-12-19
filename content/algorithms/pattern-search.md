@@ -15,7 +15,7 @@ In string matching, the **Boyer–Moore pattern search algorithm** locates all o
 
 ## How It Works
 
-![Step-by-step visualization of Pattern search](../../algorithms/gifs/pattern-search.gif)
+{{< algo-sim algo="pattern-search" family="optimization" gif="../../algorithms/gifs/pattern-search.gif" alt="Step-by-step visualization of Pattern search" >}}
 
 At alignment $s \in [0, n - m]$, the algorithm compares $P[j]$ against $T[s + j]$ for $j = m - 1$ down to $0$:
 - If $j$ reaches $-1$, a match is found at index $s$.

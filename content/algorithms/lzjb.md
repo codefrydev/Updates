@@ -15,7 +15,7 @@ cover:
 
 ## How LZJB Works
 
-![Step-by-step visualization of LZJB](../../algorithms/gifs/lzjb.gif)
+{{< algo-sim algo="lzjb" family="compression" gif="../../algorithms/gifs/lzjb.gif" alt="Step-by-step visualization of LZJB" >}}
 
 LZJB operates on fixed-size blocks and encodes a stream of **copymap** control bytes, each governing the next 8 items (from least-significant bit to most-significant bit):
 

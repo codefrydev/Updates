@@ -15,7 +15,7 @@ cover:
 
 ## Common Growth Regimes
 
-![Step-by-step visualization of Combinatorial explosion](../../algorithms/gifs/combinatorial-explosion.gif)
+{{< algo-sim algo="combinatorial-explosion" family="numerical" gif="../../algorithms/gifs/combinatorial-explosion.gif" alt="Step-by-step visualization of Combinatorial explosion" >}}
 
 | Structure | Count for size $n$ | Example |
 | --- | --- | --- |

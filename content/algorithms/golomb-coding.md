@@ -17,7 +17,7 @@ When the tunable divisor parameter $M$ is restricted to a power of two ($M = 2^k
 
 ## How Golomb Coding Works
 
-![Step-by-step visualization of Golomb coding](../../algorithms/gifs/golomb-coding.gif)
+{{< algo-sim algo="golomb-coding" family="compression" gif="../../algorithms/gifs/golomb-coding.gif" alt="Step-by-step visualization of Golomb coding" >}}
 
 Given a tunable integer parameter $M \ge 1$, any non-negative integer $x \ge 0$ is split into:
 
