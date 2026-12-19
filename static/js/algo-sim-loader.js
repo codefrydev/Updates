@@ -1,5 +1,47 @@
 (() => {
   let bootPromise = null;
+  const MAX_CONCURRENT = 6;
+  let activeCount = 0;
+  const queue = [];
+
+  function enqueueFetch(fn) {
+    return new Promise((resolve, reject) => {
+      const run = () => {
+        activeCount++;
+        fn()
+          .then(resolve, reject)
+          .finally(() => {
+            activeCount--;
+            if (queue.length > 0) queue.shift()();
+          });
+      };
+      if (activeCount < MAX_CONCURRENT) run();
+      else queue.push(run);
+    });
+  }
+
+  async function fetchWithRetry(url, integrity) {
+    const delays = [0, 250, 700, 1500];
+    let lastErr;
+    for (let attempt = 0; attempt < delays.length; attempt++) {
+      if (delays[attempt] > 0) {
+        await new Promise((r) => setTimeout(r, delays[attempt]));
+      }
+      try {
+        const opts = integrity ? { integrity, cache: 'no-cache' } : { cache: 'no-cache' };
+        const res = await fetch(url, opts);
+        if (res.ok) return res;
+        if (res.status === 503 || res.status === 429 || res.status >= 500) {
+          lastErr = new Error(`HTTP ${res.status} fetching ${url}`);
+          continue;
+        }
+        return res;
+      } catch (err) {
+        lastErr = err;
+      }
+    }
+    throw lastErr || new Error(`Failed to fetch ${url}`);
+  }
 
   function ensureCss(baseUrl) {
     if (document.querySelector('link[data-algosim-css]')) return;
@@ -33,21 +75,28 @@
 
         try {
           await window.Blazor.start({
-            loadBootResource: (type, name, defaultUri) => {
-              if (defaultUri.startsWith('http://') || defaultUri.startsWith('https://')) {
-                return defaultUri;
+            loadBootResource: (type, name, defaultUri, integrity) => {
+              let resolved = defaultUri;
+              if (!defaultUri.startsWith('http://') && !defaultUri.startsWith('https://')) {
+                if (defaultUri.startsWith('_content/') || name.startsWith('_content/')) {
+                  resolved = `${baseUrl}${defaultUri.startsWith('_content/') ? defaultUri : name}`;
+                } else if (defaultUri.startsWith('_framework/')) {
+                  resolved = `${baseUrl}${defaultUri}`;
+                } else {
+                  resolved = `${baseUrl}_framework/${name}`;
+                }
               }
-              if (defaultUri.startsWith('_content/') || name.startsWith('_content/')) {
-                return `${baseUrl}${defaultUri.startsWith('_content/') ? defaultUri : name}`;
+
+              // Throttle and retry .wasm / .dat / assembly fetches so GitHub Pages doesn't 503 under burst load
+              if (type === 'assembly' || type === 'pdb' || resolved.endsWith('.wasm') || resolved.endsWith('.dat')) {
+                return enqueueFetch(() => fetchWithRetry(resolved, integrity));
               }
-              if (defaultUri.startsWith('_framework/')) {
-                return `${baseUrl}${defaultUri}`;
-              }
-              return `${baseUrl}_framework/${name}`;
+              return resolved;
             }
           });
           resolve();
         } catch (err) {
+          bootPromise = null;
           reject(err);
         } finally {
           if (existingBase) {
@@ -58,7 +107,10 @@
           }
         }
       };
-      script.onerror = () => reject(new Error('Failed to load Blazor WASM runtime.'));
+      script.onerror = () => {
+        bootPromise = null;
+        reject(new Error('Failed to load interactive runtime.'));
+      };
       document.body.appendChild(script);
     });
 
