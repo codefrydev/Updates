@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A decimal check-digit checksum algorithm using the dihedral group D5 to detect all single-digit and adjacent transposition errors."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Verhoeff algorithm", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/verhoeff-algorithm.png"
+    alt: "Verhoeff algorithm algorithm thumbnail"
 ---
 
 The **Verhoeff algorithm**, published by Jacobus Verhoeff in 1969, is a decimal check-digit algorithm that detects **100% of single-digit substitution errors** and **100% of adjacent two-digit transposition errors**. Unlike simpler modular checksums (such as the Luhn algorithm, which fails on transpositions like `09` $\leftrightarrow$ `90`), the Verhoeff algorithm operates over the non-commutative **dihedral group $D_5$** of order 10.

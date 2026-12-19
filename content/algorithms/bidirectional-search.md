@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Bidirectional search runs two simultaneous searches—forward from the start and backward from the goal—to reduce shortest-path search complexity from O(b^d) to O(b^(d/2))."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Bidirectional search", "Shortest Path", "Graph Search", "Breadth-First Search", "Meet in the Middle"]
+cover:
+    image: "algorithms/covers/bidirectional-search.png"
+    alt: "Bidirectional search algorithm thumbnail"
 ---
 
 **Bidirectional search** is a graph search strategy that finds a shortest path from a start vertex $s$ to a goal vertex $t$ by running two simultaneous searches: a **forward search** from $s$ along outgoing edges, and a **backward search** from $t$ along incoming edges (reversed arcs in a directed graph). When the two search frontiers meet, the shortest path is reconstructed by joining the forward prefix and the backward suffix.

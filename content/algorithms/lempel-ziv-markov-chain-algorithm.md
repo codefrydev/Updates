@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "LZMA is a high-ratio lossless compression algorithm combining a large-dictionary LZ77 matcher with a context-modeled adaptive binary range coder."
 tags: ["Algorithms", "Compression"]
 keywords: ["LZMA", "Lempel–Ziv–Markov chain algorithm", "Range coding", "7-Zip", "Compression"]
+cover:
+    image: "algorithms/covers/lempel-ziv-markov-chain-algorithm.png"
+    alt: "Lempel–Ziv–Markov chain algorithm algorithm thumbnail"
 ---
 
 The **Lempel–Ziv–Markov chain algorithm** (**LZMA**) is a lossless data compression algorithm developed by Igor Pavlov for 7-Zip (1998). It achieves significantly higher compression ratios than DEFLATE (`gzip`) and `bzip2` while maintaining fast decompression.

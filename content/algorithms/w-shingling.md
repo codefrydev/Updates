@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A document representation technique that maps text into sets of contiguous w-token n-grams to measure similarity via Jaccard resemblance."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["W-shingling", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/w-shingling.png"
+    alt: "W-shingling algorithm thumbnail"
 ---
 
 In natural language processing and information retrieval, a **$w$-shingling** of a document is the set of all unique contiguous subsequences of $w$ tokens (**$w$-shingles**, or token $w$-grams) appearing in the document. Representing documents as shingle sets reduces text similarity and near-duplicate detection to set similarity.

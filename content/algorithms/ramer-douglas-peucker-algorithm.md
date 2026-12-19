@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Recursive polyline decimation algorithm that simplifies a curve while bounding the maximum perpendicular deviation by epsilon."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Ramer–Douglas–Peucker algorithm", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/ramer-douglas-peucker-algorithm.png"
+    alt: "Ramer–Douglas–Peucker algorithm algorithm thumbnail"
 ---
 
 The **Ramer–Douglas–Peucker (RDP) algorithm** (also known as the **Douglas–Peucker** or **iterative end-point fit** algorithm) decimates a polyline composed of line segments into a coarser polyline with fewer vertices, guaranteeing that every discarded vertex lies within a user-specified perpendicular distance $\varepsilon > 0$ of the simplified curve.

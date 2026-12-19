@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A preemptive, starvation-free scheduling algorithm that assigns fixed time quanta to processes or network flows in circular order."
 tags: ["Algorithms", "Systems"]
 keywords: ["Round-robin scheduling", "Algorithms", "Systems"]
+cover:
+    image: "algorithms/covers/round-robin-scheduling.png"
+    alt: "Round-robin scheduling algorithm thumbnail"
 ---
 
 **Round-robin (RR) scheduling** is a preemptive, starvation-free scheduling algorithm used in operating systems and network routers. Every ready task is placed in a circular FIFO queue and given a fixed **time quantum** $q$ (time slice). If a task finishes or blocks before $q$ expires, the scheduler immediately dispatches the next task; otherwise, the task is preempted and moved to the back of the ready queue.

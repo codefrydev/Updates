@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Classic constraint-satisfaction and backtracking problem of placing n non-attacking chess queens on an n×n chessboard."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Eight queens puzzle", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/eight-queens-puzzle.png"
+    alt: "Eight queens puzzle algorithm thumbnail"
 ---
 
 The **eight queens puzzle** asks how to place $8$ chess queens on an $8 \times 8$ chessboard so that no two queens threaten each other—meaning no two queens share the same **row**, **column**, or **diagonal**. More generally, the **$n$-queens problem** asks for $n$ non-attacking queens on an $n \times n$ board.

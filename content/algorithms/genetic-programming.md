@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An evolutionary computation paradigm that evolves a population of computer programs or mathematical expressions using selection, crossover, and mutation."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Genetic programming", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/genetic-programming.png"
+    alt: "Genetic programming algorithm thumbnail"
 ---
 
 **Genetic programming (GP)** is an evolutionary algorithm that searches a space of computer programs—most commonly represented as **syntax trees**—to solve a target task such as symbolic regression, control, or automated program synthesis. Unlike standard genetic algorithms, which evolve fixed-length bitstrings or parameter vectors, GP evolves variable-length hierarchical structures.

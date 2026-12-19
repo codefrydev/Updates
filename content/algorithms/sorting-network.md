@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A fixed, data-oblivious network of wires and two-element comparators that sorts a fixed number of inputs in parallel."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Sorting network", "Algorithms", "Sorting", "Bitonic sort", "Zero-one principle"]
+cover:
+    image: "algorithms/covers/sorting-network.png"
+    alt: "Sorting network algorithm thumbnail"
 ---
 
 A **sorting network** is an abstract model of computation—and hardware circuit—built from $n$ horizontal **wires** and a fixed sequence of **comparators**. Each comparator connects two wires $(i, j)$ with $i < j$ and replaces their values $(x_i, x_j)$ with $(\min(x_i, x_j), \max(x_i, x_j))$.

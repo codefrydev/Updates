@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A Markov algorithm is a deterministic string-rewriting system using ordered substitution rules that is Turing-complete."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Markov algorithm", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/markov-algorithm.png"
+    alt: "Markov algorithm algorithm thumbnail"
 ---
 
 A **Markov algorithm** (or **normal algorithm**) is a deterministic string-rewriting system introduced by Soviet mathematician Andrey Markov Jr. It operates on strings over a finite alphabet using an ordered sequence of pattern-replacement rules. Despite its simplicity, the model is **Turing-complete**, meaning it can compute any function computable by a Turing machine, and it directly inspired symbolic programming languages such as Refal.

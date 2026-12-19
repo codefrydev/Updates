@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A theoretical or practical algorithm that solves a combinatorial puzzle in the minimum possible number of moves from any valid configuration."
 tags: ["Algorithms", "Optimization"]
 keywords: ["God's algorithm", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/gods-algorithm.png"
+    alt: "God's algorithm algorithm thumbnail"
 ---
 
 **God's algorithm** is a concept from combinatorial game and puzzle theory—originally coined in the context of the Rubik's Cube—referring to any algorithm that, given an arbitrary starting configuration of a puzzle, produces a **shortest possible sequence of moves** to reach a solved state. The maximum length of an optimal solution over all solvable configurations is called **God's number** (the diameter of the puzzle's state graph from the goal).

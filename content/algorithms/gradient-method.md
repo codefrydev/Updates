@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An iterative Krylov-subspace algorithm—the conjugate gradient method—for solving large, sparse symmetric positive-definite linear systems and quadratic optimization problems."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Gradient method", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/gradient-method.png"
+    alt: "Gradient method algorithm thumbnail"
 ---
 
 The **conjugate gradient (CG) method** (introduced by Magnus Hestenes and Eduard Stiefel in 1952) is an iterative algorithm for solving large systems of linear equations:

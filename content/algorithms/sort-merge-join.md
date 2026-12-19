@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A relational database join algorithm that sorts both input relations on the join key and merges them with a synchronized linear scan."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Sort-merge join", "Algorithms", "Sorting", "Database join", "Query execution"]
+cover:
+    image: "algorithms/covers/sort-merge-join.png"
+    alt: "Sort-merge join algorithm thumbnail"
 ---
 
 The **sort-merge join** (or **merge join**) is a core physical join operator in relational database management systems (RDBMS). It computes the join of two relations $R$ and $S$ by ensuring both inputs are sorted on the join attribute(s) and then scanning both streams in lockstep to emit matching pairs.

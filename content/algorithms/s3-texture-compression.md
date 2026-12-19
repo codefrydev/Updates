@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A family of fixed-rate lossy block compression formats (DXTn / BCn) for GPU textures enabling constant-time random-access texel decoding."
 tags: ["Algorithms", "Compression"]
 keywords: ["S3 Texture Compression", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/s3-texture-compression.png"
+    alt: "S3 Texture Compression algorithm thumbnail"
 ---
 
 **S3 Texture Compression (S3TC)**—also known as **DXTn**, **DXTC**, or **Block Compression (BCn)**—is a family of fixed-rate, lossy image compression algorithms designed for hardware-accelerated 3D graphics. Unlike variable-length codecs such as JPEG or PNG, S3TC compresses each $4 \times 4$ block of texels into a fixed-size $64$-bit or $128$-bit packet, allowing GPUs to compute the memory address of any texel in $O(1)$ time and decompress it on the fly.

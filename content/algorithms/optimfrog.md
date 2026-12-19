@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "OptimFROG is a high-ratio lossless and hybrid-lossy audio compression format developed by Florin Ghido, trading encoding and decoding speed for minimal file size."
 tags: ["Algorithms", "Compression"]
 keywords: ["OptimFROG", "Lossless audio compression", "DualStream", "Linear prediction", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/optimfrog.png"
+    alt: "OptimFROG algorithm thumbnail"
 ---
 
 **OptimFROG** is a proprietary lossless audio codec developed by Florin Ghido. It is engineered specifically for **maximum compression ratio** (smaller file sizes than FLAC or Monkey's Audio on typical music), trading off higher CPU cost during both encoding and decoding. Metadata is typically stored using **APEv2** tags (with optional ID3 support).

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Speex is an open-source, patent-free speech codec based on Code Excited Linear Prediction (CELP), designed for VoIP and low-bitrate voice compression."
 tags: ["Algorithms", "Compression"]
 keywords: ["Speex", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/speex.png"
+    alt: "Speex algorithm thumbnail"
 ---
 
 **Speex** is an open-source, royalty-free audio compression format and speech codec developed by the Xiph.org Foundation for Voice over IP (VoIP) and file-based speech storage. It is designed to operate inside the Ogg container format (or directly over RTP) and has been superseded by Opus for modern applications.

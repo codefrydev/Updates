@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The cutting-plane method iteratively tightens a linear relaxation of an integer or convex optimization problem by adding valid linear inequalities (cuts) that separate fractional or non-optimal points."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Cutting-plane method", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/cutting-plane-method.png"
+    alt: "Cutting-plane method algorithm thumbnail"
 ---
 
 The **cutting-plane method** is an iterative optimization technique that refines a linear relaxation of a hard optimization problem—such as a Mixed-Integer Linear Program (MILP) or a non-differentiable convex program—by adding linear inequalities called **cuts**. Each cut eliminates the current relaxed optimum without removing any valid feasible solution.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "CRI Middleware's ADX lossy ADPCM audio format for video games: frame structure, loop points, and C# header parser."
 tags: ["Algorithms", "Compression", "Audio"]
 keywords: ["ADX", "ADPCM", "CRI Middleware", "Audio codec", "C#"]
+cover:
+    image: "algorithms/covers/adx.png"
+    alt: "ADX algorithm thumbnail"
 ---
 
 **ADX** is a lossy proprietary **ADPCM** (Adaptive Differential Pulse-Code Modulation) audio storage and compression format developed by **CRI Middleware** and widely used in video games (Dreamcast, PlayStation 2, GameCube, Wii, and modern titles) for low-CPU streaming background music with seamless hardware-friendly looping.

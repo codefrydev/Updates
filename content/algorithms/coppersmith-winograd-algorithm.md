@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Coppersmith–Winograd algorithm is a sub-cubic matrix multiplication algorithm that established the asymptotic exponent ω < 2.376 using tensor-rank techniques."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Coppersmith–Winograd algorithm", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/coppersmith-winograd-algorithm.png"
+    alt: "Coppersmith–Winograd algorithm algorithm thumbnail"
 ---
 
 The **Coppersmith–Winograd algorithm**, introduced by Don Coppersmith and Shmuel Winograd in 1990, is an asymptotically fast matrix multiplication algorithm. Multiplying two $n \times n$ matrices directly from the definition requires $O(n^3)$ scalar operations, and Strassen's algorithm (1969) reduced this to $O(n^{\log_2 7}) \approx O(n^{2.807})$. Coppersmith and Winograd lowered the asymptotic matrix multiplication exponent $\omega$ to $\omega < 2.375477$.

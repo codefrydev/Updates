@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Pathfinding algorithms search weighted or unweighted graphs to find a feasible or shortest route between a start vertex and a target vertex."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Pathfinding", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/pathfinding.png"
+    alt: "Pathfinding algorithm thumbnail"
 ---
 
 Pathfinding is the problem of finding a valid—and usually minimum-cost—route between two vertices in a graph $G = (V, E)$. It underpins road navigation, robotics motion planning, network routing, and AI movement in video games.

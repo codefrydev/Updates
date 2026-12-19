@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A top-down prefix-free data compression algorithm that recursively partitions sorted symbols into two groups of nearly equal total probability."
 tags: ["Algorithms", "Compression"]
 keywords: ["Shannon–Fano coding", "Algorithms", "Compression", "Prefix code", "Information theory"]
+cover:
+    image: "algorithms/covers/shannon-fano-coding.png"
+    alt: "Shannon–Fano coding algorithm thumbnail"
 ---
 
 **Shannon–Fano coding** is a lossless data compression technique that constructs a variable-length **prefix-free** binary code from a symbol frequency or probability distribution.

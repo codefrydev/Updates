@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Lossless data differencing technique that stores sequential differences between consecutive samples or versions rather than raw values."
 tags: ["Algorithms", "Compression"]
 keywords: ["Delta encoding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/delta-encoding.png"
+    alt: "Delta encoding algorithm thumbnail"
 ---
 
 **Delta encoding** (or **data differencing**) represents a sequence or target dataset by storing the *differences* (deltas) between consecutive elements or between a base version and a target version, rather than storing every value in full. When adjacent values are strongly correlated, their deltas have much smaller magnitude and lower variance, enabling compact variable-length or entropy coding.

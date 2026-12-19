@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Apriori algorithm mines frequent itemsets in transactional databases using level-wise breadth-first search and downward-closure pruning."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Apriori algorithm", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/apriori-algorithm.png"
+    alt: "Apriori algorithm algorithm thumbnail"
 ---
 
 The **Apriori algorithm**, introduced by Rakesh Agrawal and Ramakrishnan Srikant in 1994, is a classic level-wise algorithm for **frequent itemset mining** and **association rule learning** over transactional databases. Given a minimum support threshold, it discovers all itemsets that appear in at least that fraction of transactions.

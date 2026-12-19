@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Timsort is a hybrid, stable, adaptive sorting algorithm combining natural merge sort, binary insertion sort, and galloping merge."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Timsort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/timsort.png"
+    alt: "Timsort algorithm thumbnail"
 ---
 
 **Timsort** is a hybrid, stable, adaptive sorting algorithm designed by Tim Peters in 2002 to exploit pre-existing order in real-world data. It combines **natural merge sort** with **binary insertion sort**, using a stack of pending runs and a **galloping** heuristic to minimize both comparisons and element moves.

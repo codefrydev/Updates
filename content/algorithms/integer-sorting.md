@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Integer sorting algorithms—including counting sort, radix sort, and word-RAM range-reduction methods—beat the Ω(n log n) comparison bound using indexing and bitwise operations."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Integer sorting", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/integer-sorting.png"
+    alt: "Integer sorting algorithm thumbnail"
 ---
 
 **Integer sorting** is the problem of sorting $n$ elements by $w$-bit integer keys (or keys in the range $[0, K)$). Unlike comparison-based sorting algorithms—which are bounded below by $\Omega(n \log n)$ comparisons—integer sorting algorithms exploit **random-access indexing**, **arithmetic**, and **bitwise operations** in the Word-RAM model ($w \ge \log_2 \max(n, K)$) to achieve linear or near-linear time.

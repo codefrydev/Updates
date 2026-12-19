@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Microsoft Point-to-Point Compression (MPPC, RFC 2118) is an LZ77-based streaming compression protocol operating at OSI Layer 2 over PPP links."
 tags: ["Algorithms", "Compression"]
 keywords: ["Microsoft Point-to-Point Compression", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/microsoft-point-to-point-compression.png"
+    alt: "Microsoft Point-to-Point Compression algorithm thumbnail"
 ---
 
 **Microsoft Point-to-Point Compression** (**MPPC**), specified in **RFC 2118**, is a stateful, streaming data compression algorithm based on **LZ77** with an 8,192-byte ($8\text{ KiB}$) sliding history window. Designed for Point-to-Point Protocol (PPP) links at OSI Layer 2, MPPC compresses packets in software on the host CPU before transmission over serial or dial-up modems.

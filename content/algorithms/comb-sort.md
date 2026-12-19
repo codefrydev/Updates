@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Comb sort improves on bubble sort by comparing elements separated by a shrinking gap (typically factor 1.3) to eliminate slow-moving small values early."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Comb sort", "Diminishing increment sort", "Bubble sort", "Sorting", "In-place sort"]
+cover:
+    image: "algorithms/covers/comb-sort.png"
+    alt: "Comb sort algorithm thumbnail"
 ---
 
 **Comb sort** is an in-place comparison sorting algorithm that improves on bubble sort by comparing and swapping elements separated by a **diminishing gap** rather than only adjacent elements. It stands in the same relationship to bubble sort as **Shellsort** stands to insertion sort: large gaps allow out-of-place elements to jump long distances in a single swap.

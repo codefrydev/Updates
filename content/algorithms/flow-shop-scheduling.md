@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Scheduling n jobs across m ordered machines to minimize makespan, solved optimally for 2 machines via Johnson's Rule and heuristically via NEH."
 tags: ["Algorithms", "Systems"]
 keywords: ["Flow shop scheduling", "Makespan", "Johnson's rule", "NEH heuristic", "Algorithms", "Systems"]
+cover:
+    image: "algorithms/covers/flow-shop-scheduling.png"
+    alt: "Flow shop scheduling algorithm thumbnail"
 ---
 
 **Flow-shop scheduling** is a combinatorial optimization problem in which $n$ jobs $J_1, \dots, J_n$ must each be processed sequentially through $m$ machines $M_1, M_2, \dots, M_m$ in the same fixed machine order. Each job $j$ has a known processing time $p_{j,i}$ on machine $i$, and each machine can process at most one job at a time.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Randomized hash function families that guarantee low expected collision rates even against adversarial inputs."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Universal hashing", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/universal-hashing.png"
+    alt: "Universal hashing algorithm thumbnail"
 ---
 
 **Universal hashing** is a randomized technique that selects a hash function $h$ uniformly at random from a carefully designed family $\mathcal{H}$ of hash functions mapping a universe $U$ into $m$ bins $[m] = \{0, 1, \dots, m - 1\}$. By choosing the hash function at runtime rather than fixing a single deterministic function, universal hashing prevents an adversary from crafting a worst-case input set $S \subseteq U$ where all keys collide in the same bin.

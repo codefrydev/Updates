@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Volker Strassen's divide-and-conquer matrix multiplication in O(n^2.8074) using 7 recursive block products, with a C# implementation."
 tags: ["Algorithms", "Numerical", "Linear Algebra"]
 keywords: ["Strassen algorithm", "Matrix multiplication", "Divide and conquer", "C#"]
+cover:
+    image: "algorithms/covers/strassen-algorithm.png"
+    alt: "Strassen algorithm algorithm thumbnail"
 ---
 
 The **Strassen algorithm** (Volker Strassen, 1969) was the first sub-cubic algorithm for **matrix multiplication**, reducing the asymptotic time complexity from $O(n^3)$ to $O(n^{\log_2 7}) \approx O(n^{2.8074})$.

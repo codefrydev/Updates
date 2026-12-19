@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An implementation of the Ford–Fulkerson method that uses Breadth-First Search to find shortest augmenting paths in O(|V||E|²) time."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Edmonds–Karp algorithm", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/edmonds-karp-algorithm.png"
+    alt: "Edmonds–Karp algorithm algorithm thumbnail"
 ---
 
 The **Edmonds–Karp algorithm** is a concrete specialization of the Ford–Fulkerson method for computing the **maximum flow** in a directed flow network $G = (V, E)$ with source $s$, sink $t$, and edge capacities $c(u, v) \ge 0$. By always choosing the **shortest** augmenting path (in number of edges) via Breadth-First Search (BFS), it guarantees polynomial running time independent of edge capacities.

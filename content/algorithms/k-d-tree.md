@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A k-d tree (k-dimensional tree) is a space-partitioning binary tree for organizing points in k-dimensional space to accelerate nearest-neighbor and range queries."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["K-d tree", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/k-d-tree.png"
+    alt: "K-d tree algorithm thumbnail"
 ---
 
 A **$k$-d tree** (short for *$k$-dimensional tree*) is a space-partitioning binary search tree that organizes points in $\mathbb{R}^k$. Every internal node stores a $k$-dimensional point and implicitly defines an axis-aligned splitting hyperplane perpendicular to one of the $k$ coordinate axes.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Directed capacitated graphs modeling conservation of flow from source to sink, residual networks, and the max-flow min-cut theorem."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Flow network", "Max flow", "Min cut", "Residual graph", "Augmenting path", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/flow-network.png"
+    alt: "Flow network algorithm thumbnail"
 ---
 
 A **flow network** is a directed graph $G = (V, E)$ with a nonnegative capacity $c(u, v) \ge 0$ on each edge $(u, v) \in E$, a distinguished **source** vertex $s \in V$, and a distinguished **sink** vertex $t \in V$. Flow networks model transportation, routing, bipartite matching, image segmentation, and supply-chain allocation.

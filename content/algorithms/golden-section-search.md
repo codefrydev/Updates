@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A derivative-free 1D optimization algorithm that narrows the bracket containing the extremum of a unimodal function by a constant golden-ratio factor at each step."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Golden-section search", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/golden-section-search.png"
+    alt: "Golden-section search algorithm thumbnail"
 ---
 
 **Golden-section search** (discovered by Jack Kiefer in 1953) is a derivative-free line-search algorithm for finding the minimum (or maximum) of a **unimodal function** $f(x)$ over a closed interval $[a, b]$. It operates by successively shrinking the bracketing interval by a constant factor $\varphi - 1 \approx 0.618$ per function evaluation, reusing one interior evaluation from the previous step.

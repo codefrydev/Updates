@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The μ-law (mu-law) algorithm is a logarithmic companding scheme standardized in ITU-T G.711 to encode 14-bit dynamic range speech into 8-bit PCM."
 tags: ["Algorithms", "Compression"]
 keywords: ["Μ-law algorithm", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/mu-law-algorithm.png"
+    alt: "Μ-law algorithm algorithm thumbnail"
 ---
 
 The **$\mu$-law algorithm** (**mu-law**, standardized as **PCMU** in **ITU-T G.711**) is a logarithmic companding (compressing–expanding) algorithm used in 8-bit digital telecommunications across North America and Japan (while Europe uses the closely related A-law). By spacing quantization levels logarithmically rather than linearly, $\mu$-law preserves fine resolution for quiet speech signals while covering a wide dynamic range in just 8 bits per sample.

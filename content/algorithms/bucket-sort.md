@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A distribution sorting algorithm that scatters elements into k ordered buckets, sorts each bucket individually, and concatenates them in O(n) average time."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Bucket sort", "Bin sort", "Distribution sort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/bucket-sort.png"
+    alt: "Bucket sort algorithm thumbnail"
 ---
 
 **Bucket sort** (or **bin sort**) is a distribution sorting algorithm that partitions an array of elements into a finite number of ordered buckets, sorts each non-empty bucket individually (typically using **insertion sort**), and concatenates the sorted buckets back into the output array.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Taxonomy of shortest-path problems (unweighted, non-negative, negative weights, DAG, all-pairs) and C# DAG shortest-path solver."
 tags: ["Algorithms", "Graphs", "Pathfinding"]
 keywords: ["Shortest path problem", "Dijkstra", "Bellman-Ford", "DAG", "C#"]
+cover:
+    image: "algorithms/covers/shortest-path-problem.png"
+    alt: "Shortest path problem algorithm thumbnail"
 ---
 
 The **shortest path problem** finds a path between vertices in a graph minimizing the sum of its edge weights.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Optimal prefix-free entropy coding: greedy binary tree construction, complexity, and C# encoder/decoder."
 tags: ["Algorithms", "Compression", "Greedy"]
 keywords: ["Huffman coding", "Prefix code", "Entropy encoding", "PriorityQueue", "C#"]
+cover:
+    image: "algorithms/covers/huffman-coding.png"
+    alt: "Huffman coding algorithm thumbnail"
 ---
 
 **Huffman coding** (David A. Huffman, 1952) is an optimal **prefix-free** variable-length encoding algorithm for lossless data compression. More frequent symbols receive shorter bitstrings, and no codeword is a prefix of any other.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Nested loop join is a fundamental relational database join algorithm that pairs matching tuples from two relations using outer and inner scans, with block and index optimizations."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Nested loop join", "Block nested loop join", "Index join", "Database join", "Algorithms"]
+cover:
+    image: "algorithms/covers/nested-loop-join.png"
+    alt: "Nested loop join algorithm thumbnail"
 ---
 
 A **nested loop join** is a fundamental relational database algorithm for computing the join $R \bowtie_\theta S$ of two relations $R$ and $S$ under a join predicate $\theta(r, s)$. While the naive form scans the inner relation once per outer tuple, it generalizes naturally to **block nested loop join** (which exploits buffer memory) and **index nested loop join** (which exploits an index on $S$).

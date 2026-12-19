@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "All-pairs shortest paths via dynamic programming in O(|V|^3) time, supporting negative edges and transitive closure, with C# implementation."
 tags: ["Algorithms", "Graphs", "Dynamic Programming"]
 keywords: ["Floyd-Warshall", "All-pairs shortest paths", "Dynamic programming", "C#"]
+cover:
+    image: "algorithms/covers/floyd-warshall-algorithm.png"
+    alt: "Floyd–Warshall algorithm algorithm thumbnail"
 ---
 
 The **Floyd–Warshall algorithm** computes shortest paths between **all pairs** of vertices in a weighted directed graph in $O(\lvert V \rvert^3)$ time, handling positive or negative edge weights (provided there are no negative-weight cycles).

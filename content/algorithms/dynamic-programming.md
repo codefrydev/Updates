@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Solving optimization problems with overlapping subproblems and optimal substructure: memoization vs. tabulation and C# 0/1 Knapsack."
 tags: ["Algorithms", "Foundations", "Optimization"]
 keywords: ["Dynamic programming", "Memoization", "Tabulation", "Knapsack", "C#"]
+cover:
+    image: "algorithms/covers/dynamic-programming.png"
+    alt: "Dynamic programming algorithm thumbnail"
 ---
 
 **Dynamic programming (DP)** (Richard Bellman, 1950s) solves complex optimization and counting problems by breaking them into simpler subproblems and storing each subproblem's solution so it is computed only once.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "DTS Coherent Acoustics (DCA) perceptual multichannel audio codec family, covering subband ADPCM coding, psychoacoustic bit allocation, and lossless/object extensions."
 tags: ["Algorithms", "Compression"]
 keywords: ["DTS", "DTS Coherent Acoustics", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/dts.png"
+    alt: "DTS algorithm thumbnail"
 ---
 
 **DTS** (**Digital Theater Systems**, standardized as **DTS Coherent Acoustics / DCA**, ETSI TS 102 114) is a family of perceptual multichannel audio compression algorithms used in cinema, DVD, Blu-ray, and broadcast. Unlike MDCT-based codecs such as AC-3 or AAC, core DTS Coherent Acoustics uses a **32-band Quadrature Mirror Filter (QMF) bank** combined with **Adaptive Differential Pulse-Code Modulation (ADPCM)** within each subband.

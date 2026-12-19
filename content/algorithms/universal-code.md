@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A universal code is a prefix-free binary code for positive integers whose expected codeword length stays within a constant factor of the source entropy."
 tags: ["Algorithms", "Compression"]
 keywords: ["Universal code", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/universal-code.png"
+    alt: "Universal code algorithm thumbnail"
 ---
 
 In data compression, a **universal code** for positive integers is a **prefix-free** mapping $C : \mathbb{Z}^+ \to \{0, 1\}^*$ such that for **any** monotonic probability distribution $P(1) \ge P(2) \ge P(3) \ge \dots$ with finite entropy $H(P) = -\sum_{n=1}^{\infty} P(n) \log_2 P(n)$, the expected codeword length $E[L]$ is bounded by a constant multiple of the entropy:

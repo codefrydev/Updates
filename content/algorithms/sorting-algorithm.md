@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Overview of comparison and non-comparison sorting algorithms, stability, complexity bounds, and C# sorting patterns."
 tags: ["Algorithms", "Sorting", "Data Structures"]
 keywords: ["Sorting algorithm", "Comparison sort", "Stability", "IComparable", "C#"]
+cover:
+    image: "algorithms/covers/sorting-algorithm.png"
+    alt: "Sorting algorithm algorithm thumbnail"
 ---
 
 A **sorting algorithm** rearranges elements of a sequence into a defined order (typically ascending numerical or lexicographical order). Efficient sorting is a building block for binary search, deduplication, range queries, and database sort-merge joins.

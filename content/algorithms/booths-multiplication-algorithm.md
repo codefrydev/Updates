@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A hardware-friendly binary multiplication algorithm for signed two's complement integers that reduces additions by encoding runs of 1s."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Booth's multiplication algorithm", "Two's complement", "Hardware multiplier", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/booths-multiplication-algorithm.png"
+    alt: "Booth's multiplication algorithm algorithm thumbnail"
 ---
 
 **Booth's multiplication algorithm** (invented by Andrew Donald Booth in 1950) multiplies two signed binary integers in **two's complement** notation. Unlike naive shift-and-add multiplication, which requires special sign-extension handling for negative operands and performs an addition for every `1` bit, Booth's algorithm handles signed values uniformly and skips over contiguous runs of `1`s.

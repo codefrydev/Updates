@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Strongly polynomial maximum-flow algorithm using BFS level graphs and DFS blocking flows with current-arc optimization."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Dinic's algorithm", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/dinics-algorithm.png"
+    alt: "Dinic's algorithm algorithm thumbnail"
 ---
 
 **Dinic's algorithm** (conceived by Yefim Dinitz in 1970) is a strongly polynomial algorithm for computing the maximum $s\text{--}t$ flow in a directed capacitated network $G = (V, E)$. It improves on Edmonds–Karp by augmenting along **blocking flows** in a **level graph** rather than one shortest augmenting path at a time.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Greedy choice property and optimal substructure: when greedy algorithms are optimal, classic examples, and C# Interval Scheduling."
 tags: ["Algorithms", "Foundations", "Greedy"]
 keywords: ["Greedy algorithm", "Interval scheduling", "Optimal substructure", "C#"]
+cover:
+    image: "algorithms/covers/greedy-algorithm.png"
+    alt: "Greedy algorithm algorithm thumbnail"
 ---
 
 A **greedy algorithm** builds a solution step by step, always making the choice that looks best at the current moment without reconsidering previous choices.

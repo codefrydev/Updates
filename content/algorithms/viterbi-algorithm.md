@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A dynamic programming algorithm for finding the most probable sequence of hidden states (the Viterbi path) in a Hidden Markov Model."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Viterbi algorithm", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/viterbi-algorithm.png"
+    alt: "Viterbi algorithm algorithm thumbnail"
 ---
 
 The **Viterbi algorithm**, introduced by Andrew Viterbi in 1967, is a dynamic programming algorithm that finds the most likely sequence of hidden states—called the **Viterbi path**—that explains a sequence of observed events in a **Hidden Markov Model (HMM)** or related graphical model.

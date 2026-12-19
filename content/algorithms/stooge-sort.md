@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Stooge sort is a recursive sorting algorithm with O(n^(log 3 / log 1.5)) ≈ O(n^2.7095) time complexity, primarily studied for pedagogical analysis."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Stooge sort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/stooge-sort.png"
+    alt: "Stooge sort algorithm thumbnail"
 ---
 
 **Stooge sort** is a recursive, in-place comparison sorting algorithm named after *The Three Stooges*. It is notable for having a super-quadratic time complexity of $O(n^{\log_{1.5} 3}) \approx O(n^{2.7095})$, making it significantly slower than $O(n^2)$ algorithms such as insertion sort or bubble sort.

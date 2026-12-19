@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "In-place O(n log n) comparison sort using a binary max-heap, with zero extra array allocation and C# Span<T> implementation."
 tags: ["Algorithms", "Sorting", "Data Structures"]
 keywords: ["Heapsort", "Binary heap", "In-place sort", "C#"]
+cover:
+    image: "algorithms/covers/heapsort.png"
+    alt: "Heapsort algorithm thumbnail"
 ---
 
 **Heapsort** (J. W. J. Williams, 1964) is an in-place comparison sort that builds a binary max-heap in $O(n)$ time and repeatedly extracts the maximum element to the end of the array.

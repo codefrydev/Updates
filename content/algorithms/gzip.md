@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The gzip file format (RFC 1952) and compression pipeline, combining DEFLATE (LZ77 + Huffman coding) with a 10-byte header and CRC-32/ISIZE integrity trailer."
 tags: ["Algorithms", "Compression"]
 keywords: ["Gzip", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/gzip.png"
+    alt: "Gzip algorithm thumbnail"
 ---
 
 **Gzip** (GNU zip) is a lossless data compression format specified in **RFC 1952** and a companion command-line utility originally written by Jean-Loup Gailly and Mark Adler in 1992. It wraps the **DEFLATE** compression algorithm (RFC 1951)—which combines **LZ77** sliding-window matching with **Huffman coding**—inside a minimal framing format that supports streaming and integrity verification.

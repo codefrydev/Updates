@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A lossless data compression algorithm that replaces consecutive identical symbols with a single value and a repeat count."
 tags: ["Algorithms", "Compression"]
 keywords: ["Run-length encoding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/run-length-encoding.png"
+    alt: "Run-length encoding algorithm thumbnail"
 ---
 
 **Run-length encoding (RLE)** is a lossless data compression technique that replaces consecutive identical symbols—called a **run**—with a `(count, symbol)` pair. For example, the 67-character scanline:

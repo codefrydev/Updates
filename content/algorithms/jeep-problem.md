@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The jeep problem (desert crossing problem) asks how far a vehicle with limited tank capacity can travel into a desert by establishing intermediate fuel dumps."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Jeep problem", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/jeep-problem.png"
+    alt: "Jeep problem algorithm thumbnail"
 ---
 
 The **jeep problem** (also known as the **desert crossing** or **exploration problem**) is a classic optimization puzzle: a jeep with a tank capacity of $1$ unit of fuel—consuming $1$ unit of fuel per unit of distance—starts at a base with $n$ units of fuel. The jeep may deposit or collect fuel at intermediate dumps anywhere along the route, provided its load never exceeds $1$ unit.

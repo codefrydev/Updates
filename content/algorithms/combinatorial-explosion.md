@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Combinatorial explosion is the rapid growth of a problem's state space or solution count as input size, variables, or constraints increase."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Combinatorial explosion", "State space", "Backtracking", "Branch and bound", "Complexity"]
+cover:
+    image: "algorithms/covers/combinatorial-explosion.png"
+    alt: "Combinatorial explosion algorithm thumbnail"
 ---
 
 **Combinatorial explosion** refers to the rapid—typically exponential or super-exponential—growth in the number of possible states, configurations, or subproblems as a problem's input size or number of parameters increases. It is the central obstacle in brute-force search, game-tree evaluation, formal verification, and NP-hard optimization.

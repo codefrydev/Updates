@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Single-source shortest paths for graphs with non-negative edge weights: relaxation invariant, complexity bounds, and C# PriorityQueue implementation."
 tags: ["Algorithms", "Graphs", "Pathfinding"]
 keywords: ["Dijkstra's algorithm", "Shortest path", "PriorityQueue", "Graph", "C#"]
+cover:
+    image: "algorithms/covers/dijkstras-algorithm.png"
+    alt: "Dijkstra's algorithm algorithm thumbnail"
 ---
 
 **Dijkstra's algorithm** (Edsger W. Dijkstra, 1956) finds the shortest paths from a single source vertex $s$ to all other vertices in a weighted graph with **non-negative edge weights** ($w(u, v) \ge 0$). It is used in network routing protocols (OSPF, IS-IS), navigation systems, and as a subroutine in Johnson's algorithm.

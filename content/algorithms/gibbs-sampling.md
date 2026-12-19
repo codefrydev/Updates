@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A Markov chain Monte Carlo (MCMC) algorithm for sampling from a multivariate probability distribution by iteratively sampling each variable from its full conditional distribution."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Gibbs sampling", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/gibbs-sampling.png"
+    alt: "Gibbs sampling algorithm thumbnail"
 ---
 
 **Gibbs sampling** (also known in statistical physics as the **heat bath algorithm** and introduced to statistics by Stuart and Donald Geman in 1984) is a **Markov chain Monte Carlo (MCMC)** algorithm for generating samples from a multivariate probability distribution $P(X_1, \dots, X_n)$ when direct joint sampling is intractable, but each variable's **full conditional distribution** $P(X_j \mid X_{-j})$ is known and easy to sample.

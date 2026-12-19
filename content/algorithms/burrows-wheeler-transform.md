@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Burrows–Wheeler transform (BWT) is a reversible block-sorting permutation that groups identical characters into runs to improve downstream compression."
 tags: ["Algorithms", "Compression"]
 keywords: ["Burrows–Wheeler transform", "BWT", "LF-mapping", "Suffix Array", "Compression"]
+cover:
+    image: "algorithms/covers/burrows-wheeler-transform.png"
+    alt: "Burrows–Wheeler transform algorithm thumbnail"
 ---
 
 The **Burrows–Wheeler transform (BWT)** is a reversible block-sorting transformation that permutes a string so that identical characters tend to cluster into contiguous runs. Although the BWT does not compress data by itself, those runs make subsequent stages—such as the **move-to-front (MTF)** transform, **run-length encoding (RLE)**, and entropy coding—substantially more effective. It is the core preprocessing step in `bzip2` and the foundation of compressed full-text indexes such as the **FM-index**.

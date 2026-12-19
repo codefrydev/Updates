@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An open-source lossless and hybrid audio compression format using integer-only adaptive decorrelation and low-latency entropy coding."
 tags: ["Algorithms", "Compression"]
 keywords: ["WavPack", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/wavpack.png"
+    alt: "WavPack algorithm thumbnail"
 ---
 
 **WavPack** is an open-source lossless audio compression format created by David Bryant. It supports 8-, 16-, 24-, and 32-bit fixed-point PCM, 32-bit floating-point PCM, multichannel audio, and Direct Stream Digital (DSD). A distinctive feature is its **hybrid mode**, which splits the stream into a standalone lossy `.wv` file and a `.wvc` correction file that together reconstruct the original audio bit-for-bit.

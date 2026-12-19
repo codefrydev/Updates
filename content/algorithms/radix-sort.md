@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Non-comparative linear-time sorting algorithm that distributes keys into buckets digit by digit."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Radix sort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/radix-sort.png"
+    alt: "Radix sort algorithm thumbnail"
 ---
 
 **Radix sort** is a non-comparative sorting algorithm that orders keys by grouping them into buckets according to individual digits or bit slices, rather than comparing elements pairwise. By bypassing the $\Omega(n \log n)$ comparison lower bound, radix sort achieves linear time for fixed-width integers and short strings.

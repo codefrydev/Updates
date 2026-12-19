@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Cuthill–McKee (CM) and Reverse Cuthill–McKee (RCM) algorithms reorder sparse symmetric matrices using a degree-sorted breadth-first search to minimize bandwidth and fill-in."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Cuthill–McKee algorithm", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/cuthill-mckee-algorithm.png"
+    alt: "Cuthill–McKee algorithm algorithm thumbnail"
 ---
 
 The **Cuthill–McKee algorithm (CM)**, proposed by Elizabeth Cuthill and James McKee (1969), is a graph-relabeling algorithm that permutes the rows and columns of a sparse symmetric matrix $A$ to reduce its **bandwidth**—clustering non-zero entries close to the main diagonal.

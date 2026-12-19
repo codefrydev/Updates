@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Combinatorial optimization metaheuristic using quantum fluctuations and adiabatic evolution to find low-energy ground states."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Quantum annealing", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/quantum-annealing.png"
+    alt: "Quantum annealing algorithm thumbnail"
 ---
 
 **Quantum annealing (QA)** is a metaheuristic optimization process for finding the global minimum of a discrete objective function—typically formulated as an **Ising spin glass** or **Quadratic Unconstrained Binary Optimization (QUBO)** problem—by exploiting quantum fluctuations. It is widely applied to NP-hard combinatorial problems such as Max-Cut, graph coloring, SAT, and scheduling.

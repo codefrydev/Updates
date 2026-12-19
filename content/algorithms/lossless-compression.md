@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Data compression methods that allow exact, bit-for-bit reconstruction of the original input."
 tags: ["Algorithms", "Compression"]
 keywords: ["Lossless compression", "Entropy coding", "Huffman coding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/lossless-compression.png"
+    alt: "Lossless compression algorithm thumbnail"
 ---
 
 **Lossless compression** is the class of data compression algorithms that reconstructs the original data bit-for-bit with zero information loss. It is essential for executables, text, source code, databases, and archival formats (such as ZIP, PNG, and FLAC), where even a single-bit discrepancy is unacceptable.

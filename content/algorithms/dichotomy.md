@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A partition of a set into two mutually exclusive and jointly exhaustive subsets, forming the basis of binary search, bisection, and recursive classification."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Dichotomy", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/dichotomy.png"
+    alt: "Dichotomy algorithm thumbnail"
 ---
 
 A **dichotomy** (or **bipartition**) is a partition of a set $A$ into two subsets $B$ and $\bar{B}$ such that every element belongs to *exactly one* of the two parts:

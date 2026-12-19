@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Bahl–Cocke–Jelinek–Raviv (BCJR) algorithm performs maximum a posteriori (MAP) soft-output decoding on trellises for convolutional and linear block codes."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["BCJR algorithm", "MAP Decoding", "Trellis", "Turbo Codes", "Forward-Backward Algorithm"]
+cover:
+    image: "algorithms/covers/bcjr-algorithm.png"
+    alt: "BCJR algorithm algorithm thumbnail"
 ---
 
 The **Bahl–Cocke–Jelinek–Raviv (BCJR) algorithm** (1974) is a **maximum a posteriori (MAP)** decoding algorithm for error-correcting codes represented on a trellis, such as convolutional codes and linear block codes. Unlike the Viterbi algorithm—which finds the single most likely *sequence* (hard decision)—BCJR computes the exact **posterior probability** (soft output, typically expressed as a log-likelihood ratio) for every individual bit or symbol. This soft-output property makes BCJR the core building block of iterative **turbo decoders**.

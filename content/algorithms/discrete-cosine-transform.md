@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A real-valued Fourier-related transform (DCT-II / IDCT-III) with strong energy compaction, foundational to JPEG, MPEG, H.26x, and MDCT audio codecs."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Discrete cosine transform", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/discrete-cosine-transform.png"
+    alt: "Discrete cosine transform algorithm thumbnail"
 ---
 
 The **Discrete Cosine Transform (DCT)** expresses a finite sequence of real numbers as a weighted sum of cosine basis functions oscillating at distinct frequencies. Unlike the Discrete Fourier Transform (DFT), which uses complex exponentials and implies a periodic extension (often introducing jump discontinuities at block boundaries), the DCT uses only real arithmetic and implies an **even-symmetric** boundary extension. That smoothness concentrates most signal energy into a handful of low-frequency coefficients—a property called **energy compaction** that underpins JPEG, MPEG, H.264/HEVC, and (via the overlapping MDCT) MP3, AAC, and Opus.

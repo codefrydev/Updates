@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Constrained optimization using Lagrange multipliers: stationary points of the Lagrangian, KKT intuition, and a C# Newton-KKT solver."
 tags: ["Algorithms", "Optimization", "Mathematics"]
 keywords: ["Lagrange multiplier", "Constrained optimization", "Lagrangian", "KKT", "C#"]
+cover:
+    image: "algorithms/covers/lagrange-multiplier.png"
+    alt: "Lagrange multiplier algorithm thumbnail"
 ---
 
 The method of **Lagrange multipliers** finds local maxima and minima of a differentiable function $f(\mathbf{x})$ subject to equality constraints $g_i(\mathbf{x}) = 0$.

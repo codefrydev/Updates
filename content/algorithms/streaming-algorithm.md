@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Streaming algorithms process massive sequential data streams in one or a few passes using sublinear memory, producing $(\\epsilon, \\delta)$-approximate summaries."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Streaming algorithm", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/streaming-algorithm.png"
+    alt: "Streaming algorithm algorithm thumbnail"
 ---
 
 A **streaming algorithm** processes a sequence of data items arriving one at a time in one pass (or a small constant number of passes) using **sublinear memory**—typically $O(\operatorname{polylog}(n, m))$ space for a stream of length $n$ over a domain of size $m$. Because storing the full input is infeasible, streaming algorithms maintain compact probabilistic summaries (sketches) and return $(\varepsilon, \delta)$-approximations: estimates within relative error $\varepsilon$ with probability at least $1 - \delta$.

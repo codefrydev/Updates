@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The two foundational dictionary-based lossless compression algorithms by Abraham Lempel and Jacob Ziv."
 tags: ["Algorithms", "Compression"]
 keywords: ["LZ77", "LZ78", "Lempel-Ziv", "Dictionary compression", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/lz77-and-lz78.png"
+    alt: "LZ77 and LZ78 algorithm thumbnail"
 ---
 
 **LZ77** (1977) and **LZ78** (1978), published by Abraham Lempel and Jacob Ziv, are the two foundational dictionary-based lossless compression algorithms. Almost all modern general-purpose compressors—including DEFLATE (ZIP/gzip/PNG), LZSS, LZ4, Zstandard, LZMA, and LZW—descend from one of these two designs.

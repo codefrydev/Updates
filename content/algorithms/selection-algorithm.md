@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Algorithms for finding the kth smallest element (kth order statistic) in an unordered collection in linear time."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Selection algorithm", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/selection-algorithm.png"
+    alt: "Selection algorithm algorithm thumbnail"
 ---
 
 A **selection algorithm** finds the $k$-th smallest element (the **$k$-th order statistic**) in an unordered collection of $n$ comparable elements. Special cases include finding the minimum ($k = 0$), maximum ($k = n - 1$), and median ($k = \lfloor n / 2 \rfloor$).

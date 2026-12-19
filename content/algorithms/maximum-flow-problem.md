@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The maximum flow problem seeks the greatest feasible flow from a source to a sink in a capacitated directed network, dual to the minimum s-t cut."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Maximum flow problem", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/maximum-flow-problem.png"
+    alt: "Maximum flow problem algorithm thumbnail"
 ---
 
 In combinatorial optimization and graph theory, the **maximum flow problem** asks for the largest possible flow rate that can be routed from a designated **source** vertex $s$ to a **sink** vertex $t$ through a capacitated directed network without exceeding any edge capacity.

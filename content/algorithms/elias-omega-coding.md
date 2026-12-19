@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Recursive, asymptotically optimal universal prefix-free code for positive integers developed by Peter Elias."
 tags: ["Algorithms", "Compression"]
 keywords: ["Elias omega coding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/elias-omega-coding.png"
+    alt: "Elias omega coding algorithm thumbnail"
 ---
 
 **Elias omega ($\omega$) coding** is a universal prefix-free code for positive integers $N \ge 1$ developed by Peter Elias. Whereas Elias $\gamma$ encodes the bit-length in unary and Elias $\delta$ encodes it in $\gamma$, Elias $\omega$ **recursively encodes** each length prefix until reaching $1$, achieving asymptotic optimality.

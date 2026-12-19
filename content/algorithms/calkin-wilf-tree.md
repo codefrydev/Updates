@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Calkin–Wilf tree is an infinite binary tree in which every positive rational number appears exactly once in lowest terms."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Calkin–Wilf tree", "Stern diatomic series", "fusc", "Rational Numbers", "Continued Fractions"]
+cover:
+    image: "algorithms/covers/calkin-wilf-tree.png"
+    alt: "Calkin–Wilf tree algorithm thumbnail"
 ---
 
 The **Calkin–Wilf tree** is an infinite binary tree whose vertices are in one-to-one correspondence with the positive rational numbers $\mathbb{Q}_{>0}$, with every fraction automatically appearing in lowest terms. It provides a simple enumeration of all positive rationals and a direct $O(\log n)$ indexing scheme via **Stern's diatomic series**.

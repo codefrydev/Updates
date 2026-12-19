@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A PQ tree is a rooted tree data structure that compactly represents all permutations of a set satisfying consecutive-ones constraints."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["PQ tree", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/pq-tree.png"
+    alt: "PQ tree algorithm thumbnail"
 ---
 
 A **PQ tree** (Booth and Lueker, 1976) is a rooted, labeled tree that compactly represents a family of valid linear orderings (permutations) of a finite set $U$ of $n$ elements. Each element of $U$ appears as a leaf, and every internal node is labeled either **P** or **Q**:

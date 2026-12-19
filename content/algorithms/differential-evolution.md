@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A population-based, gradient-free metaheuristic for global optimization over continuous multidimensional search spaces using vector differences."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Differential evolution", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/differential-evolution.png"
+    alt: "Differential evolution algorithm thumbnail"
 ---
 
 **Differential evolution (DE)** is a population-based, gradient-free metaheuristic for minimizing a real-valued objective function $f : \mathbb{R}^n \to \mathbb{R}$ over a continuous search space. Because it requires no derivatives, DE handles non-differentiable, noisy, discontinuous, and multimodal landscapes by treating $f$ as a black box.

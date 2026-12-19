@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An optimality criterion is a quantitative objective function used in statistics, phylogenetics, and experimental design to rank candidate models or hypotheses."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Optimality criterion", "Model selection", "AIC", "BIC", "Maximum likelihood", "Algorithms"]
+cover:
+    image: "algorithms/covers/optimality-criterion.png"
+    alt: "Optimality criterion algorithm thumbnail"
 ---
 
 In statistics, machine learning, and operations research, an **optimality criterion** is a formal objective function $C(M \mid D)$ that scores how well a candidate model or hypothesis $M$ explains observed data $D$. Given a set of candidate models $\mathcal{M}$, model selection chooses the candidate that optimizes the criterion (minimizing loss or maximizing likelihood/posterior probability).

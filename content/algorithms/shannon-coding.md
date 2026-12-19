@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A prefix-free lossless data compression technique introduced by Claude Shannon that assigns codewords from the binary expansion of cumulative symbol probabilities."
 tags: ["Algorithms", "Compression"]
 keywords: ["Shannon coding", "Algorithms", "Compression", "Prefix code", "Information theory"]
+cover:
+    image: "algorithms/covers/shannon-coding.png"
+    alt: "Shannon coding algorithm thumbnail"
 ---
 
 **Shannon coding** is a lossless data compression technique introduced by Claude Shannon in his 1948 paper *"A Mathematical Theory of Communication"* to prove the source coding theorem. Given a discrete memoryless source with known symbol probabilities, it constructs a **prefix-free** (instantaneous) binary code whose expected codeword length is within $1\text{ bit}$ of the source entropy.

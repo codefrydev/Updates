@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Concatenation joins sequential objects such as strings, arrays, or lists end-to-end, forming a free monoid over an alphabet."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Concatenation", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/concatenation.png"
+    alt: "Concatenation algorithm thumbnail"
 ---
 
 **Concatenation** is the operation of joining two or more sequential structures—such as strings, arrays, linked lists, or byte streams—end-to-end to produce a combined sequence. For example, concatenating `"snow"` and `"ball"` yields `"snowball"`.

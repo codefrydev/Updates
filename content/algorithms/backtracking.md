@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Backtracking is a general depth-first search paradigm for constraint satisfaction and combinatorial enumeration that incrementally builds partial candidates and prunes invalid branches early."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Backtracking", "Constraint Satisfaction", "Depth-First Search", "Optimization"]
+cover:
+    image: "algorithms/covers/backtracking.png"
+    alt: "Backtracking algorithm thumbnail"
 ---
 
 **Backtracking** is a systematic search paradigm for solving constraint satisfaction, combinatorial enumeration, and optimization problems. Rather than generating all complete candidates and testing them afterwards (brute force), backtracking constructs candidates incrementally—one decision at a time—and abandons (*prunes*) a partial candidate as soon as it determines that no extension of that candidate can lead to a valid solution.

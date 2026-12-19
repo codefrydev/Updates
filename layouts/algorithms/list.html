@@ -42,8 +42,9 @@
     gap: 0.75rem;
   }
   .algo-card {
-    display: block;
-    padding: 0.9rem 1rem;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
     background: var(--entry);
     border: 1px solid var(--border);
     border-radius: var(--radius);
@@ -53,6 +54,16 @@
   .algo-card:hover {
     transform: translateY(-1px);
     border-color: var(--secondary);
+  }
+  .algo-card-thumb {
+    width: 100%;
+    aspect-ratio: 3 / 1;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid var(--border);
+  }
+  .algo-card-body {
+    padding: 0.85rem 1rem;
   }
   .algo-card-title {
     font-weight: 600;
@@ -185,8 +196,13 @@
       {{- range $slug := $featured }}
         {{- with site.GetPage (printf "/algorithms/%s" $slug) }}
         <a class="algo-card" href="{{ .RelPermalink }}">
-          <div class="algo-card-title">{{ .Title }}</div>
-          <div class="algo-card-desc">{{ .Description }}</div>
+          {{- with .Params.cover.image }}
+          <img class="algo-card-thumb" src="{{ . | relURL }}" alt="{{ $.Title }}" loading="lazy" decoding="async" width="960" height="320">
+          {{- end }}
+          <div class="algo-card-body">
+            <div class="algo-card-title">{{ .Title }}</div>
+            <div class="algo-card-desc">{{ .Description }}</div>
+          </div>
         </a>
         {{- end }}
       {{- end }}
@@ -199,8 +215,13 @@
       {{- range $slug := $guides }}
         {{- with site.GetPage (printf "/algorithms/%s" $slug) }}
         <a class="algo-card" href="{{ .RelPermalink }}">
-          <div class="algo-card-title">{{ .Title }}</div>
-          <div class="algo-card-desc">{{ .Description }}</div>
+          {{- with .Params.cover.image }}
+          <img class="algo-card-thumb" src="{{ . | relURL }}" alt="{{ $.Title }}" loading="lazy" decoding="async" width="960" height="320">
+          {{- end }}
+          <div class="algo-card-body">
+            <div class="algo-card-title">{{ .Title }}</div>
+            <div class="algo-card-desc">{{ .Description }}</div>
+          </div>
         </a>
         {{- end }}
       {{- end }}

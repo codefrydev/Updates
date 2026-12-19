@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A symbolic integration decision procedure that determines whether an elementary function has an elementary antiderivative and computes it."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Risch algorithm", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/risch-algorithm.png"
+    alt: "Risch algorithm algorithm thumbnail"
 ---
 
 The **Risch algorithm**, developed by Robert Henry Risch in 1968, is a symbolic computation method for **indefinite integration**. Given an elementary function $f(x)$—built from rational functions, radicals, exponentials, logarithms, and trigonometric functions—it decides whether $f(x)$ has an elementary antiderivative and, when one exists, constructs it algebraically.

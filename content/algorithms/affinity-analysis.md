@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Affinity analysis is a data mining technique that discovers co-occurrence relationships and association rules among items in transactional datasets."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Affinity analysis", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/affinity-analysis.png"
+    alt: "Affinity analysis algorithm thumbnail"
 ---
 
 **Affinity analysis** (often called **market basket analysis**) is a data mining technique that uncovers co-occurrence patterns among items in transactional datasets. Given a collection of transactions, it produces **association rules** of the form $X \Rightarrow Y$, indicating that whenever itemset $X$ (the *antecedent*) appears in a transaction, itemset $Y$ (the *consequent*) is likely to appear as well.

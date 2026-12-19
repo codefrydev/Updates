@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A sponge function is a cryptographic construction with finite internal state that maps arbitrary-length input bit streams to arbitrary-length output bit streams."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Sponge function", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/sponge-function.png"
+    alt: "Sponge function algorithm thumbnail"
 ---
 
 In cryptography, a **sponge function** (or **sponge construction**) is a class of algorithms with a finite internal state that takes an input bit stream of any length and produces an output bit stream of any desired length. It serves as a unified framework for building cryptographic hash functions, extendable-output functions (XOFs), message authentication codes (MACs), stream ciphers, and authenticated encryption schemes—most famously **SHA-3 (Keccak)**.

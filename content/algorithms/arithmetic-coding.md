@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Arithmetic coding is an entropy coding method that encodes an entire message as a single subinterval of [0, 1), approaching the Shannon entropy limit."
 tags: ["Algorithms", "Compression"]
 keywords: ["Arithmetic coding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/arithmetic-coding.png"
+    alt: "Arithmetic coding algorithm thumbnail"
 ---
 
 **Arithmetic coding** is a lossless entropy coding technique that represents an entire sequence of symbols as a single fractional number in the interval $[0, 1)$, rather than assigning a separate integer-length codeword to each symbol as Huffman coding does. By subdividing the interval in proportion to symbol probabilities, arithmetic coding approaches the theoretical Shannon entropy limit:

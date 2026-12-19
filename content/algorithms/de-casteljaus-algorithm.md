@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "De Casteljau's algorithm is a numerically stable recursive linear-interpolation method for evaluating and subdividing Bézier curves and Bernstein polynomials."
 tags: ["Algorithms", "Numerical"]
 keywords: ["De Casteljau's algorithm", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/de-casteljaus-algorithm.png"
+    alt: "De Casteljau's algorithm algorithm thumbnail"
 ---
 
 **De Casteljau's algorithm**, developed by Paul de Casteljau at Citroën in 1959, is a recursive method for evaluating polynomials in Bernstein form—most famously **Bézier curves**—at any parameter $t \in [0, 1]$. Unlike direct evaluation of the Bernstein polynomial sum, De Casteljau's algorithm relies solely on convex combinations (repeated linear interpolation), making it **numerically stable** and geometrically intuitive, while also splitting a Bézier curve into two sub-curves at $t$ as a natural byproduct.

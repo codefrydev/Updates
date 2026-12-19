@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Professional broadcast audio coding format that packs up to 8 channels of perceptual audio into a standard 2-channel AES3 transport stream aligned to video frame boundaries."
 tags: ["Algorithms", "Compression"]
 keywords: ["Dolby E", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/dolby-e.png"
+    alt: "Dolby E algorithm thumbnail"
 ---
 
 **Dolby E** is a professional lossy audio coding technology developed by Dolby Laboratories for **post-production and broadcast contribution**. Rather than targeting end-user distribution like Dolby Digital (AC-3), Dolby E packs up to $8$ discrete channels of audio (e.g., $5.1 + 2.0$) plus metadata into a standard $2$-channel **AES3** ($48\text{ kHz}$) digital audio stream.

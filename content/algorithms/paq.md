@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "PAQ is a family of lossless data compression algorithms based on bitwise context mixing, neural-network probability blending, and arithmetic coding."
 tags: ["Algorithms", "Compression"]
 keywords: ["PAQ", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/paq.png"
+    alt: "PAQ algorithm thumbnail"
 ---
 
 PAQ is a family of lossless data compression algorithms developed by Matt Mahoney and contributors, known for achieving top compression ratios on text and mixed-data benchmarks (including the Hutter Prize and Calgary Challenge) at the cost of high CPU and memory usage.

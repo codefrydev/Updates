@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Bees Algorithm is a population-based metaheuristic inspired by honey bee foraging that balances global exploration by scout bees with intensive local neighborhood search around elite sites."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Bees algorithm", "Swarm Intelligence", "Metaheuristic", "Global Optimization"]
+cover:
+    image: "algorithms/covers/bees-algorithm.png"
+    alt: "Bees algorithm algorithm thumbnail"
 ---
 
 The **Bees Algorithm** (Pham et al., 2005) is a population-based metaheuristic inspired by the natural foraging behavior of honey bee colonies. It solves continuous and combinatorial optimization problems by combining **global exploration** (random scouting across the search space) with **local exploitation** (recruiting more foragers to search the neighborhoods of the highest-fitness solutions).

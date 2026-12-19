@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A lossless entropy coding scheme for non-negative integers following a geometric distribution, splitting values into a unary quotient and a truncated-binary remainder."
 tags: ["Algorithms", "Compression"]
 keywords: ["Golomb coding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/golomb-coding.png"
+    alt: "Golomb coding algorithm thumbnail"
 ---
 
 **Golomb coding** (invented by Solomon W. Golomb in 1966) is a lossless, prefix-free entropy coding method for non-negative integers. It is **optimal** (matching Huffman coding over an infinite alphabet) when the input symbols follow a **geometric distribution** $P(x) = p(1 - p)^x$—that is, when small integers occur much more frequently than large ones.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Column generation solves large linear programs by starting with a small subset of variables and iteratively generating only improving columns via a pricing subproblem."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Column generation", "Delayed column generation", "Linear programming", "Cutting stock", "Reduced cost"]
+cover:
+    image: "algorithms/covers/column-generation.png"
+    alt: "Column generation algorithm thumbnail"
 ---
 
 **Column generation** (or **delayed column generation**) is an exact optimization technique for solving linear programs (LPs) with an intractably large number of decision variables (columns). Because most variables in an optimal basic feasible solution are zero, column generation avoids enumerating all columns upfront. Instead, it solves a **Restricted Master Problem (RMP)** over a small active subset of columns and iteratively queries a **pricing subproblem** to generate only those columns that can improve the objective.

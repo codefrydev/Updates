@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A heuristic optimization paradigm that iteratively moves from a candidate solution to an improved neighbor until reaching a local optimum or stopping limit."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Local search", "Hill climbing", "2-opt", "Neighborhood search", "Optimization"]
+cover:
+    image: "algorithms/covers/local-search.png"
+    alt: "Local search algorithm thumbnail"
 ---
 
 **Local search** is a heuristic optimization paradigm for computationally hard problems. Given a feasible search space $S$ and an objective function $f : S \to \mathbb{R}$, local search starts from an initial candidate solution $x_0 \in S$ and iteratively moves to a better solution within a problem-specific **neighborhood** $N(x) \subseteq S$.

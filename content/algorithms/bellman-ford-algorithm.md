@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Single-source shortest paths supporting negative edge weights and negative-cycle detection in O(|V||E|) time, with C# implementation."
 tags: ["Algorithms", "Graphs", "Pathfinding"]
 keywords: ["Bellman-Ford", "Shortest path", "Negative cycle", "Graph", "C#"]
+cover:
+    image: "algorithms/covers/bellman-ford-algorithm.png"
+    alt: "Bellman–Ford algorithm algorithm thumbnail"
 ---
 
 The **Bellman–Ford algorithm** computes shortest paths from a single source vertex to all other vertices in a weighted directed graph, **supporting negative edge weights** and detecting reachable negative-weight cycles.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A copy-on-write database recovery technique that provides atomicity and durability by maintaining two page tables and swapping pointers on commit."
 tags: ["Algorithms", "Systems"]
 keywords: ["Shadow paging", "Algorithms", "Systems", "Copy-on-write", "ACID", "Database recovery"]
+cover:
+    image: "algorithms/covers/shadow-paging.png"
+    alt: "Shadow paging algorithm thumbnail"
 ---
 
 **Shadow paging** is a copy-on-write (CoW) technique used in database systems and file systems to provide **atomicity** and **durability** (two of the ACID properties) without requiring a write-ahead log for undo/redo recovery. Instead of modifying data pages in place, every write allocates a new physical page, leaving the original page untouched until the transaction commits.

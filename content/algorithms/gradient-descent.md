@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "First-order iterative optimization using negative gradients: update rule, step-size selection, SGD/Adam variants, and a C# implementation."
 tags: ["Algorithms", "Optimization", "Machine Learning"]
 keywords: ["Gradient descent", "SGD", "Optimization", "Learning rate", "C#"]
+cover:
+    image: "algorithms/covers/gradient-descent.png"
+    alt: "Gradient descent algorithm thumbnail"
 ---
 
 **Gradient descent** is a first-order iterative optimization algorithm for finding a local minimum of a differentiable multivariable function $f(\mathbf{x})$. At each step, it moves opposite to the gradient $\nabla f(\mathbf{x})$—the direction of steepest descent.

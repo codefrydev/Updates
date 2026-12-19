@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Sequential search over a list of elements until a target is found or all elements are checked, running in O(n) worst-case time."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Linear search", "Sequential search", "Sentinel search", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/linear-search.png"
+    alt: "Linear search algorithm thumbnail"
 ---
 
 **Linear search** (or **sequential search**) is the simplest search algorithm: it inspects each element of a list in order until a match for the target value $T$ is found or the end of the list is reached.

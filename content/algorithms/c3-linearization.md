@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "C3 superclass linearization computes a deterministic Method Resolution Order (MRO) in multiple-inheritance hierarchies while preserving local precedence and monotonicity."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["C3 linearization", "Method Resolution Order", "MRO", "Multiple Inheritance", "Diamond Problem"]
+cover:
+    image: "algorithms/covers/c3-linearization.png"
+    alt: "C3 linearization algorithm thumbnail"
 ---
 
 **C3 superclass linearization** is an algorithm used in object-oriented programming languages with multiple inheritance (such as Dylan, Python, Raku, and Tcl) to compute a deterministic **Method Resolution Order (MRO)**—a linear ordering of a class and its ancestors used when looking up methods or attributes.

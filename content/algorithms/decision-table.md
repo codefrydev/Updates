@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A structured tabular representation mapping combinations of boolean or multi-valued conditions to actions, supporting completeness and ambiguity checks."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Decision table", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/decision-table.png"
+    alt: "Decision table algorithm thumbnail"
 ---
 
 A **decision table** is a tabular model for specifying which actions to execute for given combinations of input conditions. Rather than encoding complex branching logic in deeply nested `if`/`else` chains, a decision table separates *what* conditions are tested from *which* rules trigger *which* actions, making business rules and state-dispatch logic straightforward to audit, verify, and maintain.

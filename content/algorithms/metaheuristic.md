@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A metaheuristic is a high-level, problem-independent optimization strategy that balances exploration and exploitation to find near-optimal solutions."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Metaheuristic", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/metaheuristic.png"
+    alt: "Metaheuristic algorithm thumbnail"
 ---
 
 A **metaheuristic** is a high-level, problem-independent optimization framework designed to guide subordinate heuristics in finding high-quality solutions to complex optimization problems—especially NP-hard combinatorial problems or non-convex continuous landscapes where exhaustive search and exact solvers are computationally infeasible.

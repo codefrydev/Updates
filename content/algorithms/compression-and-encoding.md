@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Entropy coding, dictionary compression, transforms, universal codes, and lossless/lossy image and audio codecs."
 tags: ["Algorithms", "Compression", "Encoding"]
 keywords: ["Huffman coding", "DEFLATE", "Zstandard", "Brotli", "LZ77", "FLAC", "PNG"]
+cover:
+    image: "algorithms/covers/compression-and-encoding.png"
+    alt: "Compression, Coding, and Media Codecs algorithm thumbnail"
 ---
 
 Data compression reduces storage and bandwidth by exploiting statistical redundancy (**Lossless compression**) or perceptual irrelevance (**Lossy compression**).

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The move-to-front (MTF) transform replaces each symbol with its index in a self-organizing list, converting local symbol repetitions into runs of small integers."
 tags: ["Algorithms", "Compression"]
 keywords: ["Move-to-front transform", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/move-to-front-transform.png"
+    alt: "Move-to-front transform algorithm thumbnail"
 ---
 
 The **move-to-front (MTF) transform** (independently published as the *book stack* method by Boris Ryabko in 1980 and analyzed by Bentley et al. in 1986) is a reversible data transform that replaces each input symbol with its current 0-based position in a dynamically reordered list of symbols. It does not compress data by itself, but converts local symbol correlation into long runs of `0`s and small integers that entropy coders compress effectively.

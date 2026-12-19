@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Randomized single-pass algorithms for uniformly sampling k items without replacement from a stream of unknown size using O(k) memory."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Reservoir sampling", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/reservoir-sampling.png"
+    alt: "Reservoir sampling algorithm thumbnail"
 ---
 
 **Reservoir sampling** is a family of randomized online algorithms for selecting a simple random sample of $k$ items without replacement from a stream of unknown size $n$ in a single pass. Because the stream length $n$ is not known in advance—and is often too large to fit in memory—the algorithm maintains a fixed-size **reservoir** of $k$ elements such that, after any $i \ge k$ items have been seen, every $k$-element subset of those $i$ items is equally likely to be in the reservoir, each with probability $\binom{i}{k}^{-1}$.

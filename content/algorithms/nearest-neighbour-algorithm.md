@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The nearest neighbour algorithm is a greedy heuristic for the travelling salesman problem that repeatedly visits the closest unvisited vertex."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Nearest neighbour algorithm", "Travelling salesman problem", "Greedy heuristic", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/nearest-neighbour-algorithm.png"
+    alt: "Nearest neighbour algorithm algorithm thumbnail"
 ---
 
 The **nearest neighbour algorithm** is a greedy constructive heuristic for the **travelling salesman problem (TSP)**. Starting from an arbitrary vertex, it repeatedly moves to the closest unvisited vertex until all vertices have been visited, then returns to the starting vertex.

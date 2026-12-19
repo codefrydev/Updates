@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Uniformly distributed random ordering of a finite set, generated in linear time via the Fisher–Yates shuffle."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Random permutation", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/random-permutation.png"
+    alt: "Random permutation algorithm thumbnail"
 ---
 
 A **random permutation** is a random ordering of a finite set of $n$ elements in which every one of the $n!$ possible permutations occurs with equal probability $\frac{1}{n!}$. Random permutations are fundamental to randomized algorithms, Monte Carlo simulation, sampling without replacement, cryptography, and card shuffling.

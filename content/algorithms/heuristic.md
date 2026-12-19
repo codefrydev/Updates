@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Heuristic algorithms trade guaranteed optimality or completeness for speed, using domain-specific evaluation functions, greedy rules, or guided search."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Heuristic", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/heuristic.png"
+    alt: "Heuristic algorithm thumbnail"
 ---
 
 A **heuristic** in computer science and mathematical optimization is a practical strategy that finds a *satisfactory* solution quickly when exact methods (such as exhaustive search or integer linear programming) are computationally intractable. Rather than exploring every possible state, a heuristic uses domain-specific structure to estimate progress or prioritize promising choices.

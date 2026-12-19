@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Peterson's algorithm is a classic shared-memory mutual exclusion algorithm for two processes that guarantees mutual exclusion, progress, and bounded waiting."
 tags: ["Algorithms", "Systems"]
 keywords: ["Peterson's algorithm", "Algorithms", "Systems"]
+cover:
+    image: "algorithms/covers/petersons-algorithm.png"
+    alt: "Peterson's algorithm algorithm thumbnail"
 ---
 
 Peterson's algorithm (1981) is a concurrent programming algorithm for **mutual exclusion** between two processes (or threads) using only shared memory reads and writes—without hardware atomic read-modify-write instructions like `CAS` or `XCHG`.

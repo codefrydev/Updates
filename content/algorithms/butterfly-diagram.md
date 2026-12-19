@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A butterfly is the core 2-point (or radix-r) combine step in Fast Fourier Transform algorithms that merges smaller DFTs into a larger DFT in O(N log N) time."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Butterfly diagram", "Cooley–Tukey FFT", "Fast Fourier Transform", "Twiddle Factor", "Radix-2"]
+cover:
+    image: "algorithms/covers/butterfly-diagram.png"
+    alt: "Butterfly diagram algorithm thumbnail"
 ---
 
 In **Fast Fourier Transform (FFT)** algorithms, a **butterfly** is the elementary data-flow operation that combines the outputs of smaller Discrete Fourier Transforms (DFTs) into a larger DFT—or, in reverse, splits a larger DFT into smaller sub-transforms. Its name comes from the crossing lines in the radix-2 data-flow diagram, which resemble the wings of a butterfly. The same cross-connected structure also appears in the **Viterbi algorithm**, Walsh–Hadamard transforms, and bit-mixing networks.

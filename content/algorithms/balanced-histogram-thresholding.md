@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Balanced histogram thresholding (BHT) is a simple automatic image thresholding method that treats the intensity histogram as a balance scale and iteratively trims the heavier side until the bounds meet."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Balanced histogram thresholding", "Image Segmentation", "Histogram", "Thresholding"]
+cover:
+    image: "algorithms/covers/balanced-histogram-thresholding.png"
+    alt: "Balanced histogram thresholding algorithm thumbnail"
 ---
 
 **Balanced Histogram Thresholding (BHT)** is an automatic, non-parametric image segmentation algorithm that partitions a grayscale image into two classes—foreground and background—by finding an optimal intensity threshold $T$. Unlike [Otsu's method]({{< relref "otsus-method" >}}), which minimizes intra-class variance, BHT models the intensity histogram as a physical balance scale.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Self-referential problem decomposition: base cases, call-stack trade-offs, tail recursion, and C# tree/combinatorial examples."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Recursion", "Base case", "Tail recursion", "Divide and conquer", "C#"]
+cover:
+    image: "algorithms/covers/recursion.png"
+    alt: "Recursion algorithm thumbnail"
 ---
 
 **Recursion** solves a problem by reducing it to smaller instances of the same problem until reaching one or more **base cases** that return directly without further recursive calls.

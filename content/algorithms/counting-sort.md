@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Counting sort is a stable, non-comparison integer sorting algorithm that runs in O(n + k) time using frequency counts and prefix sums."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Counting sort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/counting-sort.png"
+    alt: "Counting sort algorithm thumbnail"
 ---
 
 **Counting sort** is an integer sorting algorithm invented by Harold H. Seward (1954). Given $n$ items with integer keys in a known range $[0, k]$ (or $[\min, \max]$ with span $k = \max - \min + 1$), it sorts the collection in $O(n + k)$ time by counting key frequencies and computing prefix sums to place each item directly into its final position.

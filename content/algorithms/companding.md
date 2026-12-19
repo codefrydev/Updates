@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Companding (compressing and expanding) applies a non-linear transfer function before uniform quantization to preserve signal-to-noise ratio across a wide dynamic range."
 tags: ["Algorithms", "Compression"]
 keywords: ["Companding", "mu-law", "A-law", "G.711", "Quantization", "Dynamic range"]
+cover:
+    image: "algorithms/covers/companding.png"
+    alt: "Companding algorithm thumbnail"
 ---
 
 **Companding** (a portmanteau of **compressing** and **expanding**) is a signal-processing technique for transmitting or storing signals with a large dynamic range over a channel or quantizer with a smaller dynamic range. Before transmission or quantization, a non-linear **compressor** $F(x)$ boosts small-amplitude signals relative to large-amplitude ones; at the receiver, the inverse **expander** $F^{-1}(y)$ restores the original dynamic range.

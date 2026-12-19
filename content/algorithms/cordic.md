@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "CORDIC (Coordinate Rotation Digital Computer) computes trigonometric, hyperbolic, logarithmic, and vector-rotation functions using only shifts, additions, and a small lookup table."
 tags: ["Algorithms", "Numerical"]
 keywords: ["CORDIC", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/cordic.png"
+    alt: "CORDIC algorithm thumbnail"
 ---
 
 **CORDIC** (Coordinate Rotation Digital Computer), also known as Volder's algorithm (1956), is a shift-and-add iterative algorithm for evaluating trigonometric, hyperbolic, logarithmic, exponential, and square-root functions without hardware multiplication. Because each iteration requires only bit shifts, additions, subtractions, and a small precomputed angle table, CORDIC is widely used in FPGAs, ASICs, microcontrollers, and scientific calculators.

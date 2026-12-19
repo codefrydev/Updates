@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Shortest paths, graph traversal, minimum spanning trees, connectivity, maximum flow, and matching algorithms."
 tags: ["Algorithms", "Graphs", "Pathfinding"]
 keywords: ["Dijkstra", "Bellman-Ford", "Floyd-Warshall", "Tarjan", "BFS", "DFS", "Max Flow"]
+cover:
+    image: "algorithms/covers/graph-and-pathfinding.png"
+    alt: "Graph and Pathfinding Algorithms algorithm thumbnail"
 ---
 
 Graph algorithms model networks, dependencies, routing, and resource allocation.

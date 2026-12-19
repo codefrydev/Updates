@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Nearest neighbor search (NNS) finds the closest point in a dataset to a query point under a distance or dissimilarity metric, using exact spatial trees or approximate high-dimensional indexes."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Nearest neighbor search", "k-NN", "k-d tree", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/nearest-neighbor-search.png"
+    alt: "Nearest neighbor search algorithm thumbnail"
 ---
 
 **Nearest neighbor search (NNS)** is the proximity search problem of finding the point in a dataset $S$ that is closest to a given query point $q$. Formally, given a set $S$ of $N$ points in a space $M$ with a dissimilarity function $d : M \times M \to \mathbb{R}_{\ge 0}$ and a query $q \in M$, NNS seeks:

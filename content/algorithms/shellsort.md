@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An in-place comparison sort that generalizes insertion sort by comparing and shifting elements separated by a decreasing sequence of gaps."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Shellsort", "Algorithms", "Sorting", "Insertion sort", "Gap sequence"]
+cover:
+    image: "algorithms/covers/shellsort.png"
+    alt: "Shellsort algorithm thumbnail"
 ---
 
 **Shellsort** (also known as **Shell sort** or **Shell's method**) is an in-place comparison sorting algorithm published by Donald Shell in 1959. It generalizes insertion sort by allowing elements to move long distances in early passes: instead of only comparing adjacent elements, Shellsort $h$-sorts the array for a decreasing sequence of **gaps** $h_k > h_{k-1} > \dots > h_1 = 1$.

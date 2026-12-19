@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "NegaFibonacci coding is a universal prefix-free binary code that represents any nonzero integer (positive or negative) using negafibonacci numbers and a terminating '11' marker."
 tags: ["Algorithms", "Compression"]
 keywords: ["NegaFibonacci coding", "Fibonacci coding", "Universal code", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/negafibonacci-coding.png"
+    alt: "NegaFibonacci coding algorithm thumbnail"
 ---
 
 **NegaFibonacci coding** is a universal, prefix-free binary code for all nonzero integers $\mathbb{Z} \setminus \{0\}$. It extends standard Fibonacci coding to negative integers by using the **negafibonacci sequence** (Fibonacci numbers extended to negative indices):

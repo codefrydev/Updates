@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Incremental encoding (front coding) compresses sorted string lists by storing each entry's longest common prefix length with its predecessor plus the remaining suffix."
 tags: ["Algorithms", "Compression"]
 keywords: ["Incremental encoding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/incremental-encoding.png"
+    alt: "Incremental encoding algorithm thumbnail"
 ---
 
 **Incremental encoding**—also known as **front coding** or **front compression**—is a lossless delta compression technique for **sorted lists of strings**. Instead of storing repeated leading characters across adjacent entries, each string is encoded as the length of its **longest common prefix (LCP)** with the preceding string, followed by its remaining suffix.

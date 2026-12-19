@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Unary coding is a prefix-free, self-synchronizing entropy encoding that represents a natural number n using n ones followed by a terminating zero."
 tags: ["Algorithms", "Compression"]
 keywords: ["Unary coding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/unary-coding.png"
+    alt: "Unary coding algorithm thumbnail"
 ---
 
 **Unary coding** (also known as **thermometer coding**) is a prefix-free, self-synchronizing entropy encoding that represents a non-negative integer $n \ge 0$ as $n$ `1` bits followed by a single terminating `0` bit (total length $n + 1$ bits). When encoding strictly positive integers $n \ge 1$, it uses $n - 1$ `1` bits followed by a `0` bit (total length $n$ bits). Swapping `0` and `1` gives an equivalent convention.

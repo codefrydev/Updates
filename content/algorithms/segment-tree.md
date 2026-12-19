@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A binary tree data structure for answering associative range queries and point/range updates over an array or interval set in O(log n) time."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Segment tree", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/segment-tree.png"
+    alt: "Segment tree algorithm thumbnail"
 ---
 
 A **segment tree** is a balanced binary tree data structure that answers queries over contiguous sub-arrays (segments) for any **associative** operation (such as sum, minimum, maximum, GCD, or matrix product) in $O(\log n)$ time, while also supporting point or range updates in $O(\log n)$ time.

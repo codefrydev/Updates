@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A binary numeral system (reflected binary code) in which any two consecutive values differ in exactly one bit, preventing spurious intermediate states."
 tags: ["Algorithms", "Compression"]
 keywords: ["Gray code", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/gray-code.png"
+    alt: "Gray code algorithm thumbnail"
 ---
 
 A **Gray code**—most commonly the **binary-reflected Gray code (BRGC)** patented by Frank Gray in 1947 (and earlier described by George Stibitz in 1941)—is an ordering of binary numbers such that **any two successive values differ in exactly one bit** (Hamming distance $1$). It is also cyclic: the last $n$-bit codeword ($2^n - 1$) differs from the first codeword ($0$) by a single bit.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Interior-point (barrier) methods solve linear and convex optimization problems in polynomial time by following the central path through the interior of the feasible region."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Interior-point method", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/interior-point-method.png"
+    alt: "Interior-point method algorithm thumbnail"
 ---
 
 **Interior-point methods** (IPMs, also called **barrier methods**) are polynomial-time algorithms for solving linear programming (LP) and convex optimization problems. Unlike active-set algorithms such as the **simplex method**—which walk along the boundary vertices of the feasible polytope—an interior-point method approaches the optimum by traversing the **strict interior** of the feasible region.

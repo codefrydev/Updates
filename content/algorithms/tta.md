@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "TTA (The True Audio) is a fast, real-time lossless audio compression algorithm combining channel decorrelation, adaptive linear prediction, and Golomb-Rice coding."
 tags: ["Algorithms", "Compression"]
 keywords: ["TTA", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/tta.png"
+    alt: "TTA algorithm thumbnail"
 ---
 
 **TTA** (*The True Audio*) is a lossless audio compression format and algorithm designed for real-time encoding and decoding of multi-channel PCM audio (8-, 16-, and 24-bit) with low computational complexity and fast random seeking.

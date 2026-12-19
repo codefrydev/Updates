@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "LZO is a fast, block-based lossless compression algorithm engineered for extremely high decompression speed and zero extra decompression memory."
 tags: ["Algorithms", "Compression"]
 keywords: ["LZO", "Lempel–Ziv–Oberhumer", "Fast compression", "LZ77", "Compression"]
+cover:
+    image: "algorithms/covers/lempel-ziv-oberhumer.png"
+    alt: "Lempel–Ziv–Oberhumer algorithm thumbnail"
 ---
 
 **Lempel–Ziv–Oberhumer** (**LZO**) is a lossless, block-based data compression algorithm developed by Markus Oberhumer in 1996. Unlike algorithms optimized purely for compression ratio (such as LZMA or bzip2), LZO prioritizes **decompression speed** and **minimal memory overhead**.

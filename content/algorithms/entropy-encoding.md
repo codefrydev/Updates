@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Lossless data compression methods that assign shorter codes to frequent symbols to approach Shannon's source coding lower bound."
 tags: ["Algorithms", "Compression"]
 keywords: ["Entropy encoding", "Algorithms", "Compression", "Shannon entropy", "Huffman coding", "Arithmetic coding", "ANS"]
+cover:
+    image: "algorithms/covers/entropy-encoding.png"
+    alt: "Entropy encoding algorithm thumbnail"
 ---
 
 **Entropy encoding** is a class of lossless data compression methods that represent symbols using variable-length codes so that the average code length approaches the theoretical lower bound established by Shannon's source coding theorem. Frequent symbols receive shorter representations, while rare symbols receive longer ones.

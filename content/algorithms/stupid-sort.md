@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Stupid sort (commonly known as bogosort or permutation sort) is a generate-and-test sorting algorithm with O((n + 1)!) expected time, used for pedagogy."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Stupid sort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/stupid-sort.png"
+    alt: "Stupid sort algorithm thumbnail"
 ---
 
 **Stupid sort** (more commonly known as **bogosort** or **permutation sort**) is an intentionally inefficient sorting algorithm based on the *generate-and-test* paradigm. It repeatedly generates permutations of its input until it finds one that is sorted. While useless for practical sorting, it is widely used in computer science education to illustrate randomized algorithms, probability, and asymptotic complexity bounds.

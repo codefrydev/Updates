@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An internal sort is any sorting process that operates entirely within main memory (RAM), allowing direct random access to all elements."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Internal sort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/internal-sort.png"
+    alt: "Internal sort algorithm thumbnail"
 ---
 
 An **internal sort** is any sorting process that takes place entirely within the main memory (RAM) of a computer. This is possible whenever the dataset fits comfortably in RAM alongside the auxiliary space required by the sorting algorithm.

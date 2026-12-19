@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Introsort (introspective sort) is a hybrid sorting algorithm that combines Quicksort, Heapsort, and Insertion Sort to achieve fast average performance and an O(n log n) worst-case bound."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Introsort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/introsort.png"
+    alt: "Introsort algorithm thumbnail"
 ---
 
 **Introsort** (introspective sort) is a hybrid comparison sorting algorithm invented by David Musser in 1997. It delivers the practical speed of Quicksort on typical inputs while eliminating Quicksort's $O(n^2)$ worst-case behavior by switching to Heapsort when recursion grows too deep.

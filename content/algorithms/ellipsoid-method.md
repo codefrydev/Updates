@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An iterative cutting-plane algorithm for convex optimization and linear programming that shrinks an enclosing ellipsoid at each step."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Ellipsoid method", "Algorithms", "Optimization", "Convex optimization", "Linear programming"]
+cover:
+    image: "algorithms/covers/ellipsoid-method.png"
+    alt: "Ellipsoid method algorithm thumbnail"
 ---
 
 The **ellipsoid method** is an iterative cutting-plane algorithm for minimizing a convex function over a convex set $Q \subseteq \mathbb{R}^n$, or for deciding whether $Q$ is non-empty. At each iteration, it queries a separation or subgradient oracle at the center of the current ellipsoid, discards the half-ellipsoid guaranteed not to contain an optimal (or feasible) point, and constructs the minimum-volume ellipsoid enclosing the remaining half.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Kosaraju's algorithm finds all strongly connected components of a directed graph in linear time using two depth-first searches."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Kosaraju's algorithm", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/kosarajus-algorithm.png"
+    alt: "Kosaraju's algorithm algorithm thumbnail"
 ---
 
 **Kosaraju's algorithm** (also known as **Kosaraju–Sharir's algorithm**, 1978/1981) finds all **strongly connected components (SCCs)** of a directed graph $G = (V, E)$ in linear time. Two vertices $u$ and $v$ belong to the same SCC if and only if $u$ is reachable from $v$ and $v$ is reachable from $u$.

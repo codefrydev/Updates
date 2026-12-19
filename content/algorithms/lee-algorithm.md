@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A breadth-first search grid-routing algorithm that guarantees the shortest path between two cells, widely used in maze routing and VLSI wire routing."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Lee algorithm", "Maze routing", "BFS", "Grid pathfinding", "Algorithms"]
+cover:
+    image: "algorithms/covers/lee-algorithm.png"
+    alt: "Lee algorithm algorithm thumbnail"
 ---
 
 The **Lee algorithm** (published by C. Y. Lee in 1961) is a breadth-first search (BFS) algorithm for grid-based maze and wire routing. When a path exists between a source cell and a target cell on a uniform-cost grid, it is guaranteed to find a shortest path.

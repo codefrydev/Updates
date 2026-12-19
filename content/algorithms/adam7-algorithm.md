@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Adam7 is a 2D progressive interlacing algorithm used in PNG images that partitions a raster image into seven subimages across an 8x8 repeating grid."
 tags: ["Algorithms", "Compression"]
 keywords: ["Adam7 algorithm", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/adam7-algorithm.png"
+    alt: "Adam7 algorithm algorithm thumbnail"
 ---
 
 **Adam7** is a two-dimensional progressive interlacing algorithm used in the Portable Network Graphics (PNG) format. Named after Adam M. Costello (who proposed it in 1995) and its seven passes, it partitions a raster image into seven disjoint subimages by tiling an $8 \times 8$ pass-assignment matrix across the image.

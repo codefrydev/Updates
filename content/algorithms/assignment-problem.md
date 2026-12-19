@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The assignment problem seeks a minimum-cost one-to-one matching between agents and tasks in a weighted bipartite graph, solved in polynomial time by the Hungarian algorithm."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Assignment problem", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/assignment-problem.png"
+    alt: "Assignment problem algorithm thumbnail"
 ---
 
 The **assignment problem** is a fundamental combinatorial optimization problem: given $n$ agents and $n$ tasks, where assigning agent $i$ to task $j$ incurs cost $C_{ij}$, find a bijection $f : \{1, \dots, n\} \to \{1, \dots, n\}$ that assigns each agent to a distinct task while minimizing total cost:

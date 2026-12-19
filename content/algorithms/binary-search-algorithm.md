@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "O(log n) search on sorted arrays: overflow-safe midpoint, lower/upper bound variants, and C# implementation."
 tags: ["Algorithms", "Data Structures", "Searching"]
 keywords: ["Binary search", "Lower bound", "Sorted array", "C#"]
+cover:
+    image: "algorithms/covers/binary-search-algorithm.png"
+    alt: "Binary search algorithm algorithm thumbnail"
 ---
 
 **Binary search** finds the position of a target value within a **sorted** array by repeatedly halving the search interval.

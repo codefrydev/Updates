@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Monkey's Audio (.ape) is a lossless audio compression algorithm and file format using stereo decorrelation, adaptive linear prediction, and range coding."
 tags: ["Algorithms", "Compression"]
 keywords: ["Monkey's Audio", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/monkeys-audio.png"
+    alt: "Monkey's Audio algorithm thumbnail"
 ---
 
 **Monkey's Audio** (`.ape`) is a lossless audio compression algorithm and file format designed to compress pulse-code modulated (PCM) audio to roughly half its original size without discarding any sample data. Since version 10.18 (2023), the reference implementation has been licensed under the 3-Clause BSD License.

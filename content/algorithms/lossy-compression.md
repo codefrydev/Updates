@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Irreversible data compression that discards perceptually less-significant information to achieve high compression ratios."
 tags: ["Algorithms", "Compression"]
 keywords: ["Lossy compression", "Transform coding", "DCT", "Quantization", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/lossy-compression.png"
+    alt: "Lossy compression algorithm thumbnail"
 ---
 
 **Lossy compression** (irreversible compression) reduces data size by discarding information that is least noticeable to human perception or least relevant to the target application. Unlike lossless compression, the original input cannot be reconstructed bit-for-bit, but compression ratios are typically an order of magnitude higher—making lossy codecs indispensable for images, audio, and video streaming.

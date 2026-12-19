@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Formulating objective functions, constraints, convexity, and selecting solvers with a C# Golden-Section 1D optimizer."
 tags: ["Algorithms", "Optimization", "Mathematics"]
 keywords: ["Mathematical optimization", "Convex optimization", "Golden-section search", "C#"]
+cover:
+    image: "algorithms/covers/mathematical-optimization.png"
+    alt: "Mathematical optimization algorithm thumbnail"
 ---
 
 **Mathematical optimization** selects the best element $\mathbf{x}^*$ from a feasible set $\mathcal{X}$ with respect to an objective function $f(\mathbf{x})$:

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Tree sort builds a binary search tree from the input elements and outputs them in sorted order via an in-order traversal."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Tree sort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/tree-sort.png"
+    alt: "Tree sort algorithm thumbnail"
 ---
 
 **Tree sort** is a comparison-based sorting algorithm that inserts all elements of an input sequence into a **binary search tree (BST)** and then performs an **in-order traversal** to output the elements in ascending order.

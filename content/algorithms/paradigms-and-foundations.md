@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Core algorithm design paradigms, SAT solving, randomized and streaming algorithms, and foundational computer science concepts."
 tags: ["Algorithms", "Computer Science", "SAT"]
 keywords: ["Dynamic programming", "Divide-and-conquer", "Greedy algorithm", "DPLL", "CDCL"]
+cover:
+    image: "algorithms/covers/paradigms-and-foundations.png"
+    alt: "Algorithm Design Paradigms and Foundations algorithm thumbnail"
 ---
 
 Understanding core **Algorithm design** paradigms helps classify new problems and choose tractable solutions before writing code.

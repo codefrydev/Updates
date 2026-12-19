@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Context-adaptive binary arithmetic coding (CABAC) is a lossless entropy coding algorithm used in H.264/AVC, HEVC, and VVC video compression."
 tags: ["Algorithms", "Compression"]
 keywords: ["Context-adaptive binary arithmetic coding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/context-adaptive-binary-arithmetic-coding.png"
+    alt: "Context-adaptive binary arithmetic coding algorithm thumbnail"
 ---
 
 **Context-adaptive binary arithmetic coding (CABAC)** is a lossless entropy coding algorithm standardized in H.264/AVC, HEVC (H.265), and VVC (H.266) video codecs. It achieves roughly 9–14% better bitrate compression than Huffman-based Context-Adaptive Variable-Length Coding (CAVLC) by combining three ideas: binarization of syntax elements, adaptive context-based probability modeling, and multiplication-free binary arithmetic coding.

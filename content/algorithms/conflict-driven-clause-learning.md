@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Conflict-driven clause learning (CDCL) solves Boolean satisfiability (SAT) by combining unit propagation, implication-graph conflict analysis, clause learning, and non-chronological backjumping."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Conflict-driven clause learning", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/conflict-driven-clause-learning.png"
+    alt: "Conflict-driven clause learning algorithm thumbnail"
 ---
 
 **Conflict-driven clause learning (CDCL)** is the core algorithm behind modern Boolean satisfiability (SAT) solvers. Given a Boolean formula $\Phi$ in conjunctive normal form (CNF), CDCL determines whether there exists a truth assignment to the variables that satisfies every clause, or proves that no such assignment exists.

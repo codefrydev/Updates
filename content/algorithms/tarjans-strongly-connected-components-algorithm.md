@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Tarjan's algorithm finds all strongly connected components of a directed graph in a single Θ(|V| + |E|) depth-first search pass using low-link values."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Tarjan's strongly connected components algorithm", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/tarjans-strongly-connected-components-algorithm.png"
+    alt: "Tarjan's strongly connected components algorithm algorithm thumbnail"
 ---
 
 **Tarjan's strongly connected components algorithm** (Robert Tarjan, 1972) partitions the vertices of a directed graph $G = (V, E)$ into its strongly connected components (SCCs) in a **single depth-first search (DFS) pass**. Unlike Kosaraju's algorithm, it does not require constructing the transpose graph $G^T$ or performing two separate traversals.

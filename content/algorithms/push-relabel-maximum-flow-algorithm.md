@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Maximum flow algorithm that maintains a preflow and height labels to push excess flow locally toward the sink."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Push–relabel maximum flow algorithm", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/push-relabel-maximum-flow-algorithm.png"
+    alt: "Push–relabel maximum flow algorithm algorithm thumbnail"
 ---
 
 The **push–relabel algorithm** (also called the **preflow–push algorithm**) computes the maximum flow from a source $s$ to a sink $t$ in a directed capacitated network $G = (V, E)$ with capacity function $c : V \times V \to \mathbb{R}_{\ge 0}$. Unlike augmenting-path methods (such as Ford–Fulkerson or Edmonds–Karp) that send flow along global $s$–$t$ paths, push–relabel operates **locally**: it relaxes flow conservation during execution by maintaining a **preflow** and pushes excess flow downhill according to integer vertex heights.

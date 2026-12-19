@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "PNG lossless raster image format: chunk structure, scanline filtering, DEFLATE compression, and a C# PNG header/chunk reader."
 tags: ["Algorithms", "Compression", "Graphics"]
 keywords: ["PNG", "Portable Network Graphics", "DEFLATE", "IHDR", "C#"]
+cover:
+    image: "algorithms/covers/portable-network-graphics.png"
+    alt: "Portable Network Graphics algorithm thumbnail"
 ---
 
 **Portable Network Graphics (PNG)** is a lossless raster-graphics file format supporting palette-based, grayscale, and RGBA truecolor images using **DEFLATE** compression and predictive scanline filtering.

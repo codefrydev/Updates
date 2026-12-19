@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Boyer–Moore string-search algorithm finds occurrences of a pattern in text in sublinear average time by matching right-to-left and skipping alignments."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Pattern search", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/pattern-search.png"
+    alt: "Pattern search algorithm thumbnail"
 ---
 
 In string matching, the **Boyer–Moore pattern search algorithm** locates all occurrences of a pattern $P$ of length $m$ inside a text $T$ of length $n$. Unlike naive left-to-right scanning, Boyer–Moore preprocesses $P$ (not $T$) and compares characters **from right to left**—starting at the tail of $P$—allowing it to skip large portions of $T$ without inspecting every character.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The nonlinear conjugate gradient method extends conjugate gradients to smooth nonlinear optimization using only first-order gradients and line searches."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Nonlinear conjugate gradient", "Fletcher-Reeves", "Polak-Ribiere", "Gradient optimization", "Algorithms"]
+cover:
+    image: "algorithms/covers/nonlinear-conjugate-gradient-method.png"
+    alt: "Nonlinear conjugate gradient method algorithm thumbnail"
 ---
 
 The **nonlinear conjugate gradient (NCG) method** generalizes the linear conjugate gradient algorithm to find a local minimum of a smooth nonlinear function $f : \mathbb{R}^n \to \mathbb{R}$ using only its gradient $\nabla f(\mathbf{x})$. Unlike Newton or quasi-Newton (BFGS) methods, NCG does not form or store an $n \times n$ Hessian approximation, giving it $O(n)$ memory complexity—ideal for large-scale problems.

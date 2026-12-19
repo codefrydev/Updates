@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Iterative maximum-likelihood estimation with latent variables: E-step, M-step, monotonicity, and a C# 1D Gaussian Mixture Model."
 tags: ["Algorithms", "Numerical", "Machine Learning"]
 keywords: ["Expectation-maximization", "EM algorithm", "Gaussian mixture model", "GMM", "C#"]
+cover:
+    image: "algorithms/covers/expectation-maximization-algorithm.png"
+    alt: "Expectation–maximization algorithm algorithm thumbnail"
 ---
 
 The **Expectation–Maximization (EM) algorithm** (Dempster, Laird, Rubin, 1977) finds maximum-likelihood (or MAP) parameter estimates $\boldsymbol{\theta}$ in statistical models with **unobserved latent variables** $\mathbf{Z}$.

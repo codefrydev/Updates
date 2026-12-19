@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "In-place O(n^2) comparison sort performing at most n - 1 swaps, with C# Span<T> implementation."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Selection sort", "In-place sort", "Minimal swaps", "C#"]
+cover:
+    image: "algorithms/covers/selection-sort.png"
+    alt: "Selection sort algorithm thumbnail"
 ---
 
 **Selection sort** divides the array into a sorted prefix and an unsorted suffix, repeatedly selecting the minimum element from the unsorted suffix and swapping it into place.

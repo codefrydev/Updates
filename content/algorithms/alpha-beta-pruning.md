@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Alpha–beta pruning is an adversarial tree search optimization for minimax that eliminates branches guaranteed not to affect the final decision."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Alpha–beta pruning", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/alpha-beta-pruning.png"
+    alt: "Alpha–beta pruning algorithm thumbnail"
 ---
 
 **Alpha–beta pruning** is an exact branch-and-bound optimization of the **minimax** algorithm for two-player, zero-sum, deterministic games with perfect information (such as chess, checkers, or Connect Four). It returns the exact same move and score as full minimax while pruning subtrees that cannot possibly influence the root decision.

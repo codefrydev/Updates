@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Stable O(n log n) divide-and-conquer sorting algorithm with predictable worst-case performance and C# implementation."
 tags: ["Algorithms", "Sorting", "Divide and Conquer"]
 keywords: ["Merge sort", "Stable sort", "Divide and conquer", "External sorting", "C#"]
+cover:
+    image: "algorithms/covers/merge-sort.png"
+    alt: "Merge sort algorithm thumbnail"
 ---
 
 **Merge sort** (John von Neumann, 1945) is a stable, divide-and-conquer comparison sort with a guaranteed $O(n \log n)$ worst-case time complexity.

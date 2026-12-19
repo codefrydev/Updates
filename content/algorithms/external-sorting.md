@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Sorting algorithms designed for datasets larger than main memory, minimizing disk I/O via chunked sorting and k-way merging."
 tags: ["Algorithms", "Sorting"]
 keywords: ["External sorting", "Algorithms", "Sorting", "External merge sort", "k-way merge", "I/O model"]
+cover:
+    image: "algorithms/covers/external-sorting.png"
+    alt: "External sorting algorithm thumbnail"
 ---
 
 **External sorting** is a class of sorting algorithms designed for datasets too large to fit in main memory (RAM), requiring data to reside in slower external storage such as SSDs or hard disk drives. Because disk and block-storage accesses are orders of magnitude slower than RAM, external sorting optimizes for **sequential block I/O** rather than raw CPU comparisons.

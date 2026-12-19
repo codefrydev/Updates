@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A non-preemptive CPU scheduling algorithm that selects the waiting process with the smallest execution time, provably minimizing average waiting time."
 tags: ["Algorithms", "Systems"]
 keywords: ["Shortest job next", "Algorithms", "Systems", "SJF", "CPU scheduling"]
+cover:
+    image: "algorithms/covers/shortest-job-next.png"
+    alt: "Shortest job next algorithm thumbnail"
 ---
 
 **Shortest job next (SJN)**—also known as **shortest job first (SJF)** or **shortest process next (SPN)**—is a **non-preemptive** scheduling policy that selects the waiting job with the smallest known or estimated execution (burst) time to run next.

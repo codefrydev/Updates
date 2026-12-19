@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A biconnected component (block) is a maximal biconnected subgraph of an undirected graph, computable in linear O(V + E) time using Hopcroft–Tarjan depth-first search."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Biconnected component", "Articulation Points", "Cut Vertex", "Hopcroft-Tarjan", "DFS"]
+cover:
+    image: "algorithms/covers/biconnected-component.png"
+    alt: "Biconnected component algorithm thumbnail"
 ---
 
 In an undirected graph $G = (V, E)$, a **biconnected component** (or **block**) is a maximal subgraph that remains connected after removing any single vertex. Equivalently, biconnected components partition the **edges** of $G$ into equivalence classes where two edges belong to the same class if and only if they lie on a common simple cycle (or are a single bridge edge).

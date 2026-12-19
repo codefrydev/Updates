@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A fast, lightweight LZ77-family lossless compression algorithm designed by Jeff Bonwick for ZFS."
 tags: ["Algorithms", "Compression"]
 keywords: ["LZJB", "ZFS", "LZRW1", "Lempel-Ziv", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/lzjb.png"
+    alt: "LZJB algorithm thumbnail"
 ---
 
 **LZJB** (Lempel–Ziv–Jeff Bonwick) is a fast, byte-oriented lossless compression algorithm created by Jeff Bonwick for Solaris crash dumps and the ZFS file system. Derived from Ross Williams's **LZRW1**, LZJB trades maximum compression ratio for high throughput, minimal memory footprint, and simplicity.

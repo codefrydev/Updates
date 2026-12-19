@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Swarm intelligence is the emergent collective behavior of decentralized, self-organized agents interacting locally, powering metaheuristics like PSO and ACO."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Swarm intelligence", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/swarm-intelligence.png"
+    alt: "Swarm intelligence algorithm thumbnail"
 ---
 
 **Swarm intelligence (SI)** is the emergent collective behavior of decentralized, self-organized systems—natural or artificial—composed of simple agents interacting locally with one another and their environment. Although no central controller dictates global behavior, local feedback loops (positive reinforcement, negative feedback, and stochastic exploration) produce robust global problem-solving.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Finding the longest contiguous palindromic substring in linear time using Manacher's algorithm."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Longest palindromic substring", "Manacher's algorithm", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/longest-palindromic-substring.png"
+    alt: "Longest palindromic substring algorithm thumbnail"
 ---
 
 The **longest palindromic substring** problem asks for a maximum-length contiguous substring of a given string $S$ of length $n$ that reads the same forwards and backwards. For example, in `"bananas"`, the longest palindromic substring is `"anana"` (length $5$). The solution is not necessarily unique (`"abracadabra"` has both `"aca"` and `"ada"` of length $3$).

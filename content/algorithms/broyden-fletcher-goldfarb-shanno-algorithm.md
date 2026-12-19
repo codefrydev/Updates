@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A quasi-Newton method for unconstrained nonlinear optimization that approximates the inverse Hessian in O(n^2) time per step using only gradient evaluations."
 tags: ["Algorithms", "Optimization"]
 keywords: ["BFGS", "Broyden–Fletcher–Goldfarb–Shanno algorithm", "Quasi-Newton", "Optimization", "Algorithms"]
+cover:
+    image: "algorithms/covers/broyden-fletcher-goldfarb-shanno-algorithm.png"
+    alt: "Broyden–Fletcher–Goldfarb–Shanno algorithm algorithm thumbnail"
 ---
 
 The **Broyden–Fletcher–Goldfarb–Shanno (BFGS)** algorithm is a quasi-Newton iterative method for solving unconstrained nonlinear optimization problems:

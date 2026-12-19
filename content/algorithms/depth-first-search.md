@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Graph traversal exploring as deep as possible before backtracking: recursive and iterative C# implementations with cycle detection."
 tags: ["Algorithms", "Graphs", "Searching"]
 keywords: ["Depth-first search", "DFS", "Cycle detection", "Topological sort", "C#"]
+cover:
+    image: "algorithms/covers/depth-first-search.png"
+    alt: "Depth-first search algorithm thumbnail"
 ---
 
 **Depth-first search (DFS)** explores a graph or tree by following each branch as far as possible before backtracking.

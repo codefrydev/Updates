@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Level-order graph traversal using a FIFO queue: shortest unweighted paths, connected components, and C# implementation."
 tags: ["Algorithms", "Graphs", "Searching"]
 keywords: ["Breadth-first search", "BFS", "Shortest path", "Queue", "C#"]
+cover:
+    image: "algorithms/covers/breadth-first-search.png"
+    alt: "Breadth-first search algorithm thumbnail"
 ---
 
 **Breadth-first search (BFS)** explores a graph or tree level by level from a starting vertex, visiting all neighbors at distance $k$ before any vertex at distance $k + 1$.

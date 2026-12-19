@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Johnson's algorithm finds all-pairs shortest paths in sparse directed graphs with negative edge weights (and no negative cycles) by combining Bellman-Ford reweighting with Dijkstra's algorithm."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Johnson's algorithm", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/johnsons-algorithm.png"
+    alt: "Johnson's algorithm algorithm thumbnail"
 ---
 
 **Johnson's algorithm** (Donald B. Johnson, 1977) computes shortest paths between **all pairs of vertices** in an edge-weighted directed graph $G = (V, E)$. It supports negative edge weights—provided no negative-weight cycles exist—and is asymptotically faster than the Floyd–Warshall algorithm on sparse graphs.

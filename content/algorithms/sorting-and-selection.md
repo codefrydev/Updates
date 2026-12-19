@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Overview of comparison sorts, linear-time integer sorts, sorting networks, external sorting, and relational join algorithms."
 tags: ["Algorithms", "Sorting", "Data Structures"]
 keywords: ["Quicksort", "Merge sort", "Timsort", "Radix sort", "Sorting algorithm"]
+cover:
+    image: "algorithms/covers/sorting-and-selection.png"
+    alt: "Sorting, Selection, and Join Algorithms algorithm thumbnail"
 ---
 
 Sorting rearranges a collection into a defined order, enabling fast binary search, deduplication, and efficient database joins.

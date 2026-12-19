@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Identification keys (dichotomous single-access trees and multi-access polyclaves) classify unknown specimens by sequentially partitioning candidate taxa using observable characters."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Identification key", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/identification-key.png"
+    alt: "Identification key algorithm thumbnail"
 ---
 
 An **identification key** (or *taxonomic key*) is a structured decision procedure for identifying an unknown specimen from a known set of $N$ classes (taxa) using observable features called **characters**. Algorithmically, identification keys correspond directly to **decision trees** and **interactive constraint-filtering systems**.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Free Lossless Audio Codec (RFC 9639): lossless PCM audio compression using stereo decorrelation, linear prediction, and Rice coding."
 tags: ["Algorithms", "Compression"]
 keywords: ["FLAC", "Algorithms", "Compression", "Lossless audio", "Linear prediction", "Rice coding"]
+cover:
+    image: "algorithms/covers/flac.png"
+    alt: "FLAC algorithm thumbnail"
 ---
 
 **FLAC (Free Lossless Audio Codec)**, standardized in RFC 9639, is an open, royalty-free lossless compression format for linear pulse-code modulation (PCM) audio. It typically reduces CD-quality audio to 50–60% of its original size while guaranteeing bit-for-bit identical reconstruction on decode.

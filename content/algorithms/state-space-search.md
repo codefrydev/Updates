@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "State-space search explores an implicit graph of problem configurations from an initial state to a goal state using uninformed or heuristic-guided traversal."
 tags: ["Algorithms", "Optimization"]
 keywords: ["State space search", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/state-space-search.png"
+    alt: "State space search algorithm thumbnail"
 ---
 
 **State-space search** is a problem-solving framework used in artificial intelligence, planning, and combinatorial optimization in which successive configurations (states) of a problem are generated and explored to reach a goal state.

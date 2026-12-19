@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Lossless substitution compression algorithms (LZ77, LZ78, LZW, Brotli) that replace repeated substrings with compact references to a static or adaptive dictionary."
 tags: ["Algorithms", "Compression"]
 keywords: ["Dictionary coder", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/dictionary-coder.png"
+    alt: "Dictionary coder algorithm thumbnail"
 ---
 
 A **dictionary coder** (or **substitution coder**) is a lossless data compression algorithm that maintains a dictionary of strings and replaces repeated occurrences in the input with compact references (indices or `(distance, length)` pairs) into that dictionary.

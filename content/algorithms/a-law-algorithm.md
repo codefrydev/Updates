@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "G.711 A-law audio companding: piecewise logarithmic encoding and expansion equations with a complete C# implementation."
 tags: ["Algorithms", "Compression", "Audio"]
 keywords: ["A-law algorithm", "G.711", "Companding", "PCM", "C#"]
+cover:
+    image: "algorithms/covers/a-law-algorithm.png"
+    alt: "A-law algorithm algorithm thumbnail"
 ---
 
 The **A-law algorithm** is a standard companding algorithm defined in **ITU-T G.711** (used primarily in Europe and international telephony) to compress 13-bit linear PCM audio samples into 8-bit logarithmic samples. Companding allocates finer quantization steps to quiet speech signals and coarser steps to loud peaks, improving the signal-to-quantization-noise ratio across a wide dynamic range.

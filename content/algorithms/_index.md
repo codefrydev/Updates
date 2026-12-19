@@ -7,6 +7,9 @@ lastmod: 2026-12-19
 hideMeta: true
 description: "Complete reference of 256 algorithms across sorting, graphs, compression, optimization, data structures, numerical methods, and scheduling."
 keywords: ["Algorithms", "Data Structures", "Sorting", "Graph Algorithms", "Compression", "Optimization", "CodeFryDev"]
+cover:
+    image: "algorithms/covers/index.png"
+    alt: "Algorithms Reference thumbnail"
 ---
 
 A structured index and reference covering **256 algorithms** across computer science, numerical computing, compression, optimization, and systems engineering.

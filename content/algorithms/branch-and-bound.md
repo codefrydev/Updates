@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An exact state-space search paradigm for discrete and combinatorial optimization that prunes subproblems using lower and upper objective bounds."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Branch and bound", "Combinatorial optimization", "Integer programming", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/branch-and-bound.png"
+    alt: "Branch and bound algorithm thumbnail"
 ---
 
 **Branch and bound (B&B)** is an algorithm design paradigm for finding exact global optima of discrete, combinatorial, and mathematical optimization problems (introduced by Ailsa Land and Alison Doig in 1960). It systematically explores a rooted tree of candidate solution subsets while using **bounding functions** to prune subtrees that cannot improve on the best feasible solution found so far.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A differential least-squares method for estimating local optical flow between consecutive image frames."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Lucas–Kanade method", "Optical flow", "Computer vision", "Structure tensor", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/lucas-kanade-method.png"
+    alt: "Lucas–Kanade method algorithm thumbnail"
 ---
 
 The **Lucas–Kanade method** is a differential optical flow algorithm that estimates the 2D motion vector $\mathbf{v} = (V_x, V_y)^T$ between two consecutive image frames. Because the single-pixel optical flow equation is underdetermined (the *aperture problem*), Lucas–Kanade assumes that the flow is locally constant across a small neighborhood $W$ and solves the resulting overdetermined system by weighted least squares.

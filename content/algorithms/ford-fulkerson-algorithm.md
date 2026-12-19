@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A greedy method for computing the maximum flow in a flow network by repeatedly finding augmenting paths in the residual graph."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Ford–Fulkerson algorithm", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/ford-fulkerson-algorithm.png"
+    alt: "Ford–Fulkerson algorithm algorithm thumbnail"
 ---
 
 The **Ford–Fulkerson method** (published by L. R. Ford Jr. and D. R. Fulkerson in 1956) computes the maximum flow from a source vertex $s$ to a sink vertex $t$ in a directed flow network. It is called a *method* rather than a single fixed algorithm because it leaves the choice of path-finding strategy (such as DFS or BFS) unspecified. When breadth-first search is used to select the shortest augmenting path, the specialization is known as the **Edmonds–Karp algorithm**.

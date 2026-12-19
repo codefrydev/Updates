@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Classic O(n log log n) prime-generation algorithm starting at p^2, with a BitArray C# implementation."
 tags: ["Algorithms", "Numerical", "Number Theory"]
 keywords: ["Sieve of Eratosthenes", "Prime numbers", "BitArray", "C#"]
+cover:
+    image: "algorithms/covers/sieve-of-eratosthenes.png"
+    alt: "Sieve of Eratosthenes algorithm thumbnail"
 ---
 
 The **Sieve of Eratosthenes** finds all prime numbers up to a given limit $n$ by iteratively marking multiples of each prime starting from $2$.

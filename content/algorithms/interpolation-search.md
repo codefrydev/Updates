@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Interpolation search locates a target key in a sorted array of numerical values by estimating its position via linear interpolation."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Interpolation search", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/interpolation-search.png"
+    alt: "Interpolation search algorithm thumbnail"
 ---
 
 **Interpolation search** is a searching algorithm for sorted arrays whose keys are numerical (or can be mapped to numbers). First described by W. W. Peterson in 1957, it models how a person searches a sorted directory: instead of always probing the midpoint like Binary Search, it estimates where the target key should lie based on the values at the current bounds.

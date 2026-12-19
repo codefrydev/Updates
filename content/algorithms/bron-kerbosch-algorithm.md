@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A recursive backtracking algorithm for enumerating all maximal cliques in an undirected graph, with pivoting and degeneracy-ordering optimizations."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Bron–Kerbosch algorithm", "Maximal cliques", "Graph algorithms", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/bron-kerbosch-algorithm.png"
+    alt: "Bron–Kerbosch algorithm algorithm thumbnail"
 ---
 
 The **Bron–Kerbosch algorithm** (published by Coenraad Bron and Joep Kerbosch in 1973) is a recursive backtracking algorithm for enumerating all **maximal cliques** in an undirected graph $G = (V, E)$. A clique is a subset of pairwise adjacent vertices, and it is *maximal* if no other vertex in $V$ can be added to it without breaking pairwise adjacency.

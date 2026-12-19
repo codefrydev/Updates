@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Adaptive Huffman coding is a one-pass entropy coding method that dynamically updates the Huffman tree as symbols are encoded or decoded."
 tags: ["Algorithms", "Compression"]
 keywords: ["Adaptive Huffman coding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/adaptive-huffman-coding.png"
+    alt: "Adaptive Huffman coding algorithm thumbnail"
 ---
 
 **Adaptive Huffman coding** (also called **Dynamic Huffman coding**) is a single-pass lossless compression technique that constructs and updates the Huffman tree incrementally as symbols are streamed. Unlike static Huffman coding, it requires no prior knowledge of symbol frequencies and does not need to transmit a frequency table or code tree in the header.

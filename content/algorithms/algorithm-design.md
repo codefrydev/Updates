@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Algorithm design is the discipline of formulating finite, unambiguous procedures to solve computational problems efficiently across time and space constraints."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Algorithm design", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/algorithm-design.png"
+    alt: "Algorithm design algorithm thumbnail"
 ---
 
 An **algorithm** is a finite, unambiguous sequence of well-defined operations that maps valid inputs to desired outputs and terminates in finite time. **Algorithm design** is the discipline of choosing data representations and control strategies to solve a problem both *correctly* and *efficiently*.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Universal prefix-free code for positive integers that encodes the bit-length of an integer using Elias gamma coding, improving compression for large values."
 tags: ["Algorithms", "Compression"]
 keywords: ["Elias delta coding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/elias-delta-coding.png"
+    alt: "Elias delta coding algorithm thumbnail"
 ---
 
 **Elias delta ($\delta$) coding** is a universal prefix-free code for positive integers $x \ge 1$, introduced by Peter Elias. Whereas Elias gamma ($\gamma$) coding writes the bit-length in unary ($O(\log x)$ overhead), Elias delta encodes the bit-length using **Elias gamma coding** ($O(\log \log x)$ overhead), making it substantially more compact for large integers.

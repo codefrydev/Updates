@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Edsger Dijkstra's adaptive in-place comparison sort based on a forest of Leonardo heaps that runs in O(n) on presorted input and O(n log n) worst case."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Smoothsort", "Algorithms", "Sorting", "Leonardo heap", "Adaptive sort"]
+cover:
+    image: "algorithms/covers/smoothsort.png"
+    alt: "Smoothsort algorithm thumbnail"
 ---
 
 **Smoothsort** is an in-place, comparison-based sorting algorithm invented by Edsger Dijkstra in 1981. Like heapsort, it organizes the array into an implicit priority queue and repeatedly extracts the maximum. Unlike heapsort—which always takes $\Theta(n \log n)$ time even on sorted input—smoothsort is **adaptive**: it runs in **$O(n)$ time** when the input is already sorted (or nearly sorted) while preserving an **$O(n \log n)$ worst-case bound** and **$O(1)$ auxiliary space**.

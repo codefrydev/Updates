@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A compact array-backed tree (Binary Indexed Tree) supporting O(log n) point updates, prefix sums, range sums, and rank queries."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Fenwick tree", "Binary indexed tree", "BIT", "Algorithms", "Data Structures", "Prefix sum"]
+cover:
+    image: "algorithms/covers/fenwick-tree.png"
+    alt: "Fenwick tree algorithm thumbnail"
 ---
 
 A **Fenwick tree** (or **Binary Indexed Tree**, BIT) is an implicit tree stored in a flat array that maintains dynamic prefix sums. Originally proposed by Boris Ryabko (1989) and popularized by Peter Fenwick (1994), it bridges the gap between a raw array ($O(1)$ update, $O(n)$ prefix sum) and a prefix-sum array ($O(n)$ update, $O(1)$ prefix sum) by performing both operations in $O(\log n)$ time.

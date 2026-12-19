@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Algorithms for finding the deepest shared ancestor of two nodes in a tree or directed acyclic graph."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Lowest common ancestor", "LCA", "Binary lifting", "RMQ", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/lowest-common-ancestor.png"
+    alt: "Lowest common ancestor algorithm thumbnail"
 ---
 
 In graph theory, the **lowest common ancestor (LCA)** of two nodes $u$ and $v$ in a rooted tree $T$ is the deepest node $w$ that has both $u$ and $v$ as descendants (where every node is considered a descendant of itself).

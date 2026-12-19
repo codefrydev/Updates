@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A classic non-convex optimization benchmark featuring a narrow, curved parabolic valley that challenges gradient-based and derivative-free solvers."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Rosenbrock function", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/rosenbrock-function.png"
+    alt: "Rosenbrock function algorithm thumbnail"
 ---
 
 The **Rosenbrock function** (also called **Rosenbrock's valley** or the **banana function**), introduced by Howard H. Rosenbrock in 1960, is a standard non-convex test problem for continuous optimization algorithms.

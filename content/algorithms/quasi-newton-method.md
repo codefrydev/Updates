@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Iterative root-finding and optimization methods that approximate the Jacobian or Hessian from successive gradient evaluations."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Quasi-Newton method", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/quasi-newton-method.png"
+    alt: "Quasi-Newton method algorithm thumbnail"
 ---
 
 A **quasi-Newton method** is an iterative algorithm for finding zeros of a vector function or local extrema of a scalar objective $f : \mathbb{R}^n \to \mathbb{R}$ without computing or inverting exact second-order derivatives. Instead of evaluating the full Hessian $H_k = \nabla^2 f(x_k)$ at every step ($O(n^2)$ derivatives and $O(n^3)$ linear solve), quasi-Newton methods maintain a low-rank approximation updated purely from successive **step** and **gradient-difference** vectors.

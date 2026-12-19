@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Odd–even sort (brick sort) is a comparison sorting algorithm that alternates between comparing odd–even and even–odd adjacent pairs, making it well-suited for parallel processor arrays."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Odd–even sort", "Brick sort", "Parity sort", "Parallel sorting", "Algorithms"]
+cover:
+    image: "algorithms/covers/odd-even-sort.png"
+    alt: "Odd–even sort algorithm thumbnail"
 ---
 
 **Odd–even sort** (also known as **odd–even transposition sort**, **brick sort**, or **parity sort**) is a comparison-based sorting algorithm related to bubble sort. Originally designed for parallel processors with local nearest-neighbor interconnections, it alternates between two disjoint comparison phases until the array is sorted:

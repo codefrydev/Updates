@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A pedagogical generate-and-test sorting algorithm that repeatedly shuffles its input until the sequence happens to be sorted, running in O(n * n!) expected time."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Bogosort", "Permutation sort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/bogosort.png"
+    alt: "Bogosort algorithm thumbnail"
 ---
 
 **Bogosort** (also known as **permutation sort** or **stupid sort**) is a pedagogical sorting algorithm based on the generate-and-test paradigm. It is not intended for practical use; instead, it serves as a baseline for illustrating factorial time complexity, Las Vegas randomized algorithms, and the contrast between brute-force search and structured sorting.

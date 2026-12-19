@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Newton–Raphson root-finding algorithm: tangent-line iteration, quadratic convergence, failure modes, and C# implementation."
 tags: ["Algorithms", "Optimization", "Numerical"]
 keywords: ["Newton's method", "Newton-Raphson", "Root finding", "Quadratic convergence", "C#"]
+cover:
+    image: "algorithms/covers/newtons-method.png"
+    alt: "Newton's method algorithm thumbnail"
 ---
 
 **Newton's method** (also known as the **Newton–Raphson method**) is a root-finding algorithm that produces successively better approximations to the roots of a differentiable real-valued function $f(x) = 0$.

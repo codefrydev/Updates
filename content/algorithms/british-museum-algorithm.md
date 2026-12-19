@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A conceptual search technique that finds a solution by systematically enumerating all possibilities from smallest to largest, equivalent to breadth-first exhaustive search."
 tags: ["Algorithms", "Optimization"]
 keywords: ["British Museum algorithm", "Exhaustive search", "Breadth-first search", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/british-museum-algorithm.png"
+    alt: "British Museum algorithm algorithm thumbnail"
 ---
 
 The **British Museum algorithm** is a conceptual problem-solving approach that finds a solution by systematically generating and testing every possible candidate in order of increasing size (or depth) until a valid solution is found.

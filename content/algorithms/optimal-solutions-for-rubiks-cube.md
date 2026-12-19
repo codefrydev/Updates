@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Optimal Rubik's Cube solving finds minimum-length move sequences in the Half-Turn or Quarter-Turn Metric using group-theoretic reductions, pattern databases, and IDA*."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Rubik's Cube", "God's number", "Kociemba's algorithm", "Korf's algorithm", "IDA*", "Algorithms"]
+cover:
+    image: "algorithms/covers/optimal-solutions-for-rubiks-cube.png"
+    alt: "Optimal solutions for Rubik's Cube algorithm thumbnail"
 ---
 
 Finding **optimal solutions for the Rubik's Cube** means computing the shortest sequence of moves that transforms a scrambled $3 \times 3 \times 3$ cube into the solved state. With $43{,}252{,}003{,}274{,}489{,}856{,}000 \approx 4.3 \times 10^{19}$ reachable states, brute-force search is impossible; practical solvers combine **group theory**, **admissible heuristics (pattern databases)**, and **Iterative Deepening A\* (IDA\*)**.

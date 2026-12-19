@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A family of cryptographic hash functions whose pre-image and collision resistance reduce to NP-complete syndrome decoding problems."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Fast syndrome-based hash", "FSB", "Cryptography", "Hash function", "Syndrome decoding"]
+cover:
+    image: "algorithms/covers/fast-syndrome-based-hash.png"
+    alt: "Fast syndrome-based hash algorithm thumbnail"
 ---
 
 **Fast Syndrome-Based Hash (FSB)** is a family of cryptographic hash functions introduced by Daniel Augot, Matthieu Finiasz, and Nicolas Sendrier in 2003. Unlike traditional ARX or sponge-based hashes, FSB's compression function is grounded in coding theory: breaking it reduces to solving NP-complete syndrome decoding problems over $\mathbb{F}_2$.

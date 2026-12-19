@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The damped least-squares iterative method for solving non-linear least-squares curve-fitting problems by interpolating between Gauss–Newton and gradient descent."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Levenberg–Marquardt", "Damped least squares", "Curve fitting", "Gauss–Newton", "Optimization"]
+cover:
+    image: "algorithms/covers/levenberg-marquardt-algorithm.png"
+    alt: "Levenberg–Marquardt algorithm algorithm thumbnail"
 ---
 
 The **Levenberg–Marquardt algorithm** (**LMA**), also known as **damped least-squares (DLS)**, is an iterative optimization method for solving non-linear least-squares problems. It smoothly interpolates between the **Gauss–Newton algorithm** (fast quadratic convergence near a minimum) and **gradient descent** (robust progress far from a minimum).

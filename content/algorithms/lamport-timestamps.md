@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A logical clock algorithm for determining a partial causal ordering of events in a distributed system without synchronized physical clocks."
 tags: ["Algorithms", "Systems"]
 keywords: ["Lamport timestamps", "Logical clock", "Happened-before", "Distributed systems", "Algorithms"]
+cover:
+    image: "algorithms/covers/lamport-timestamps.png"
+    alt: "Lamport timestamps algorithm thumbnail"
 ---
 
 In a distributed system, independent nodes lack a shared physical clock, and clock drift makes physical timestamps unreliable for ordering events across machines. **Lamport timestamps** (introduced by Leslie Lamport in 1978) solve this by assigning each event a logical counter value that respects causal dependencies.

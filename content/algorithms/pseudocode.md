@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Human-readable, language-independent notation combining structured control flow and mathematical expressions to describe algorithms."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Pseudocode", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/pseudocode.png"
+    alt: "Pseudocode algorithm thumbnail"
 ---
 
 **Pseudocode** is a structured, language-independent notation for expressing algorithms for human readers rather than compilers. It blends conventional control-flow constructs (conditionals, loops, recursion, assignment) with concise natural language and mathematical notation, omitting machine-specific details such as memory management, type declarations, or boilerplate I/O.

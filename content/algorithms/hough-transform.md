@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Hough transform detects lines, circles, and other parameterized shapes in noisy edge images by mapping edge pixels to votes in a discretized parameter space."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Hough transform", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/hough-transform.png"
+    alt: "Hough transform algorithm thumbnail"
 ---
 
 The **Hough transform** is a feature-extraction technique in computer vision and digital image processing that detects imperfect, noisy, or partially occluded instances of parameterized shapes (most commonly straight lines and circles) through an explicit **voting procedure** in a discretized parameter space.

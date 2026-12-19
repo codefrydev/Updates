@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Matrix multiplication, FFT, DCT, computer vision, computational geometry, and probabilistic inference algorithms."
 tags: ["Algorithms", "Signal Processing", "Computer Vision"]
 keywords: ["FFT", "Matrix multiplication", "Strassen", "Otsu", "Viterbi", "Expectation-maximization"]
+cover:
+    image: "algorithms/covers/numerical-signal-and-vision.png"
+    alt: "Numerical, Signal Processing, and Computer Vision Algorithms algorithm thumbnail"
 ---
 
 Numerical and signal algorithms power scientific computing, graphics, audio/video processing, and machine learning.

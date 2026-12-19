@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "LZW is a universal dictionary-based lossless compression algorithm that builds a shared phrase table on the fly without transmitting the dictionary."
 tags: ["Algorithms", "Compression"]
 keywords: ["LZW", "Lempel–Ziv–Welch", "Dictionary compression", "GIF", "Algorithms"]
+cover:
+    image: "algorithms/covers/lempel-ziv-welch.png"
+    alt: "Lempel–Ziv–Welch algorithm thumbnail"
 ---
 
 **Lempel–Ziv–Welch** (**LZW**) is a universal lossless compression algorithm published by Terry Welch in 1984 as an improvement to LZ78. It achieves compression by replacing repeated substrings with fixed- or variable-width integer codes from a dictionary constructed dynamically by both encoder and decoder.

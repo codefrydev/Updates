@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "CPU and job scheduling, network traffic shaping, mutual exclusion, logical clocks, and database shadow paging."
 tags: ["Algorithms", "Concurrency", "Networking", "Scheduling"]
 keywords: ["Round-robin scheduling", "Token bucket", "Nagle's algorithm", "Lamport timestamps", "Peterson's algorithm"]
+cover:
+    image: "algorithms/covers/scheduling-and-concurrency.png"
+    alt: "Scheduling, Networking, Concurrency, and Storage Algorithms algorithm thumbnail"
 ---
 
 Systems algorithms coordinate shared CPUs, network links, concurrent threads, and durable storage.

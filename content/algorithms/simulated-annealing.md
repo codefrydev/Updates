@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Probabilistic metaheuristic for global optimization: Metropolis acceptance criterion, cooling schedules, and C# implementation."
 tags: ["Algorithms", "Optimization", "AI"]
 keywords: ["Simulated annealing", "Metropolis", "Cooling schedule", "Optimization", "C#"]
+cover:
+    image: "algorithms/covers/simulated-annealing.png"
+    alt: "Simulated annealing algorithm thumbnail"
 ---
 
 **Simulated annealing** (Kirkpatrick, Gelatt, Vecchi, 1983) is a probabilistic metaheuristic for global optimization inspired by metallurgical annealing. Unlike pure hill-climbing, it occasionally accepts worse solutions to escape local minima, with acceptance probability decreasing as a "temperature" parameter $T$ cools.

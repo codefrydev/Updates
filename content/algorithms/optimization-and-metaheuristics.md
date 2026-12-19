@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Gradient-based optimization, linear and nonlinear programming, evolutionary computation, and state-space search."
 tags: ["Algorithms", "Optimization", "AI"]
 keywords: ["Gradient descent", "BFGS", "Simplex", "Genetic algorithm", "Simulated annealing"]
+cover:
+    image: "algorithms/covers/optimization-and-metaheuristics.png"
+    alt: "Optimization and Metaheuristics algorithm thumbnail"
 ---
 
 **Mathematical optimization** finds inputs minimizing or maximizing an objective function subject to constraints, guided by an **Optimality criterion**.

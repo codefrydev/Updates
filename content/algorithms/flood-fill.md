@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A region-labeling and bucket-fill algorithm on grids and bitmaps, implemented via iterative BFS or cache-friendly scanline span filling."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Flood fill", "Seed fill", "Span fill", "Algorithms", "Numerical", "Grid traversal"]
+cover:
+    image: "algorithms/covers/flood-fill.png"
+    alt: "Flood fill algorithm thumbnail"
 ---
 
 **Flood fill** (also called **seed fill**) determines and modifies the connected component of a multi-dimensional grid or bitmap reachable from a starting cell $(x_0, y_0)$ that shares a matching attribute (such as a target color). It powers the bucket-fill tool in raster graphics editors, connected-component labeling, and region-clearing mechanics in games like Minesweeper and Go.

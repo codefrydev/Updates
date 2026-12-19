@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An independent set (stable set) in a graph is a set of pairwise non-adjacent vertices. Covers maximal vs. maximum independent sets, dualities, complexity, and C# solvers."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Independent set", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/independent-set.png"
+    alt: "Independent set algorithm thumbnail"
 ---
 
 In graph theory, an **independent set** (also called a **stable set**, **coclique**, or **anticlique**) of an undirected graph $G = (V, E)$ is a subset of vertices $S \subseteq V$ such that no two vertices in $S$ share an edge:

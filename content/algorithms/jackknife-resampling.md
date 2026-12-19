@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Jackknife resampling is a deterministic leave-one-out cross-validation technique for estimating the bias and variance of a statistical estimator."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Jackknife resampling", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/jackknife-resampling.png"
+    alt: "Jackknife resampling algorithm thumbnail"
 ---
 
 **Jackknife resampling** (introduced by Maurice Quenouille in 1949 and named by John Tukey in 1958) is a deterministic resampling technique used to estimate the **bias** and **variance** of a statistical estimator without making parametric distributional assumptions.

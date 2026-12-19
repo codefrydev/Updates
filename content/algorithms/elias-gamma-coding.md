@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Universal prefix-free code for positive integers that pairs a unary bit-length prefix with the value's binary representation."
 tags: ["Algorithms", "Compression"]
 keywords: ["Elias gamma coding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/elias-gamma-coding.png"
+    alt: "Elias gamma coding algorithm thumbnail"
 ---
 
 **Elias gamma ($\gamma$) coding** is a universal prefix-free code for positive integers $x \ge 1$, developed by Peter Elias. It is widely used when the upper bound of integers is unknown beforehand or when small integers occur much more frequently than large ones. It also serves as the length-encoding building block for Elias delta coding and Exponential-Golomb coding.

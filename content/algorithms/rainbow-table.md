@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Time–memory trade-off using hash chains and reduction functions, why per-password salting defeats it, and C# chain illustration."
 tags: ["Algorithms", "Data Structures", "Security"]
 keywords: ["Rainbow table", "Hash chain", "Salting", "Time-memory trade-off", "C#"]
+cover:
+    image: "algorithms/covers/rainbow-table.png"
+    alt: "Rainbow table algorithm thumbnail"
 ---
 
 A **rainbow table** (Philippe Oechslin, 2003) is a precomputed data structure for reversing cryptographic hash functions (such as unsalted password hashes) using a **time–memory trade-off**. Instead of storing every `(plaintext, hash)` pair, it stores only the start and end points of long chains alternating between a hash function $H$ and step-specific reduction functions $R_i$.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Berlekamp's algorithm is a deterministic method for factoring square-free polynomials over finite fields using linear algebra over the Berlekamp subalgebra and polynomial GCDs."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Berlekamp's algorithm", "Polynomial Factorization", "Finite Field", "Berlekamp Matrix", "Computer Algebra"]
+cover:
+    image: "algorithms/covers/berlekamps-algorithm.png"
+    alt: "Berlekamp's algorithm algorithm thumbnail"
 ---
 
 **Berlekamp's algorithm** (Elwyn Berlekamp, 1967) is a deterministic algorithm for factoring a square-free polynomial $f(x)$ of degree $n$ over a finite field $\mathbb{F}_q$. By reducing polynomial factorization to finding the null space of an $n \times n$ matrix over $\mathbb{F}_q$ and computing polynomial greatest common divisors (GCDs), it decomposes $f(x)$ into its irreducible factors.

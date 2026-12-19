@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Holland's schema theorem bounds the expected growth of short, low-order, above-average-fitness bitstring templates (schemata) in a genetic algorithm."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Holland's schema theorem", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/hollands-schema-theorem.png"
+    alt: "Holland's schema theorem algorithm thumbnail"
 ---
 
 **Holland's schema theorem** (also called the *Fundamental Theorem of Genetic Algorithms*), formulated by John Holland in the 1970s, provides a lower bound on how the frequency of a pattern template—called a **schema**—changes from one generation to the next in a canonical genetic algorithm.

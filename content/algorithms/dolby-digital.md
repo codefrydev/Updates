@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Perceptual lossy multichannel audio compression standard (AC-3 / ATSC A/52) built around the Modified Discrete Cosine Transform and psychoacoustic bit allocation."
 tags: ["Algorithms", "Compression"]
 keywords: ["Dolby Digital", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/dolby-digital.png"
+    alt: "Dolby Digital algorithm thumbnail"
 ---
 
 **Dolby Digital** (originally **AC-3**, standardized as **ATSC A/52**) is a perceptual lossy audio compression technology developed by Dolby Laboratories. It encodes up to $5.1$ discrete channels (five full-bandwidth channels from $20\text{ Hz}$ to $20\text{ kHz}$ plus one Low-Frequency Effects channel from $20\text{ Hz}$ to $120\text{ Hz}$) at bitrates up to $640\text{ kbit/s}$ and sample rates up to $48\text{ kHz}$.

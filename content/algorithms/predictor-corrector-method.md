@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Two-stage numerical integration algorithms for ordinary differential equations combining an explicit predictor with an implicit corrector."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Predictor–corrector method", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/predictor-corrector-method.png"
+    alt: "Predictor–corrector method algorithm thumbnail"
 ---
 
 A **predictor–corrector method** is a two-stage numerical integration scheme for solving initial value problems of ordinary differential equations (ODEs):

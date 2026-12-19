@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A medical algorithm is a structured mathematical or rule-based model used to support clinical diagnosis, risk stratification, triage, and treatment decisions."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Medical algorithm", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/medical-algorithm.png"
+    alt: "Medical algorithm algorithm thumbnail"
 ---
 
 A **medical algorithm** is a structured decision procedure, mathematical model, or rule-based workflow used in healthcare to standardize clinical test selection, diagnosis, risk prediction, triage, and treatment planning. Unlike general black-box software, medical algorithms emphasize **transparency**, **reproducibility**, and **clinical accountability**, appearing in forms ranging from paper nomograms and flowcharts to computerized clinical decision support systems (CDSS).

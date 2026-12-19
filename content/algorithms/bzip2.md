@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "bzip2 is a block-sorting lossless compression algorithm and file format combining RLE, Burrows–Wheeler transform, Move-to-Front, and multi-table Huffman coding."
 tags: ["Algorithms", "Compression"]
 keywords: ["bzip2", "Burrows–Wheeler transform", "Move-to-Front", "Huffman coding", "Compression"]
+cover:
+    image: "algorithms/covers/bzip2.png"
+    alt: "Bzip2 algorithm thumbnail"
 ---
 
 **bzip2** is a lossless data compression algorithm and file format (`.bz2`) designed by Julian Seward. Unlike dictionary-based compressors such as `gzip` (DEFLATE), `bzip2` processes data in independent blocks of $100\text{–}900\,\text{kB}$ using a **Burrows–Wheeler transform (BWT)** pipeline. It typically achieves higher compression ratios than DEFLATE on text and structured data, at the cost of slower compression speed and higher memory usage.

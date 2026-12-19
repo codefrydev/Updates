@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Adaptive, stable O(n^2) in-place sorting algorithm ideal for small or nearly sorted arrays, with C# Span<T> implementation."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Insertion sort", "Adaptive sort", "Stable sort", "C#"]
+cover:
+    image: "algorithms/covers/insertion-sort.png"
+    alt: "Insertion sort algorithm thumbnail"
 ---
 
 **Insertion sort** builds the final sorted array one element at a time by taking each unsorted element and shifting larger already-sorted elements one position to the right until it reaches its sorted slot.

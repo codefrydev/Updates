@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Evolutionary metaheuristic using selection, crossover, and mutation over candidate populations, with a C# implementation."
 tags: ["Algorithms", "Optimization", "AI"]
 keywords: ["Genetic algorithm", "Evolutionary computation", "Crossover", "Mutation", "C#"]
+cover:
+    image: "algorithms/covers/genetic-algorithm.png"
+    alt: "Genetic algorithm algorithm thumbnail"
 ---
 
 A **genetic algorithm (GA)** is a population-based metaheuristic inspired by natural selection, used to find high-quality solutions to optimization and search problems where gradients are unavailable or the search space is non-convex.

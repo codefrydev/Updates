@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Lempel–Ziv–Oberhumer (LZO) and lzop: a block-based lossless compression algorithm engineered for ultra-fast decompression."
 tags: ["Algorithms", "Compression"]
 keywords: ["LZO", "lzop", "Lempel-Ziv-Oberhumer", "Fast compression", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/lzop.png"
+    alt: "Lzop algorithm thumbnail"
 ---
 
 **LZO** (**Lempel–Ziv–Oberhumer**) is a lossless, block-based data compression algorithm developed by Markus Oberhumer in 1996, and **`lzop`** is its command-line file compressor. LZO is engineered for **extremely fast decompression** with zero auxiliary memory allocation during decoding.

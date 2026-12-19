@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A fast lossless compression algorithm combining LZ77 dictionary matching with Finite State Entropy (tANS) and Huffman coding."
 tags: ["Algorithms", "Compression"]
 keywords: ["Zstandard", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/zstandard.png"
+    alt: "Zstandard algorithm thumbnail"
 ---
 
 **Zstandard** (**zstd**), designed by Yann Collet and standardized in **RFC 8878**, is a lossless data compression algorithm built to match or exceed the compression ratio of DEFLATE/zlib while achieving substantially faster compression and decompression speeds. It pairs an **LZ77** match-finding stage with a two-part entropy coding stage combining **Huffman coding** and **Finite State Entropy (FSE)**, a fast table-based variant of Asymmetric Numeral Systems (**tANS**).

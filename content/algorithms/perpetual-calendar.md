@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Perpetual calendar algorithms compute the day of the week for any Gregorian or Julian date using modular arithmetic and calendar cycles."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Perpetual calendar", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/perpetual-calendar.png"
+    alt: "Perpetual calendar algorithm thumbnail"
 ---
 
 A **perpetual calendar** determines the day of the week for any given date across a wide span of years. In the Gregorian calendar, every year matches one of **14 canonical calendars**: 7 starting weekdays for common years (365 days) and 7 starting weekdays for leap years (366 days).

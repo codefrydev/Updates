@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Berlekamp–Massey algorithm finds the shortest linear-feedback shift register (LFSR) and minimal connection polynomial generating a given sequence over any field."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Berlekamp–Massey algorithm", "LFSR", "BCH Decoding", "Linear Recurrence", "Finite Field"]
+cover:
+    image: "algorithms/covers/berlekamp-massey-algorithm.png"
+    alt: "Berlekamp–Massey algorithm algorithm thumbnail"
 ---
 
 The **Berlekamp–Massey algorithm** (Elwyn Berlekamp, 1968; James Massey, 1969) computes the shortest **linear-feedback shift register (LFSR)**—equivalently, the minimal-degree connection polynomial $C(x)$—that generates a given sequence $S_0, S_1, \dots, S_{N-1}$ over any field $\mathbb{F}$. Originally developed for decoding Bose–Chaudhuri–Hocquenghem (BCH) and Reed–Solomon codes, it is also widely used in cryptography to measure the *linear complexity* of keystreams and in symbolic computation to recover minimal polynomials of linear recurrences.

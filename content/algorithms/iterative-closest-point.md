@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Iterative Closest Point (ICP) is a point cloud registration algorithm that iteratively aligns a source point set to a reference point set."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Iterative closest point", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/iterative-closest-point.png"
+    alt: "Iterative closest point algorithm thumbnail"
 ---
 
 **Iterative Closest Point (ICP)** is a geometric registration algorithm introduced independently by Besl and McKay (1992) and Chen and Medioni (1992). Given a fixed **target** (reference) point cloud $Q = \{q_1, \dots, q_M\}$ and a **source** point cloud $P = \{p_1, \dots, p_N\}$, ICP finds a rigid transformation $(R, t)$—a rotation $R \in SO(d)$ and translation $t \in \mathbb{R}^d$—that minimizes the alignment error:

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The token bucket algorithm regulates network traffic and API request rates by refilling a bounded bucket at a constant rate while permitting bounded bursts."
 tags: ["Algorithms", "Systems"]
 keywords: ["Token bucket", "Algorithms", "Systems"]
+cover:
+    image: "algorithms/covers/token-bucket.png"
+    alt: "Token bucket algorithm thumbnail"
 ---
 
 The **token bucket** is a rate-limiting, traffic-policing, and traffic-shaping algorithm used in packet-switched networks, API gateways, and I/O schedulers. Unlike strict fixed-rate limiters, it enforces a long-term average rate while allowing controlled **burstiness**.

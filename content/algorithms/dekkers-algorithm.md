@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The first known software-only mutual exclusion algorithm for two threads sharing memory, guaranteeing mutual exclusion, deadlock freedom, and starvation freedom."
 tags: ["Algorithms", "Systems"]
 keywords: ["Dekker's algorithm", "Algorithms", "Systems"]
+cover:
+    image: "algorithms/covers/dekkers-algorithm.png"
+    alt: "Dekker's algorithm algorithm thumbnail"
 ---
 
 **Dekker's algorithm** (attributed to Th. J. Dekker and popularized by Edsger W. Dijkstra) is the first known correct software-only solution to the two-thread mutual exclusion problem using only shared memory reads and writes—without hardware atomic read-modify-write instructions such as test-and-set or compare-and-swap.

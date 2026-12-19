@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Ternary search finds the minimum or maximum of a unimodal function by repeatedly trisecting the search interval."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Ternary search", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/ternary-search.png"
+    alt: "Ternary search algorithm thumbnail"
 ---
 
 **Ternary search** is a divide-and-conquer optimization algorithm that finds the extremum (minimum or maximum) of a **unimodal function** on a closed interval $[l, r]$.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Simple comparison sort that repeatedly swaps adjacent out-of-order elements, with early-exit optimization and C# Span<T> implementation."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Bubble sort", "Sorting", "Stable sort", "C#"]
+cover:
+    image: "algorithms/covers/bubble-sort.png"
+    alt: "Bubble sort algorithm thumbnail"
 ---
 
 **Bubble sort** is a simple, stable, in-place comparison sort that repeatedly steps through a sequence, compares adjacent pairs, and swaps them if they are out of order—causing larger values to "bubble" to the end on each pass.

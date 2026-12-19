@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A treap is a randomized binary search tree that pairs each key with a random priority, maintaining both BST order on keys and heap order on priorities."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Treap", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/treap.png"
+    alt: "Treap algorithm thumbnail"
 ---
 
 A **treap** (a portmanteau of *tree* and *heap*), introduced by Raimund Seidel and Cecilia R. Aragon in 1989, is a randomized binary search tree that maintains a dynamic set of ordered keys. Each node stores a **key** and a randomly assigned **priority**, simultaneously satisfying:

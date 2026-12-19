@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Search algorithms, balanced and spatial trees, hashing, checksums, error-correcting codes, and string techniques."
 tags: ["Algorithms", "Data Structures", "Searching"]
 keywords: ["Binary search", "Segment tree", "Fenwick tree", "K-d tree", "Treap", "Luhn algorithm"]
+cover:
+    image: "algorithms/covers/searching-trees-and-data-structures.png"
+    alt: "Searching, Trees, Hashing, and Data Structures algorithm thumbnail"
 ---
 
 Efficient lookup, range queries, and integrity verification rely on choosing the right search strategy and data structure.

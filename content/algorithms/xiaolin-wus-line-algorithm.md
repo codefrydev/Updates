@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An antialiased line-drawing algorithm that plots pairs of pixels straddling the ideal line with intensities proportional to fractional coverage."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Xiaolin Wu's line algorithm", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/xiaolin-wus-line-algorithm.png"
+    alt: "Xiaolin Wu's line algorithm algorithm thumbnail"
 ---
 
 **Xiaolin Wu's line algorithm** (1991) is an antialiased raster line-drawing algorithm. Whereas Bresenham's line algorithm selects a single nearest pixel per column (producing jagged "staircase" aliasing), Wu's algorithm draws **pairs of adjacent pixels** straddling the ideal line, weighting their intensities by their vertical (or horizontal) distance from the line. It also supports **non-integer endpoints**.

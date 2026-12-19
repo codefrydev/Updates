@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A simple comparison-based sorting algorithm—a single-loop variant of insertion sort—that moves elements into place via adjacent swaps."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Gnome sort", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/gnome-sort.png"
+    alt: "Gnome sort algorithm thumbnail"
 ---
 
 **Gnome sort** (originally called **stupid sort** by Hamid Sarbazi-Azad in 2000 and later renamed by Dick Grune) is a simple, in-place, comparison-based sorting algorithm. It behaves like insertion sort, except that instead of shifting elements with a nested loop, it moves out-of-order elements backward one position at a time using adjacent swaps—all within a single `while` loop.

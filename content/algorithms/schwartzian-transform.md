@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A decorate-sort-undecorate sorting idiom that caches expensive sort keys once per element to avoid O(n log n) recomputation."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Schwartzian transform", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/schwartzian-transform.png"
+    alt: "Schwartzian transform algorithm thumbnail"
 ---
 
 The **Schwartzian transform** (a functional form of the **decorate–sort–undecorate** idiom) is a sorting optimization used when items must be ordered by a derived key $k(x)$ that is expensive to compute (e.g., filesystem metadata, regex parsing, or distance calculations). Instead of recomputing $k(x)$ on every comparison, the transform precomputes each element's key **once**, sorts by the cached keys, and then strips the keys away.

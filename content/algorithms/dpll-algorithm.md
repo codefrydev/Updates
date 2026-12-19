@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Davis–Putnam–Logemann–Loveland (DPLL) algorithm is a complete, backtracking-based SAT solver for propositional formulas in conjunctive normal form."
 tags: ["Algorithms", "Foundations"]
 keywords: ["DPLL algorithm", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/dpll-algorithm.png"
+    alt: "DPLL algorithm algorithm thumbnail"
 ---
 
 The **Davis–Putnam–Logemann–Loveland (DPLL)** algorithm (1961) is a complete, backtracking-based search algorithm for deciding the Boolean satisfiability problem (**CNF-SAT**): given a propositional formula $\Phi$ in conjunctive normal form (a conjunction of clauses, where each clause is a disjunction of literals), determine whether there exists a truth assignment to all variables that makes $\Phi$ true.

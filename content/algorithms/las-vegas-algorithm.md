@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A randomized algorithm that always produces a correct result (or reports failure), trading deterministic runtime for guaranteed correctness."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Las Vegas algorithm", "Randomized algorithms", "ZPP", "Quicksort", "Algorithms"]
+cover:
+    image: "algorithms/covers/las-vegas-algorithm.png"
+    alt: "Las Vegas algorithm algorithm thumbnail"
 ---
 
 A **Las Vegas algorithm** is a randomized algorithm that never lies: whenever it returns a solution, that solution is guaranteed to be correct. Its randomness affects only its **running time** (or whether it terminates early with an explicit failure indicator), not the validity of its output.

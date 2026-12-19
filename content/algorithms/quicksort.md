@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Divide-and-conquer in-place sorting via partitioning: Lomuto vs. Hoare partitioning, complexity, and C# implementation."
 tags: ["Algorithms", "Sorting", "Divide and Conquer"]
 keywords: ["Quicksort", "Sorting", "Partition", "Hoare", "C#"]
+cover:
+    image: "algorithms/covers/quicksort.png"
+    alt: "Quicksort algorithm thumbnail"
 ---
 
 **Quicksort** (Tony Hoare, 1959) is an efficient, in-place, divide-and-conquer comparison sort. Despite a worst-case bound of $O(n^2)$, its inner loop has excellent CPU cache locality, making it one of the fastest general-purpose sorting algorithms in practice.

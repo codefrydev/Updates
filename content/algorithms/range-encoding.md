@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Entropy coding algorithm that encodes a symbol stream into a single sub-interval using byte-wise renormalization."
 tags: ["Algorithms", "Compression"]
 keywords: ["Range encoding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/range-encoding.png"
+    alt: "Range encoding algorithm thumbnail"
 ---
 
 **Range encoding** (or **range coding**) is a lossless entropy coding method that maps an entire sequence of symbols into a single sub-interval $[L, L + R)$ of a fixed-precision integer range, achieving compression ratios arbitrarily close to the Shannon entropy limit $H = -\sum_i p_i \log_2 p_i$ bits per symbol.

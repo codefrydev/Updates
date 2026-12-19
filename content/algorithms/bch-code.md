@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Bose–Chaudhuri–Hocquenghem (BCH) codes are a class of cyclic error-correcting codes constructed over finite fields with precise algebraic control over the number of correctable errors."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["BCH code", "Error-Correcting Codes", "Galois Field", "Cyclic Code", "Syndrome Decoding"]
+cover:
+    image: "algorithms/covers/bch-code.png"
+    alt: "BCH code algorithm thumbnail"
 ---
 
 **Bose–Chaudhuri–Hocquenghem (BCH) codes** are a broad family of cyclic error-correcting codes constructed using polynomials over a finite field (Galois field) $\mathrm{GF}(q)$. Invented independently by Alexis Hocquenghem (1959) and Raj Chandra Bose with D. K. Ray-Chaudhuri (1960), BCH codes allow a designer to specify the exact minimum error-correction capability $t$ at code construction time and admit fast algebraic decoding.

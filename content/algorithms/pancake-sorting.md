@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Pancake sorting sorts a sequence using only prefix reversals, modeling the minimum number of spatula flips needed to order a stack of pancakes."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Pancake sorting", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/pancake-sorting.png"
+    alt: "Pancake sorting algorithm thumbnail"
 ---
 
 Pancake sorting is the problem of sorting a sequence of distinct elements when the only allowed operation is a **prefix reversal** (`flip(k)`), which reverses the first $k$ elements of the array. Unlike comparison-based sorting where the goal is to minimize comparisons, pancake sorting seeks to minimize the number of flips.

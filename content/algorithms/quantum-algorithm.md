@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Algorithms executed on quantum computation models that exploit superposition, interference, and entanglement to achieve speedups over classical computation."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Quantum algorithm", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/quantum-algorithm.png"
+    alt: "Quantum algorithm algorithm thumbnail"
 ---
 
 A **quantum algorithm** is a step-by-step computational procedure designed to run on a realistic model of quantum computation, most commonly the **quantum circuit model**. While any classical algorithm can be simulated on a quantum computer, quantum algorithms specifically leverage **superposition**, **quantum interference**, and **entanglement** to solve certain problems faster than known classical algorithms.

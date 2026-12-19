@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Linear ordering of Directed Acyclic Graphs (DAGs): Kahn's in-degree algorithm, cycle detection, and C# implementation."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Topological sorting", "DAG", "Kahn's algorithm", "Cycle detection", "C#"]
+cover:
+    image: "algorithms/covers/topological-sorting.png"
+    alt: "Topological sorting algorithm thumbnail"
 ---
 
 A **topological sort** of a Directed Acyclic Graph (DAG) is a linear ordering of its vertices such that for every directed edge $u \to v$, vertex $u$ appears before $v$. A graph has a topological ordering if and only if it is a **DAG** (contains no directed cycles).

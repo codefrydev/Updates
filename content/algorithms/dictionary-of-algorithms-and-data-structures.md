@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Core taxonomy of abstract data types (ADTs), concrete memory layouts, asymptotic complexity trade-offs, and foundational data structures."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Dictionary of Algorithms and Data Structures", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/dictionary-of-algorithms-and-data-structures.png"
+    alt: "Dictionary of Algorithms and Data Structures algorithm thumbnail"
 ---
 
 A **data structure** is a concrete organization of data in memory together with the operations that read, insert, update, and delete it. It is distinct from an **Abstract Data Type (ADT)**, which defines *what* operations exist and their algebraic semantics (e.g., Stack, Queue, Map, Priority Queue) without prescribing *how* memory is laid out.

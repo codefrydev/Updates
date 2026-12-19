@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A real-time object detection framework combining Haar-like features, integral images, AdaBoost feature selection, and an attentional cascade."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Viola–Jones object detection framework", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/viola-jones-object-detection-framework.png"
+    alt: "Viola–Jones object detection framework algorithm thumbnail"
 ---
 
 The **Viola–Jones object detection framework** (2001) is a classical machine learning architecture for real-time object detection—most famously frontal face detection. It achieves high detection speed by combining four key ideas: **Haar-like rectangular features**, an **integral image** for $O(1)$ feature evaluation, **AdaBoost** to select and weight discriminative weak classifiers, and an **attentional cascade** that rapidly rejects background sub-windows.

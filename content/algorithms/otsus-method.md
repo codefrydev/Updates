@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Otsu's method is an automatic image thresholding algorithm that selects an optimal intensity threshold by maximizing inter-class variance."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Otsu's method", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/otsus-method.png"
+    alt: "Otsu's method algorithm thumbnail"
 ---
 
 Otsu's method is an automatic global thresholding algorithm used in computer vision and image processing to convert a grayscale image into a binary image. Given a normalized intensity histogram with $L$ bins, it searches for a threshold $t^*$ that partitions pixels into background ($C_0 = \{0, \dots, t-1\}$) and foreground ($C_1 = \{t, \dots, L-1\}$) by minimizing intra-class intensity variance, or equivalently, maximizing inter-class variance.

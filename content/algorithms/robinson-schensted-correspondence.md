@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A bijection between permutations and pairs of same-shape standard Young tableaux via Schensted row-insertion, linking combinatorics and representation theory."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Robinson–Schensted correspondence", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/robinson-schensted-correspondence.png"
+    alt: "Robinson–Schensted correspondence algorithm thumbnail"
 ---
 
 The **Robinson–Schensted correspondence** is a bijection between permutations $\sigma \in S_n$ and ordered pairs $(P, Q)$ of **standard Young tableaux** of the same shape $\lambda \vdash n$:

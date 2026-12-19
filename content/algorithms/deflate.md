@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Lossless data compression algorithm (RFC 1951) combining LZ77 sliding-window back-references with canonical Huffman coding."
 tags: ["Algorithms", "Compression"]
 keywords: ["DEFLATE", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/deflate.png"
+    alt: "DEFLATE algorithm thumbnail"
 ---
 
 **DEFLATE** (specified in RFC 1951) is a lossless data compression algorithm that combines **LZ77** dictionary-based duplicate string elimination with **Huffman coding** for bit-level entropy reduction. It forms the compression core of `zlib`, `gzip`, PNG images, and ZIP archives.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A general generate-and-test problem-solving paradigm that systematically enumerates and validates every candidate solution in the search space."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Brute-force search", "Exhaustive search", "Generate and test", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/brute-force-search.png"
+    alt: "Brute-force search algorithm thumbnail"
 ---
 
 **Brute-force search** (also called **exhaustive search** or **generate and test**) is a general algorithmic paradigm that solves a problem by systematically enumerating every candidate in the search space and checking whether each candidate satisfies the problem constraints.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Particle swarm optimization (PSO) is a derivative-free population metaheuristic that optimizes continuous functions using particle velocity and position updates."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Particle swarm optimization", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/particle-swarm-optimization.png"
+    alt: "Particle swarm optimization algorithm thumbnail"
 ---
 
 Particle swarm optimization (PSO) is a stochastic, derivative-free metaheuristic introduced by James Kennedy and Russell Eberhart in 1995. Inspired by the collective movement of bird flocks and fish schools, PSO maintains a swarm of candidate solutions (**particles**) moving through an $n$-dimensional search space $\mathbb{R}^n$ to minimize an objective function $f : \mathbb{R}^n \to \mathbb{R}$.

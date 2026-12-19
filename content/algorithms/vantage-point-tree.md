@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A metric space-partitioning binary tree that recursively splits points by distance to a chosen vantage point for nearest-neighbor search."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Vantage-point tree", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/vantage-point-tree.png"
+    alt: "Vantage-point tree algorithm thumbnail"
 ---
 
 A **vantage-point tree** (**VP-tree**) is a metric tree that organizes data in any metric space $(X, d)$ without requiring coordinate representations. At each node, it selects a **vantage point** $v$ and a distance threshold $\tau$ (typically the median distance from $v$ to the remaining points), partitioning the dataset into points inside the metric ball $\{x : d(v, x) \le \tau\}$ (left subtree) and points outside $\{x : d(v, x) > \tau\}$ (right subtree).

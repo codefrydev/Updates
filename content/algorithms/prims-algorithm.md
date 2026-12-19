@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Greedy Minimum Spanning Tree (MST) algorithm growing from a start vertex with a min-priority queue, with C# implementation."
 tags: ["Algorithms", "Graphs", "Greedy"]
 keywords: ["Prim's algorithm", "Minimum spanning tree", "MST", "PriorityQueue", "C#"]
+cover:
+    image: "algorithms/covers/prims-algorithm.png"
+    alt: "Prim's algorithm algorithm thumbnail"
 ---
 
 **Prim's algorithm** (Vojtěch Jarník 1930; Robert C. Prim 1957; Edsger Dijkstra 1959) is a greedy algorithm that finds a **Minimum Spanning Tree (MST)** for a weighted, connected, undirected graph.

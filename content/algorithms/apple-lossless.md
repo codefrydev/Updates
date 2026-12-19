@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Apple Lossless (ALAC) is a lossless audio coding format that combines channel decorrelation, integer linear prediction, and adaptive Golomb–Rice entropy coding."
 tags: ["Algorithms", "Compression"]
 keywords: ["Apple Lossless", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/apple-lossless.png"
+    alt: "Apple Lossless algorithm thumbnail"
 ---
 
 **Apple Lossless Audio Codec (ALAC)**—also known as **Apple Lossless**—is a lossless digital audio compression format developed by Apple in 2004 and open-sourced under the Apache 2.0 license in 2011. Typically stored inside MP4 (`.m4a`) or Core Audio Format (`.caf`) containers, ALAC compresses PCM audio to roughly $40\%$–$60\%$ of its original size while reconstructing the exact bit-for-bit waveform upon decoding.

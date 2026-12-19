@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An LZ77-family compression algorithm combining a large sliding window, recent-offset cache, Huffman coding, and x86 E8 call translation."
 tags: ["Algorithms", "Compression"]
 keywords: ["LZX", "LZ77", "E8 filter", "CAB", "WIM", "CHM", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/lzx.png"
+    alt: "LZX algorithm thumbnail"
 ---
 
 **LZX** is an LZ77-based lossless compression algorithm invented by Jonathan Forbes and Tomi Poutanen in the mid-1990s. Originally released for the Amiga archiver of the same name, LZX was later adopted by Microsoft for Cabinet (`.cab`), Compressed HTML Help (`.chm`), Windows Imaging Format (`.wim`), and NTFS CompactOS compression.

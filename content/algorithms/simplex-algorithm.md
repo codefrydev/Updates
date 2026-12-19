@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "George Dantzig's pivoting algorithm for linear programming that traverses vertices of a convex polytope to find an optimal basic feasible solution."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Simplex algorithm", "Algorithms", "Optimization", "Linear programming", "Dantzig"]
+cover:
+    image: "algorithms/covers/simplex-algorithm.png"
+    alt: "Simplex algorithm algorithm thumbnail"
 ---
 
 The **simplex algorithm** (or **simplex method**), developed by George Dantzig in 1947, is a foundational algorithm for solving **linear programming (LP)** problems. Geometrically, the constraints of a linear program define a convex polytope, and if a finite optimum exists, it is attained at least at one vertex—a **basic feasible solution (BFS)**. The simplex algorithm starts at a vertex and walks along edges of the polytope in directions that never decrease (and typically strictly increase) the objective function until an optimal vertex is reached or unboundedness is detected.

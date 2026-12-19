@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A data-oblivious parallel sorting network devised by Ken Batcher that recursively builds and merges bitonic sequences in O(log^2 n) parallel depth."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Bitonic sorter", "Bitonic mergesort", "Sorting network", "Algorithms", "Sorting"]
+cover:
+    image: "algorithms/covers/bitonic-sorter.png"
+    alt: "Bitonic sorter algorithm thumbnail"
 ---
 
 **Bitonic mergesort** (commonly called a **bitonic sorter**) is a parallel, data-oblivious sorting network devised by Ken Batcher in 1968. Because its sequence of compare-and-swap operations is fixed in advance and independent of the input values, it maps cleanly to SIMD hardware, GPUs, and FPGA/ASIC circuits.

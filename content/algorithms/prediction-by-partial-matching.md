@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Prediction by partial matching (PPM) is an adaptive statistical data compression technique that predicts symbols using variable-order Markov contexts."
 tags: ["Algorithms", "Compression"]
 keywords: ["Prediction by partial matching", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/prediction-by-partial-matching.png"
+    alt: "Prediction by partial matching algorithm thumbnail"
 ---
 
 **Prediction by partial matching (PPM)** is an adaptive statistical data compression algorithm introduced by John Cleary and Ian Witten in 1984. PPM predicts the probability distribution of the next symbol $x_t$ using the $k$ preceding symbols (its **context**), then encodes the symbol with an **arithmetic coder** (or range coder).

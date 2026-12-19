@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A lossless data compression algorithm and format (RFC 7932) combining LZ77, canonical Huffman coding, 2nd-order context modeling, and a 120 KiB static dictionary."
 tags: ["Algorithms", "Compression"]
 keywords: ["Brotli", "RFC 7932", "LZ77", "Huffman coding", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/brotli.png"
+    alt: "Brotli algorithm thumbnail"
 ---
 
 **Brotli** (standardized in **RFC 7932**) is a general-purpose lossless data compression algorithm and bitstream format developed by Jyrki Alakuijala and Zoltán Szabadka at Google. It combines **LZ77** backward-reference matching, **canonical Huffman coding**, **2nd-order context modeling**, and a **predefined static dictionary**, achieving significantly better compression ratios than Deflate (`gzip`) at comparable decompression speeds.

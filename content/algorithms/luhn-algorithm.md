@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Mod-10 check-digit validation used in credit cards, IMEI numbers, and identification codes, with a C# validator and generator."
 tags: ["Algorithms", "Data Structures", "Validation"]
 keywords: ["Luhn algorithm", "Mod 10", "Checksum", "Credit card validation", "C#"]
+cover:
+    image: "algorithms/covers/luhn-algorithm.png"
+    alt: "Luhn algorithm algorithm thumbnail"
 ---
 
 The **Luhn algorithm** (Hans Peter Luhn, 1954), also known as the **mod-10** algorithm, is a simple check-digit formula used to detect accidental transcription errors in identification numbers such as payment card PANs, IMEI numbers, and national IDs.

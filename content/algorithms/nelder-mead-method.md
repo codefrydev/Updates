@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Nelder–Mead method (downhill simplex) is a derivative-free numerical optimization algorithm that iteratively adapts an (n + 1)-vertex simplex to minimize a multidimensional function."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Nelder–Mead method", "Downhill simplex", "Derivative-free optimization", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/nelder-mead-method.png"
+    alt: "Nelder–Mead method algorithm thumbnail"
 ---
 
 The **Nelder–Mead method** (also called the **downhill simplex method** or **amoeba method**) is a derivative-free numerical optimization heuristic for finding a local minimum of an objective function $f : \mathbb{R}^n \to \mathbb{R}$. Proposed by John Nelder and Roger Mead in 1965, it relies solely on function evaluations—making it useful when derivatives are unavailable, noisy, or expensive to compute.

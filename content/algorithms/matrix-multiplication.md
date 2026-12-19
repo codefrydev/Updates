@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Matrix product definition, dimension rules, cache-friendly i-k-j loop order, and C# implementation."
 tags: ["Algorithms", "Numerical", "Linear Algebra"]
 keywords: ["Matrix multiplication", "Linear algebra", "Cache blocking", "Strassen", "C#"]
+cover:
+    image: "algorithms/covers/matrix-multiplication.png"
+    alt: "Matrix multiplication algorithm thumbnail"
 ---
 
 **Matrix multiplication** is a binary operation that produces an $m \times p$ matrix $C = AB$ from an $m \times n$ matrix $A$ and an $n \times p$ matrix $B$. It is defined if and only if the number of columns in $A$ equals the number of rows in $B$.

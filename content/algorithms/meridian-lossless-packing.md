@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Meridian Lossless Packing (MLP) is a lossless PCM audio compression codec used in DVD-Audio and as the core compression layer of Dolby TrueHD."
 tags: ["Algorithms", "Compression"]
 keywords: ["Meridian Lossless Packing", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/meridian-lossless-packing.png"
+    alt: "Meridian Lossless Packing algorithm thumbnail"
 ---
 
 **Meridian Lossless Packing** (**MLP**), also known as **Packed PCM (PPCM)**, is a lossless compression algorithm for pulse-code modulated (PCM) audio developed by Meridian Audio. It serves as the mandatory lossless audio format for **DVD-Audio** and forms the underlying compression engine of **Dolby TrueHD** on Blu-ray and HD DVD.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Best-first search is a family of graph search algorithms that always expands the most promising frontier node according to a heuristic evaluation function f(n)."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Best-first search", "Greedy Best-First Search", "Heuristic Search", "Priority Queue", "Pathfinding"]
+cover:
+    image: "algorithms/covers/best-first-search.png"
+    alt: "Best-first search algorithm thumbnail"
 ---
 
 **Best-first search** is a general class of graph traversal algorithms that explores a state space by always expanding the most promising node in the frontier according to a specified evaluation function $f(n)$. Using a priority queue ordered by $f(n)$, best-first search generalizes several classic pathfinding algorithms:

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A lossy image compression technique that represents self-similar regions of an image as contractive affine transformations in a partitioned iterated function system."
 tags: ["Algorithms", "Compression"]
 keywords: ["Fractal compression", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/fractal-compression.png"
+    alt: "Fractal compression algorithm thumbnail"
 ---
 
 **Fractal compression** is a lossy image compression method based on the observation that natural images and textures often exhibit **local self-similarity**: small regions of an image closely resemble scaled, rotated, and brightness-adjusted versions of larger regions elsewhere in the same image. Instead of storing pixel values or frequency coefficients, the encoder stores a compact set of contractive mathematical mappings—called **fractal codes**—whose fixed point reconstructs the image.

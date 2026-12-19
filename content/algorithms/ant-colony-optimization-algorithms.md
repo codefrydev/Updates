@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Ant colony optimization (ACO) is a swarm-intelligence metaheuristic that solves combinatorial graph optimization problems using artificial pheromones."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Ant colony optimization algorithms", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/ant-colony-optimization-algorithms.png"
+    alt: "Ant colony optimization algorithms algorithm thumbnail"
 ---
 
 **Ant colony optimization (ACO)** is a probabilistic, population-based metaheuristic introduced by Marco Dorigo in 1992 for solving combinatorial optimization problems that can be framed as finding optimal paths on a weighted graph. Inspired by the pheromone-mediated foraging behavior of biological ants, a colony of simple agents (*artificial ants*) constructs candidate solutions stochastically and reinforces edges belonging to high-quality solutions.

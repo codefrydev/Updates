@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Stern–Brocot tree is an infinite complete binary search tree containing every positive rational number in lowest terms exactly once via mediants."
 tags: ["Algorithms", "Data Structures"]
 keywords: ["Stern–Brocot tree", "Algorithms", "Data Structures"]
+cover:
+    image: "algorithms/covers/stern-brocot-tree.png"
+    alt: "Stern–Brocot tree algorithm thumbnail"
 ---
 
 The **Stern–Brocot tree** is an infinite complete binary search tree whose vertices are in one-to-one correspondence with all positive rational numbers $\mathbb{Q}_{>0}$ in lowest terms. Discovered independently by Moritz Stern (1858) and Achille Brocot (1861), it orders rationals from left to right and yields optimal rational approximations with bounded denominators.

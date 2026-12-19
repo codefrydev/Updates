@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "The Hungarian algorithm (Kuhn–Munkres) solves the minimum-cost bipartite assignment problem in O(n³) time using primal-dual vertex potentials and augmenting paths."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Hungarian algorithm", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/hungarian-algorithm.png"
+    alt: "Hungarian algorithm algorithm thumbnail"
 ---
 
 The **Hungarian algorithm** (also known as the **Kuhn–Munkres algorithm**) is a combinatorial optimization algorithm that solves the **minimum-cost assignment problem** in strongly polynomial time. Given $n$ workers and $m$ jobs ($n \le m$) with an $n \times m$ cost matrix $C = [c_{ij}]$, it finds an injective assignment $\pi: \{1, \dots, n\} \to \{1, \dots, m\}$ minimizing the total cost:

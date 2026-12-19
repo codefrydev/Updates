@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Cooley–Tukey radix-2 Fast Fourier Transform: computing the DFT in O(n log n) with bit-reversal permutation and C# implementation."
 tags: ["Algorithms", "Numerical", "Signal Processing"]
 keywords: ["Fast Fourier transform", "FFT", "DFT", "Cooley-Tukey", "C#"]
+cover:
+    image: "algorithms/covers/fast-fourier-transform.png"
+    alt: "Fast Fourier transform algorithm thumbnail"
 ---
 
 A **Fast Fourier Transform (FFT)** computes the Discrete Fourier Transform (DFT) of a sequence—or its inverse—in $O(n \log n)$ time instead of the $O(n^2)$ cost of direct evaluation.

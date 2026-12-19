@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An evaluation strategy (call-by-need) that delays computing an expression until its value is required and caches the result to avoid recomputation."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Lazy evaluation", "Call-by-need", "Thunks", "Streams", "Algorithms"]
+cover:
+    image: "algorithms/covers/lazy-evaluation.png"
+    alt: "Lazy evaluation algorithm thumbnail"
 ---
 
 **Lazy evaluation** (specifically **call-by-need**) is an evaluation strategy that defers evaluating an expression until its value is actually demanded, and then memoizes the result so subsequent uses do not recompute it.

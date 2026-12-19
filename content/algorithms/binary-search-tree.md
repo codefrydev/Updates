@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Ordered binary tree supporting search, insertion, deletion, and in-order traversal, with a generic C# implementation."
 tags: ["Algorithms", "Data Structures", "Trees"]
 keywords: ["Binary search tree", "BST", "In-order traversal", "C#"]
+cover:
+    image: "algorithms/covers/binary-search-tree.png"
+    alt: "Binary search tree algorithm thumbnail"
 ---
 
 A **binary search tree (BST)** is a rooted binary tree where every node's key is strictly greater than all keys in its left subtree and strictly less than all keys in its right subtree.

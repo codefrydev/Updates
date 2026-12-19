@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An iterative method for constrained nonlinear optimization that solves a sequence of quadratic programming subproblems."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Sequential quadratic programming", "Algorithms", "Optimization", "KKT conditions", "Nonlinear programming"]
+cover:
+    image: "algorithms/covers/sequential-quadratic-programming.png"
+    alt: "Sequential quadratic programming algorithm thumbnail"
 ---
 
 **Sequential quadratic programming (SQP)** is an iterative method for solving constrained nonlinear optimization problems where the objective function and constraints are twice continuously differentiable. At each iteration, SQP approximates the nonlinear problem by a **quadratic programming (QP) subproblem**—minimizing a quadratic model of the Lagrangian subject to a linearization of the constraints—and uses the solution as a search direction.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Cocktail shaker sort (bidirectional bubble sort) alternates left-to-right and right-to-left passes to move both large and small out-of-order elements quickly."
 tags: ["Algorithms", "Sorting"]
 keywords: ["Cocktail shaker sort", "Bidirectional bubble sort", "Sorting", "In-place sort", "Stable sort"]
+cover:
+    image: "algorithms/covers/cocktail-shaker-sort.png"
+    alt: "Cocktail shaker sort algorithm thumbnail"
 ---
 
 **Cocktail shaker sort** (also known as **bidirectional bubble sort**, **shaker sort**, or **shuttle sort**) is a variation of bubble sort that sorts in both directions on each pass through the array.

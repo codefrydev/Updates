@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A transitive reduction of a directed graph is a graph on the same vertices with the fewest possible edges that preserves the exact same reachability relation."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Transitive reduction", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/transitive-reduction.png"
+    alt: "Transitive reduction algorithm thumbnail"
 ---
 
 A **transitive reduction** of a directed graph $D = (V, E)$ is a directed graph $D^- = (V, E^-)$ on the same vertex set with as few edges as possible such that for every pair of vertices $u, v \in V$, a directed path from $u$ to $v$ exists in $D^-$ if and only if one exists in $D$ (i.e., $D$ and $D^-$ have the same **transitive closure**).

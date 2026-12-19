@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Context tree weighting (CTW) is a lossless compression and sequential prediction algorithm that mixes an exponential number of variable-order Markov models in linear time."
 tags: ["Algorithms", "Compression"]
 keywords: ["Context tree weighting", "Algorithms", "Compression"]
+cover:
+    image: "algorithms/covers/context-tree-weighting.png"
+    alt: "Context tree weighting algorithm thumbnail"
 ---
 
 **Context tree weighting (CTW)** is a universal lossless compression and sequential prediction algorithm introduced by Willems, Shtarkov, and Tjalkens (1995). It achieves both strong theoretical redundancy guarantees and strong practical compression on binary and byte-level sources by forming a Bayesian mixture over all bounded-depth variable-order Markov models (context trees) simultaneously.

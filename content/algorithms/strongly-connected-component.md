@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A strongly connected component (SCC) of a directed graph is a maximal subgraph in which every vertex is reachable from every other vertex."
 tags: ["Algorithms", "Graphs"]
 keywords: ["Strongly connected component", "Algorithms", "Graphs"]
+cover:
+    image: "algorithms/covers/strongly-connected-component.png"
+    alt: "Strongly connected component algorithm thumbnail"
 ---
 
 In a directed graph $G = (V, E)$, two vertices $u$ and $v$ are **strongly connected** if there is a directed path from $u$ to $v$ and a directed path from $v$ to $u$. Strong connectivity is an equivalence relation on $V$, and its equivalence classes induce maximal strongly connected subgraphs called **strongly connected components (SCCs)**.

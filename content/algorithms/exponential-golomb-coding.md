@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "A parameterized universal prefix code for nonnegative and signed integers, widely used in H.264/AVC and H.265/HEVC video standards."
 tags: ["Algorithms", "Compression"]
 keywords: ["Exponential-Golomb coding", "Algorithms", "Compression", "Universal code", "Video coding"]
+cover:
+    image: "algorithms/covers/exponential-golomb-coding.png"
+    alt: "Exponential-Golomb coding algorithm thumbnail"
 ---
 
 **Exponential-Golomb coding** (Exp-Golomb) is a universal prefix-free code for nonnegative integers. It is equivalent to Elias gamma coding applied to $x + 1$, which shifts the domain to include $0$ while preserving simple bit-level encoding and decoding.

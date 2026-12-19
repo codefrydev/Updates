@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Donald Knuth's multi-volume monograph establishing rigorous mathematical analysis of algorithms, assembly-level cost models, and combinatorial generation."
 tags: ["Algorithms", "Foundations"]
 keywords: ["The Art of Computer Programming", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/the-art-of-computer-programming.png"
+    alt: "The Art of Computer Programming algorithm thumbnail"
 ---
 
 *The Art of Computer Programming* (**TAOCP**) is Donald Knuth's multi-volume monograph on the design and mathematical analysis of computer algorithms. Begun in 1962, it standardized quantitative algorithm analysis—treating running time not merely asymptotically, but with exact operation counts, average-case expectations, and variance.

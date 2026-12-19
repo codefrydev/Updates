@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Karmarkar's algorithm is a polynomial-time interior-point method for solving linear programming problems using projective scaling."
 tags: ["Algorithms", "Optimization"]
 keywords: ["Karmarkar's algorithm", "Algorithms", "Optimization"]
+cover:
+    image: "algorithms/covers/karmarkars-algorithm.png"
+    alt: "Karmarkar's algorithm algorithm thumbnail"
 ---
 
 **Karmarkar's algorithm**, introduced by Narendra Karmarkar in 1984, was the first interior-point method for **Linear Programming (LP)** to achieve both polynomial-time worst-case complexity and strong practical performance.

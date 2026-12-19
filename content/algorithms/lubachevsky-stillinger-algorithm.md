@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An event-driven molecular dynamics algorithm for compressing hard-sphere packings to a jammed state."
 tags: ["Algorithms", "Numerical"]
 keywords: ["Lubachevsky–Stillinger algorithm", "Hard sphere packing", "Event-driven simulation", "Algorithms", "Numerical"]
+cover:
+    image: "algorithms/covers/lubachevsky-stillinger-algorithm.png"
+    alt: "Lubachevsky–Stillinger algorithm algorithm thumbnail"
 ---
 
 The **Lubachevsky–Stillinger (LS) algorithm** is an event-driven molecular dynamics (EDMD) procedure for generating dense, jammed packings of hard disks (2D) or hard spheres (3D). Proposed by Boris D. Lubachevsky and Frank H. Stillinger, it simulates elastic collisions among particles whose radii grow linearly with time inside a fixed (typically periodic) container until the packing reaches mechanical arrest.

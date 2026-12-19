@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "Nagle's algorithm (RFC 896) improves TCP/IP efficiency by coalescing small outgoing writes while previously sent data remains unacknowledged."
 tags: ["Algorithms", "Systems"]
 keywords: ["Nagle's algorithm", "Algorithms", "Systems"]
+cover:
+    image: "algorithms/covers/nagles-algorithm.png"
+    alt: "Nagle's algorithm algorithm thumbnail"
 ---
 
 **Nagle's algorithm**, introduced by John Nagle in **RFC 896** (1984), is a TCP congestion-control and bandwidth-efficiency heuristic that reduces the number of tiny packets transmitted over a network.

@@ -6,6 +6,9 @@ lastmod: 2026-12-19
 description: "An algorithm design paradigm that recursively decomposes a problem into smaller independent subproblems, solves them, and combines their results."
 tags: ["Algorithms", "Foundations"]
 keywords: ["Divide-and-conquer algorithm", "Algorithms", "Foundations"]
+cover:
+    image: "algorithms/covers/divide-and-conquer-algorithm.png"
+    alt: "Divide-and-conquer algorithm algorithm thumbnail"
 ---
 
 **Divide and conquer** (D&C) is an algorithm design paradigm that solves a problem by recursively breaking it down into smaller subproblems of the same or related type until they reach a simple base case, solving those base cases directly, and combining the subproblem solutions to form the answer to the original problem.
