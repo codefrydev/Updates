@@ -17,6 +17,8 @@ Although suboptimal compared to Huffman coding, Shannon coding is historically f
 
 ## Algorithm
 
+![Step-by-step visualization of Shannon coding](../../algorithms/gifs/shannon-coding.gif)
+
 Let the source alphabet consist of $n$ symbols with probabilities $p_1, p_2, \dots, p_n > 0$ such that $\sum_{i=1}^n p_i = 1$.
 
 1. **Sort** the symbols in non-increasing order of probability:

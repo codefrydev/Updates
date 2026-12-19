@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Dinic's algorithm](../../algorithms/gifs/dinics-algorithm.gif)
+
 Given a flow $f$, define the **residual capacity** $c_f(u, v)$ and **residual graph** $G_f = (V, E_f)$ where $E_f = \{(u, v) : c_f(u, v) > 0\}$. Dinic's algorithm repeats two phases until the sink $t$ is unreachable from the source $s$:
 
 1. **Build the Level Graph ($G_L$) via BFS**:

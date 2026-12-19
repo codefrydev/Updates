@@ -15,6 +15,8 @@ cover:
 
 ## Logarithmic Barrier and the Central Path
 
+![Step-by-step visualization of Interior-point method](../../algorithms/gifs/interior-point-method.gif)
+
 Consider a linear program in inequality form:
 
 $$\min_{x \in \mathbb{R}^n} c^\top x \quad \text{subject to} \quad a_i^\top x \le b_i \quad (i = 1, \dots, m)$$

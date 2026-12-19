@@ -15,6 +15,8 @@ The **Ford–Fulkerson method** (published by L. R. Ford Jr. and D. R. Fulkerson
 
 ## Flow Networks and Residual Graphs
 
+![Step-by-step visualization of Ford–Fulkerson algorithm](../../algorithms/gifs/ford-fulkerson-algorithm.gif)
+
 Given a directed graph $G = (V, E)$ with source $s$, sink $t$, and non-negative edge capacities $c(u, v) \ge 0$, a valid flow $f: V \times V \to \mathbb{R}$ must satisfy:
 
 1. **Capacity constraint:** $0 \le f(u, v) \le c(u, v)$ for all $(u, v) \in E$.

@@ -15,6 +15,8 @@ The **Lubachevsky–Stillinger (LS) algorithm** is an event-driven molecular dyn
 
 ## How the Algorithm Works
 
+![Step-by-step visualization of Lubachevsky–Stillinger algorithm](../../algorithms/gifs/lubachevsky-stillinger-algorithm.gif)
+
 Rather than advancing the system in small fixed time steps $\Delta t$, the LS algorithm jumps directly from one collision event to the next:
 
 1. **Linear Particle Growth**: Each particle $i$ starts with radius $r_i(0)$ and grows at rate $\gamma_i > 0$:

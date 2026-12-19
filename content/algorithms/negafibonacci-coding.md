@@ -23,6 +23,8 @@ Just like Zeckendorf's theorem for positive Fibonacci numbers, every nonzero int
 
 ## Encoding and Decoding
 
+![Step-by-step visualization of NegaFibonacci coding](../../algorithms/gifs/negafibonacci-coding.gif)
+
 ### Encoding a Nonzero Integer $x$
 
 1. Initialize an empty bit array (indexed from $1$ upward, where bit $k$ corresponds to $F_{-k}$).

@@ -15,6 +15,8 @@ cover:
 
 ## LSD vs. MSD Radix Sort
 
+![Step-by-step visualization of Radix sort](../../algorithms/gifs/radix-sort.gif)
+
 Radix sort can process digits in two directions:
 
 - **Least Significant Digit (LSD):** Processes digits from right to left using a **stable** subroutine (typically counting sort) on each digit. Because stability preserves the relative order established by less significant digits, the entire array is sorted after $d$ passes. LSD is iterative, cache-friendly, and naturally suited to fixed-width integers.

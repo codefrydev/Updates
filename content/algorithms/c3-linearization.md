@@ -15,6 +15,8 @@ cover:
 
 ## Design Properties
 
+![Step-by-step visualization of C3 linearization](../../algorithms/gifs/c3-linearization.gif)
+
 C3 linearization guarantees three consistency properties whenever a valid linearization exists:
 
 1. **Subclass precedence**: A child class always precedes all of its parent classes.

@@ -15,6 +15,8 @@ A **medical algorithm** is a structured decision procedure, mathematical model, 
 
 ## Common Forms
 
+![Step-by-step visualization of Medical algorithm](../../algorithms/gifs/medical-algorithm.gif)
+
 - **Decision Trees and Flowcharts:** Stepwise branching protocols (e.g., resuscitation guidelines, psychiatric medication algorithms) that map symptoms and test results to recommended actions.
 - **Point-Based Clinical Risk Scores:** Additive scoring systems such as **qSOFA** (sepsis screening), **NEWS2** (early warning), **Wells' criteria** (pulmonary embolism), and **CHA₂DS₂-VASc** (stroke risk in atrial fibrillation).
 - **Nomograms and Regression Models:** Continuous risk equations (e.g., logistic regression or Cox proportional hazards) that compute event probabilities:

@@ -19,6 +19,8 @@ $$\operatorname{dist}(u, v) = \operatorname{depth}(u) + \operatorname{depth}(v) 
 
 ## Algorithmic Approaches
 
+![Step-by-step visualization of Lowest common ancestor](../../algorithms/gifs/lowest-common-ancestor.gif)
+
 | Method | Preprocessing | Query Time | Space | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | Parent-pointer climb | $O(n)$ | $O(h)$ | $O(n)$ | Simple; $h$ is tree height |

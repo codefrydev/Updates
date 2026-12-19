@@ -20,6 +20,8 @@ The problem has two standard variants:
 
 ## Optimal Strategy and Closed-Form Distances
 
+![Step-by-step visualization of Jeep problem](../../algorithms/gifs/jeep-problem.gif)
+
 ### Exploring the Desert
 
 With $n$ units of fuel ($n \in \mathbb{Z}^+$), the jeep makes $n$ trips, establishing $n - 1$ fuel dumps. On trip $k$ ($1 \le k \le n - 1$), it advances $\frac{1}{2(n - k + 1)}$ units past the previous dump, deposits fuel for future outbound and return legs, and returns. On the final trip, it reaches a maximum one-way distance of:

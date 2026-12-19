@@ -15,6 +15,8 @@ cover:
 
 ## Design and Properties
 
+![Step-by-step visualization of Lempel–Ziv–Oberhumer](../../algorithms/gifs/lempel-ziv-oberhumer.gif)
+
 LZO belongs to the LZ77 family: it compresses a block of bytes into alternating runs of **unmatched literals** and **copy matches** referencing earlier bytes in a sliding window.
 
 Key characteristics include:

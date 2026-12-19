@@ -15,6 +15,8 @@ An **algorithm** is a finite, unambiguous sequence of well-defined operations th
 
 ## Core Design Paradigms
 
+![Step-by-step visualization of Algorithm design](../../algorithms/gifs/algorithm-design.gif)
+
 Most algorithmic solutions are built from a small set of foundational paradigms:
 
 | Paradigm | Core Idea | Key Requirement | Canonical Examples |

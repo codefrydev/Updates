@@ -15,6 +15,8 @@ The **nonlinear conjugate gradient (NCG) method** generalizes the linear conjuga
 
 ## Algorithm
 
+![Step-by-step visualization of Nonlinear conjugate gradient method](../../algorithms/gifs/nonlinear-conjugate-gradient-method.gif)
+
 Starting from an initial guess $\mathbf{x}_0$, set the initial steepest-descent direction $\mathbf{s}_0 = \Delta \mathbf{x}_0 = -\nabla f(\mathbf{x}_0)$. At each iteration $k \ge 0$:
 
 1. **Line search**: Find a step size $\alpha_k > 0$ that approximately minimizes $f(\mathbf{x}_k + \alpha \mathbf{s}_k)$ (e.g., via Wolfe or backtracking Armijo conditions).

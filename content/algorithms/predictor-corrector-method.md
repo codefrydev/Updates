@@ -19,6 +19,8 @@ Instead of solving a nonlinear implicit equation at every step, the method pairs
 
 ## How It Works
 
+![Step-by-step visualization of Predictor–corrector method](../../algorithms/gifs/predictor-corrector-method.gif)
+
 Given a step size $h = t_{i+1} - t_i$ and the current state $(t_i, y_i)$:
 
 1. **Predict ($P$):** Compute an initial approximation $\tilde{y}_{i+1}$ using an explicit formula such as forward Euler or an explicit Adams–Bashforth multistep rule.

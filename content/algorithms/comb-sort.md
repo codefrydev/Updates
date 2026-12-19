@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Comb sort](../../algorithms/gifs/comb-sort.gif)
+
 In standard bubble sort (`gap = 1`), large values near the front ("rabbits") move to the end in one pass, but small values near the end ("turtles") creep toward the front at only one position per pass.
 
 Comb sort fixes this by starting with $\text{gap} = n$ and shrinking the gap each pass by a **shrink factor** $k$ (empirically $k = 1.3$):

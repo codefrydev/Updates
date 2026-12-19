@@ -15,6 +15,8 @@ Peterson's algorithm (1981) is a concurrent programming algorithm for **mutual e
 
 ## How It Works
 
+![Step-by-step visualization of Peterson's algorithm](../../algorithms/gifs/petersons-algorithm.gif)
+
 The algorithm uses two shared variables:
 - `flag[0]`, `flag[1]`: boolean flags indicating whether process $0$ or $1$ wants to enter the critical section.
 - `turn`: an integer ($0$ or $1$) indicating whose turn it is when both processes contend.

@@ -15,6 +15,8 @@ In natural language processing and information retrieval, a **$w$-shingling** of
 
 ## Example
 
+![Step-by-step visualization of W-shingling](../../algorithms/gifs/w-shingling.gif)
+
 Consider the tokenized document:
 
 $$D = (\text{a}, \text{rose}, \text{is}, \text{a}, \text{rose}, \text{is}, \text{a}, \text{rose}).$$

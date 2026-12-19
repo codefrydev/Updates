@@ -17,6 +17,8 @@ Its counterpart is **external sorting**, where data resides on slower secondary 
 
 ## Why Memory Locality Matters
 
+![Step-by-step visualization of Internal sort](../../algorithms/gifs/internal-sort.gif)
+
 In an internal sort, any element can be accessed in $O(1)$ time (modulo CPU cache hierarchy). Algorithms that rely on frequent random-access swaps or non-sequential comparisons—such as Quicksort, Heapsort, and Insertion Sort—perform well in main memory.
 
 If those same algorithms were run directly on disk-backed chunks, elements crossing chunk boundaries would trigger repeated disk reads and writes, degrading performance by orders of magnitude. External sorting instead favors **multi-way Merge Sort**, which reads large sequential runs, sorts each run internally, and merges them with minimal I/O passes.

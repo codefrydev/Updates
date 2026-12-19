@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Huffman coding](../../algorithms/gifs/huffman-coding.gif)
+
 1. Count symbol frequencies in the input.
 2. Insert every symbol as a leaf node into a min-priority queue keyed by frequency.
 3. Repeatedly pop the two lowest-frequency nodes, combine them under a new internal node with frequency `left.Freq + right.Freq`, and push the parent back.

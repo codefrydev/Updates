@@ -15,6 +15,8 @@ cover:
 
 ## Encoding & Decoding
 
+![Step-by-step visualization of Elias gamma coding](../../algorithms/gifs/elias-gamma-coding.gif)
+
 Let $N = \lfloor \log_2 x \rfloor$ be the position of the highest set bit of $x$, so $2^N \le x < 2^{N+1}$.
 
 **Encoding $x \ge 1$**:

@@ -13,6 +13,8 @@ cover:
 
 **Selection sort** divides the array into a sorted prefix and an unsorted suffix, repeatedly selecting the minimum element from the unsorted suffix and swapping it into place.
 
+![Step-by-step visualization of Selection Sort](../../algorithms/gifs/selection-sort.gif)
+
 ## Complexity
 
 | Case | Comparisons | Swaps | Space | Stable |

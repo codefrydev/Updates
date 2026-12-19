@@ -17,6 +17,8 @@ Both algorithms are asymptotically optimal for stationary ergodic sources: as in
 
 ## LZ77 (Sliding-Window Compression)
 
+![Step-by-step visualization of LZ77 and LZ78](../../algorithms/gifs/lz77-and-lz78.gif)
+
 LZ77 replaces repeated substrings with back-references into a fixed-size **sliding window** of recently processed bytes (e.g., $4\text{ KiB}$ or $32\text{ KiB}$).
 
 At each step, the encoder finds the longest prefix of the lookahead buffer that matches a substring starting inside the search window, and emits a triple:

@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Shortest job next](../../algorithms/gifs/shortest-job-next.gif)
+
 1. Maintain a ready queue of jobs that have arrived and are waiting for execution, ordered by burst time (typically a min-heap / priority queue).
 2. Whenever the processor becomes idle:
    - If the ready queue is non-empty, dispatch the job with the smallest burst time and run it to completion without preemption.

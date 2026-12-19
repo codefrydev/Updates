@@ -17,6 +17,8 @@ Quantum computers do not change *computability*—undecidable problems remain un
 
 ## Core Algorithmic Paradigms
 
+![Step-by-step visualization of Quantum algorithm](../../algorithms/gifs/quantum-algorithm.gif)
+
 ### 1. Quantum Fourier Transform (QFT) and Phase Estimation
 
 The quantum Fourier transform maps computational basis states $\lvert x \rangle$ into frequency-domain superpositions using $O(n^2)$ gates on $n$ qubits (compared to $O(n 2^n)$ for a classical FFT over $2^n$ amplitudes):

@@ -15,6 +15,8 @@ cover:
 
 ## Update Rule
 
+![Step-by-step visualization of Gradient descent](../../algorithms/gifs/gradient-descent.gif)
+
 Given an initial guess $\mathbf{x}_0$ and a positive step size (**learning rate**) $\eta_n > 0$:
 
 $$

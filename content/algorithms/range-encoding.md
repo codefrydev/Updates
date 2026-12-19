@@ -17,6 +17,8 @@ Unlike Huffman coding—which assigns each symbol an integer number of bits and 
 
 ## How It Works
 
+![Step-by-step visualization of Range encoding](../../algorithms/gifs/range-encoding.gif)
+
 Given an alphabet with cumulative frequency table $C[s] = \sum_{k < s} f[k]$ and total frequency $T = \sum_k f[k]$:
 
 1. **Initialize** the interval to $L = 0$ and $R = 2^{32} - 1$.

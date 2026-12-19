@@ -15,6 +15,8 @@ cover:
 
 ## Compression Function
 
+![Step-by-step visualization of Fast syndrome-based hash](../../algorithms/gifs/fast-syndrome-based-hash.gif)
+
 FSB is parameterized by integers $n, r, w$ where $n > w$, $n / w$ is a power of two, and the input block size $s = w \log_2(n / w) > r$ ensures compression from $s$ bits to $r$ bits.
 
 1. **Parity-check matrix**: Choose a random binary matrix $H \in \mathbb{F}_2^{r \times n}$ and partition it into $w$ submatrices $H_1, H_2, \dots, H_w$, each of dimension $r \times (n/w)$.

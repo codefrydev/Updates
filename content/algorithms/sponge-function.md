@@ -15,6 +15,8 @@ In cryptography, a **sponge function** (or **sponge construction**) is a class o
 
 ## Construction
 
+![Step-by-step visualization of Sponge function](../../algorithms/gifs/sponge-function.gif)
+
 A sponge function is defined by three components:
 
 1. **State memory $S$** of width $b = r + c$ bits, partitioned into:

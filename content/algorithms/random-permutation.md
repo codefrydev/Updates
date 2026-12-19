@@ -15,6 +15,8 @@ A **random permutation** is a random ordering of a finite set of $n$ elements in
 
 ## Fisher–Yates (Knuth) Shuffle
 
+![Step-by-step visualization of Random permutation](../../algorithms/gifs/random-permutation.gif)
+
 The standard algorithm for generating a uniformly random permutation in-place is the **Fisher–Yates shuffle** (modernized by Durstenfeld and popularized by Knuth). Given a zero-indexed array $A$ of length $n$:
 
 1. For $i$ from $n - 1$ down to $1$:

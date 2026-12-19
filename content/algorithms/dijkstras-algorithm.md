@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Dijkstra's algorithm](../../algorithms/gifs/dijkstras-algorithm.gif)
+
 The algorithm maintains a tentative distance `dist[v]` for each vertex (initialized to $0$ for `source` and $\infty$ elsewhere) and a min-priority queue of candidate vertices:
 
 1. Pop the vertex `u` with the smallest tentative distance `d`. If `d > dist[u]`, skip it as a stale queue entry.

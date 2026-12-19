@@ -15,6 +15,8 @@ The **Ramer–Douglas–Peucker (RDP) algorithm** (also known as the **Douglas�
 
 ## How It Works
 
+![Step-by-step visualization of Ramer–Douglas–Peucker algorithm](../../algorithms/gifs/ramer-douglas-peucker-algorithm.gif)
+
 Given an ordered sequence of points $P_0, P_1, \dots, P_{n-1}$ and tolerance $\varepsilon > 0$:
 
 1. **Base endpoints:** Keep the first point $P_0$ and last point $P_{n-1}$, forming the chord $\overline{P_0 P_{n-1}}$.

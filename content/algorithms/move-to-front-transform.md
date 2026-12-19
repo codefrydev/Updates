@@ -15,6 +15,8 @@ The **move-to-front (MTF) transform** (independently published as the *book stac
 
 ## How the Transform Works
 
+![Step-by-step visualization of Move-to-front transform](../../algorithms/gifs/move-to-front-transform.gif)
+
 Assume an ordered alphabet $\Sigma$ of size $k$ (for bytes, $k = 256$ initialized to $[0, 1, \dots, 255]$).
 
 - **Encoding:** For each input symbol $s$:

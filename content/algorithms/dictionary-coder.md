@@ -15,6 +15,8 @@ A **dictionary coder** (or **substitution coder**) is a lossless data compressio
 
 ## Dictionary Strategies
 
+![Step-by-step visualization of Dictionary coder](../../algorithms/gifs/dictionary-coder.gif)
+
 ### 1. Static Dictionaries
 The dictionary is constructed *before* compression begins and remains fixed during coding:
 - **Predefined shared dictionaries**: Brotli embeds a static ~120 KiB dictionary of common English words and HTML/CSS/JS tokens.

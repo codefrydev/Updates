@@ -13,6 +13,8 @@ cover:
 
 **Insertion sort** builds the final sorted array one element at a time by taking each unsorted element and shifting larger already-sorted elements one position to the right until it reaches its sorted slot.
 
+![Step-by-step visualization of Insertion Sort](../../algorithms/gifs/insertion-sort.gif)
+
 ## Why It Matters in Practice
 
 Although its worst-case time is $O(n^2)$, Insertion sort is **fast on small or nearly sorted inputs** and is used as the base-case / run-building step inside **Timsort** and **Introsort** (`.NET`'s `Array.Sort` switches to insertion sort for subarrays of length $\le 16$).

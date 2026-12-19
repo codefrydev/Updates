@@ -17,6 +17,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Round-robin scheduling](../../algorithms/gifs/round-robin-scheduling.gif)
+
 1. Maintain a FIFO **ready queue** of runnable processes.
 2. Dequeue the front process $P$ and run it for at most $q$ time units.
 3. Any new processes arriving during this slice are appended to the back of the ready queue.

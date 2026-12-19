@@ -15,6 +15,8 @@ cover:
 
 ## Key Enhancements Over DEFLATE
 
+![Step-by-step visualization of LZX](../../algorithms/gifs/lzx.gif)
+
 While DEFLATE is limited to a $32\text{ KiB}$ sliding window and encodes every match distance independently, LZX improves compression ratio on both general data and executable binaries through four mechanisms:
 
 1. **Large Variable Sliding Window**: Amiga LZX used a $64\text{ KiB}$ window, while Microsoft LZX supports power-of-two windows from $32\text{ KiB}$ up to $2\text{ MiB}$.

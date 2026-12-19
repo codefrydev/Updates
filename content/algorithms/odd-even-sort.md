@@ -20,6 +20,8 @@ Because all pairs within a single phase are disjoint, every comparison-swap in a
 
 ## Complexity and Properties
 
+![Step-by-step visualization of Odd–even sort](../../algorithms/gifs/odd-even-sort.gif)
+
 - **Time Complexity (Sequential)**:
   - Worst and average case: $O(n^2)$ comparisons and swaps.
   - Best case (already sorted): $O(n)$ (terminates after one odd and one even pass with no swaps).

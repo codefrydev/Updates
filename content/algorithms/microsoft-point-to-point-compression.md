@@ -15,6 +15,8 @@ cover:
 
 ## How MPPC Works
 
+![Step-by-step visualization of Microsoft Point-to-Point Compression](../../algorithms/gifs/microsoft-point-to-point-compression.gif)
+
 MPPC maintains a circular **8,192-byte history buffer** shared between sender and receiver across consecutive packets:
 
 1. **Literal vs. Match Encoding:** As incoming bytes are scanned, the encoder searches the history buffer for the longest matching substring of length $L \ge 3$ at backward offset $d \in [1, 8191]$.

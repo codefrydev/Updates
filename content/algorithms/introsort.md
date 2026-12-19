@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Introsort](../../algorithms/gifs/introsort.gif)
+
 Introsort combines three algorithms, each handling the regime where it is strongest:
 
 1. **Small partitions ($n < 16$)**: Switches to **Insertion Sort**, which has minimal overhead and high cache locality on tiny slices.

@@ -15,6 +15,8 @@ cover:
 
 ## Key Principles
 
+![Step-by-step visualization of Recursion](../../algorithms/gifs/recursion.gif)
+
 1. **Base case**: Terminates recursion; omitting or missing it causes a `StackOverflowException`.
 2. **Progress toward base case**: Every recursive step must strictly reduce the problem size.
 3. **Call-stack cost**: Each active call uses $O(1)$ stack frame space, so depth $d$ requires $O(d)$ stack memory (convertible to $O(1)$ space via iteration or explicit `Stack<T>`).

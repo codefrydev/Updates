@@ -15,6 +15,8 @@ In **Fast Fourier Transform (FFT)** algorithms, a **butterfly** is the elementar
 
 ## Mathematical Formulation
 
+![Step-by-step visualization of Butterfly diagram](../../algorithms/gifs/butterfly-diagram.gif)
+
 ### Radix-2 Decimation-in-Time (DIT)
 
 The Cooley–Tukey radix-2 FFT recursively splits a DFT of size $N = 2^p$ into even-indexed and odd-indexed sub-DFTs of size $N/2$. At each stage of size $m = 2^s$, corresponding elements $(x_0, x_1)$ separated by stride $m/2$ are combined using a primitive $m$-th root of unity (the **twiddle factor**) $\omega_m^k = e^{-2\pi i k / m}$:

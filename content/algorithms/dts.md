@@ -15,6 +15,8 @@ cover:
 
 ## Core Coding Pipeline (DTS Coherent Acoustics)
 
+![Step-by-step visualization of DTS](../../algorithms/gifs/dts.gif)
+
 1. **32-Band Subband Analysis**: Input PCM samples (typically $48\text{ kHz}$ across up to $5.1$ channels) are split by a polyphase QMF filterbank into $32$ equally spaced frequency subbands.
 2. **ADPCM Linear Prediction**: Within each subband, temporal correlation is exploited using a $4$-tap linear predictor. The encoder selects prediction coefficients from a codebook and computes the residual error between the actual subband sample and the predicted sample.
 3. **Psychoacoustic Quantization & Bit Allocation**: A masking model evaluates spectral energy across subbands and assigns quantizer step sizes (Huffman-coded or fixed-width) to the ADPCM residuals, allocating more bits to perceptually dominant subbands.

@@ -15,6 +15,8 @@ A **greedy algorithm** builds a solution step by step, always making the choice 
 
 ## When Greedy Is Optimal
 
+![Step-by-step visualization of Greedy algorithm](../../algorithms/gifs/greedy-algorithm.gif)
+
 A greedy strategy yields a global optimum when the problem exhibits both:
 
 1. **Greedy-choice property**: A globally optimal solution can be reached by making locally optimal choices.

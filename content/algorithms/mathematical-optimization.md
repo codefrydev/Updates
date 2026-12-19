@@ -19,6 +19,8 @@ $$
 
 ## Problem Classification
 
+![Step-by-step visualization of Mathematical optimization](../../algorithms/gifs/mathematical-optimization.gif)
+
 | Class | Objective & Constraints | Typical Solvers |
 | --- | --- | --- |
 | **Linear Programming (LP)** | Linear $f$, linear constraints | Simplex algorithm, Interior-point method |

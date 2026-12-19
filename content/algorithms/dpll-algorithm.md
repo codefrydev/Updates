@@ -15,6 +15,8 @@ The **Davis–Putnam–Logemann–Loveland (DPLL)** algorithm (1961) is a comple
 
 ## How It Works
 
+![Step-by-step visualization of DPLL algorithm](../../algorithms/gifs/dpll-algorithm.gif)
+
 A naive backtracking solver picks an unassigned variable, tries `true`, and if that leads to a contradiction, backtracks and tries `false`. DPLL improves dramatically on naive backtracking by eagerly applying two simplification rules at every node of the search tree:
 
 1. **Unit Propagation**: If a clause contains only one unassigned literal $l$ (and all other literals in that clause are already `false`), then $l$ *must* be `true` for the formula to be satisfied. Assigning $l = \text{true}$ removes all clauses containing $l$ and strips $\neg l$ from all remaining clauses, often triggering a cascade of further unit clauses.

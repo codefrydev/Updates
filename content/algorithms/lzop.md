@@ -15,6 +15,8 @@ cover:
 
 ## Design and Mechanics
 
+![Step-by-step visualization of Lzop](../../algorithms/gifs/lzop.gif)
+
 LZO is an LZ77-family byte-aligned compressor that encodes each independent block as a sequence of **literal runs** and **match copies** (references to earlier bytes in the same block):
 
 1. **Byte-Aligned Instruction Stream**: Unlike DEFLATE, which packs variable-bit Huffman codes, LZO uses byte-aligned opcodes for literal lengths, match lengths, and backward distances. This eliminates bit-shifting overhead during decoding.

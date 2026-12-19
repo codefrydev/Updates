@@ -17,6 +17,8 @@ A **segment tree** is a balanced binary tree data structure that answers queries
 
 ## Range-Query Segment Tree (Array Form)
 
+![Step-by-step visualization of Segment tree](../../algorithms/gifs/segment-tree.gif)
+
 Given an array $A[0 \dots n-1]$ and a monoid $(S, \oplus, e)$ where $\oplus$ is associative and $e$ is the identity element:
 - **Leaves** store individual elements $A[i]$.
 - **Internal nodes** store the combined value $v_{\text{left}} \oplus v_{\text{right}}$ over their covered range $[l, r]$.

@@ -15,6 +15,8 @@ A **perpetual calendar** determines the day of the week for any given date acros
 
 ## Calendar Structure and Cycles
 
+![Step-by-step visualization of Perpetual calendar](../../algorithms/gifs/perpetual-calendar.gif)
+
 The Gregorian calendar repeats its exact weekday-to-date mapping every **400 years**:
 - A 400-year cycle contains $303$ common years and $97$ leap years (years divisible by $4$, excluding century years not divisible by $400$).
 - Total days per cycle:

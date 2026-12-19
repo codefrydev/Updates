@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Prim's Algorithm](../../algorithms/gifs/prims-algorithm.gif)
+
 1. Start with an arbitrary root vertex $s$ in the visited set.
 2. Push all edges incident to $s$ into a min-priority queue keyed by edge weight.
 3. Pop the minimum-weight edge $(u, v)$ leading to an unvisited vertex $v$.

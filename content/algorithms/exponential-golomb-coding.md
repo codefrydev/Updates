@@ -15,6 +15,8 @@ cover:
 
 ## Order-0 Unsigned Encoding
 
+![Step-by-step visualization of Exponential-Golomb coding](../../algorithms/gifs/exponential-golomb-coding.gif)
+
 To encode a nonnegative integer $x \ge 0$ in order-$0$ Exp-Golomb:
 
 1. Compute $x + 1$ and write it in binary using $m = \lfloor \log_2(x + 1) \rfloor + 1$ bits.

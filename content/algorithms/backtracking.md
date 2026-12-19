@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Backtracking](../../algorithms/gifs/backtracking.gif)
+
 Conceptually, backtracking performs a **depth-first traversal** of an implicit *state-space tree* (or *search tree*):
 
 1. **Root**: Start with an empty partial candidate $c_0$.

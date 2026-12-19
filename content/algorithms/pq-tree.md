@@ -20,6 +20,8 @@ The **frontier** of a PQ tree is the sequence of leaves read from left to right.
 
 ## Notation and Example
 
+![Step-by-step visualization of PQ tree](../../algorithms/gifs/pq-tree.gif)
+
 In compact parenthesized notation, `( ... )` denotes a P-node and `[ ... ]` denotes a Q-node.
 
 For $U = \{1, 2, 3, 4, 5\}$, the tree `[1 (2 3 4) 5]` has a root Q-node with children `1`, `(2 3 4)`, and `5`. It represents $2 \times 3! = 12$ permutations:

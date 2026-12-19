@@ -17,6 +17,8 @@ Unlike cellular speech codecs that prioritize resilience to bit errors, Speex ta
 
 ## How CELP in Speex Works
 
+![Step-by-step visualization of Speex](../../algorithms/gifs/speex.gif)
+
 Human speech can be modeled as an excitation signal (vocal cord pulses or turbulent noise) passed through a time-varying vocal tract filter. Speex encodes short frames of audio (typically $20\text{ ms}$, with a look-ahead window for filter interpolation) through the following stages:
 
 1. **Linear Predictive Coding (LPC) Analysis:** For each frame, the encoder computes autocorrelation coefficients from the windowed speech signal and solves the Yule–Walker equations via the Levinson–Durbin recursion to obtain an all-pole synthesis filter:

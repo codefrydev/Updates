@@ -15,6 +15,8 @@ A **binary search tree (BST)** is a rooted binary tree where every node's key is
 
 ## Complexity
 
+![Step-by-step visualization of Binary search tree](../../algorithms/gifs/binary-search-tree.gif)
+
 | Operation | Average (Balanced) | Worst (Skewed) |
 | --- | --- | --- |
 | Search / Insert / Delete | $O(\log n)$ | $O(n)$ |

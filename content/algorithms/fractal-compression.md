@@ -15,6 +15,8 @@ cover:
 
 ## Mathematical Foundation: Iterated Function Systems
 
+![Step-by-step visualization of Fractal compression](../../algorithms/gifs/fractal-compression.gif)
+
 An **Iterated Function System (IFS)** is a finite set of contraction mappings $\{f_1, f_2, \dots, f_N\}$ on a complete metric space (such as $\mathbb{R}^2$ for binary images or $\mathbb{R}^3$ for grayscale images $(x, y, u(x, y))$). A mapping $f_i$ is a contraction if there exists a constant $s_i \in [0, 1)$ such that:
 
 $$d(f_i(p), f_i(q)) \le s_i \, d(p, q)$$

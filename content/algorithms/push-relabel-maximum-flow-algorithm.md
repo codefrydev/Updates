@@ -15,6 +15,8 @@ The **push–relabel algorithm** (also called the **preflow–push algorithm**) 
 
 ## Definitions and Invariants
 
+![Step-by-step visualization of Push–relabel maximum flow algorithm](../../algorithms/gifs/push-relabel-maximum-flow-algorithm.gif)
+
 For a preflow $f : V \times V \to \mathbb{R}$:
 
 - **Capacity and skew symmetry:** $f(u, v) \le c(u, v)$ and $f(u, v) = -f(v, u)$.

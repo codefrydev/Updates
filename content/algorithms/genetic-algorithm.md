@@ -15,6 +15,8 @@ A **genetic algorithm (GA)** is a population-based metaheuristic inspired by nat
 
 ## Core Loop
 
+![Step-by-step visualization of Genetic algorithm](../../algorithms/gifs/genetic-algorithm.gif)
+
 1. **Initialization**: Generate a random population of candidate chromosomes.
 2. **Evaluation**: Score each individual with a fitness function $f(x)$.
 3. **Selection**: Preferentially select fitter individuals (e.g., tournament selection or roulette-wheel selection), optionally keeping the top **elites** unchanged.

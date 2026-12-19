@@ -20,6 +20,8 @@ Because inserting nodes in decreasing order of random priority yields the exact 
 
 ## Operations
 
+![Step-by-step visualization of Treap](../../algorithms/gifs/treap.gif)
+
 ### Search, Insert, and Delete
 - **Search**: Standard BST search ignoring priorities.
 - **Insert**: Assign a random priority, insert as a leaf via BST order, and perform **tree rotations** upward while the node's priority exceeds its parent's priority.

@@ -15,6 +15,8 @@ Sorting rearranges a collection into a defined order, enabling fast binary searc
 
 ## Core Comparison Sorts
 
+![Step-by-step visualization of Sorting, Selection, and Join Algorithms](../../algorithms/gifs/sorting-and-selection.gif)
+
 | Algorithm | Average Time | Worst Time | Space | Stable | Notes |
 | --- | --- | --- | --- | --- | --- |
 | **Quicksort** | `O(n log n)` | `O(n²)` | `O(log n)` | No | Fast in-place cache locality; pivot choice matters |

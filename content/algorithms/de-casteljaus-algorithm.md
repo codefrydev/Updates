@@ -15,6 +15,8 @@ cover:
 
 ## Mathematical Formulation
 
+![Step-by-step visualization of De Casteljau's algorithm](../../algorithms/gifs/de-casteljaus-algorithm.gif)
+
 A Bézier curve of degree $n$ with control points $P_0, P_1, \dots, P_n \in \mathbb{R}^d$ is defined by:
 
 $$

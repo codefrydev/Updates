@@ -15,6 +15,8 @@ cover:
 
 ## Iteration Formula
 
+![Step-by-step visualization of Newton's method](../../algorithms/gifs/newtons-method.gif)
+
 Starting from an initial guess $x_0$, each step computes the x-intercept of the tangent line to $f$ at $x_n$:
 
 $$

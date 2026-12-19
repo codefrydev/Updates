@@ -15,6 +15,8 @@ cover:
 
 ## Encoding Pipeline
 
+![Step-by-step visualization of Context-adaptive binary arithmetic coding](../../algorithms/gifs/context-adaptive-binary-arithmetic-coding.gif)
+
 CABAC processes each syntax element (such as a quantized transform coefficient or motion vector difference) in three stages:
 
 ### 1. Binarization

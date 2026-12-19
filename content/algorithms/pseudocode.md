@@ -15,6 +15,8 @@ cover:
 
 ## Core Conventions
 
+![Step-by-step visualization of Pseudocode](../../algorithms/gifs/pseudocode.gif)
+
 Although no universal syntax standard exists, clear pseudocode consistently uses a small set of conventions:
 
 - **Assignment:** `x ← expr` or `x := expr` distinguishes mutation from equality (`=`).

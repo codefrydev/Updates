@@ -13,6 +13,8 @@ cover:
 
 **Heapsort** (J. W. J. Williams, 1964) is an in-place comparison sort that builds a binary max-heap in $O(n)$ time and repeatedly extracts the maximum element to the end of the array.
 
+![Step-by-step visualization of Heapsort](../../algorithms/gifs/heapsort.gif)
+
 ## Complexity
 
 | Case | Time Complexity | Space | Stable |

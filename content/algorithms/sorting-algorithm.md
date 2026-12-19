@@ -15,6 +15,8 @@ A **sorting algorithm** rearranges elements of a sequence into a defined order (
 
 ## Key Properties
 
+![Step-by-step visualization of Sorting algorithm](../../algorithms/gifs/sorting-algorithm.gif)
+
 - **Stability**: A sort is *stable* if equal keys preserve their original relative order (critical for multi-key sorting).
 - **In-place**: Uses $O(1)$ or $O(\log n)$ auxiliary memory rather than allocating an $O(n)$ copy.
 - **Adaptive**: Runs faster on nearly sorted input (e.g., Insertion sort, Timsort).

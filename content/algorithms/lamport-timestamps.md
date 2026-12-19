@@ -15,6 +15,8 @@ In a distributed system, independent nodes lack a shared physical clock, and clo
 
 ## The Happened-Before Relation
 
+![Step-by-step visualization of Lamport timestamps](../../algorithms/gifs/lamport-timestamps.gif)
+
 Lamport defined the **happened-before** relation, denoted $a \to b$, as the smallest strict partial order satisfying three rules:
 
 1. **Same process:** If events $a$ and $b$ occur in the same process and $a$ occurs before $b$, then $a \to b$.

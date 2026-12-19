@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Bucket sort](../../algorithms/gifs/bucket-sort.gif)
+
 Given an input array $A$ of length $n$ with keys in a known or scanned range $[\min, \max]$ and $k$ buckets:
 
 1. **Setup:** Allocate $k$ empty buckets $B_0, B_1, \dots, B_{k-1}$.

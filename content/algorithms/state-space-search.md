@@ -17,6 +17,8 @@ Unlike standard graph algorithms where the entire graph is stored in memory, a s
 
 ## Formal Representation
 
+![Step-by-step visualization of State space search](../../algorithms/gifs/state-space-search.gif)
+
 A state-space problem is defined by the tuple $\langle S, A, \text{Actions}(s), \text{Result}(s, a), \text{Cost}(s, a), s_0, G \rangle$:
 
 - **$S$:** The set of all valid problem states.

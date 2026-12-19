@@ -15,6 +15,8 @@ cover:
 
 ## How MLP Works
 
+![Step-by-step visualization of Meridian Lossless Packing](../../algorithms/gifs/meridian-lossless-packing.gif)
+
 PCM audio typically contains strong inter-channel and temporal correlations. MLP removes these redundancies reversibly before entropy coding:
 
 1. **Channel Decorrelation (Matrixing):** Stereo and multichannel streams are transformed via lossless integer matrices (such as mid-side $M = \lfloor (L + R)/2 \rfloor$, $S = L - R$) to reduce cross-channel redundancy.

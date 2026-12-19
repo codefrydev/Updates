@@ -15,6 +15,8 @@ The **Bron–Kerbosch algorithm** (published by Coenraad Bron and Joep Kerbosch 
 
 ## How It Works
 
+![Step-by-step visualization of Bron–Kerbosch algorithm](../../algorithms/gifs/bron-kerbosch-algorithm.gif)
+
 The algorithm maintains three disjoint vertex sets at each recursive call:
 - $R$: vertices in the current growing clique.
 - $P$: candidate vertices adjacent to every vertex in $R$ (not yet explored).

@@ -23,6 +23,8 @@ cover:
 
 ## Mathematical Properties
 
+![Step-by-step visualization of Unary coding](../../algorithms/gifs/unary-coding.gif)
+
 - **Optimality**: For strictly positive integers, unary coding is an optimal symbol-by-symbol prefix code for the dyadic geometric distribution:
   $$
   P(n) = 2^{-n}, \qquad n = 1, 2, 3, \dots

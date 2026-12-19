@@ -15,6 +15,8 @@ cover:
 
 ## Evaluation Strategies Compared
 
+![Step-by-step visualization of Lazy evaluation](../../algorithms/gifs/lazy-evaluation.gif)
+
 | Strategy | When Arguments Evaluate | Repeated Evaluations | Typical Languages |
 | :--- | :--- | :--- | :--- |
 | **Call-by-value** (eager / strict) | Immediately before function call | Once | C, C#, Java, Python |

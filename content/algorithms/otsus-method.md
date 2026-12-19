@@ -17,6 +17,8 @@ Mathematically, Otsu's method is a 1D discrete analogue of Fisher's discriminant
 
 ## Mathematical Formulation
 
+![Step-by-step visualization of Otsu's method](../../algorithms/gifs/otsus-method.gif)
+
 Let $P(i) = \frac{n_i}{N}$ be the normalized probability of intensity level $i \in \{0, \dots, L-1\}$, where $n_i$ is the pixel count at intensity $i$ and $N$ is the total number of pixels. For a candidate threshold $t$, the class probabilities are:
 
 $$\omega_0(t) = \sum_{i=0}^{t-1} P(i), \qquad \omega_1(t) = \sum_{i=t}^{L-1} P(i) = 1 - \omega_0(t)$$

@@ -15,6 +15,8 @@ cover:
 
 ## Formal Definition and Metrics
 
+![Step-by-step visualization of Affinity analysis](../../algorithms/gifs/affinity-analysis.gif)
+
 Let $I = \{i_1, i_2, \dots, i_m\}$ be a universe of items and $T = \{t_1, t_2, \dots, t_N\}$ be a multiset of transactions, where each transaction $t_k \subseteq I$. An association rule is an implication $X \Rightarrow Y$ where $X, Y \subseteq I$ and $X \cap Y = \emptyset$.
 
 Three core metrics evaluate the strength and statistical significance of a rule:

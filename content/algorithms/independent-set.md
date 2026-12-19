@@ -20,6 +20,8 @@ $$\forall u, v \in S, \quad \{u, v\} \notin E$$
 
 ## Fundamental Dualities
 
+![Step-by-step visualization of Independent set](../../algorithms/gifs/independent-set.gif)
+
 Independent sets are closely tied to other classic graph parameters:
 
 - **Clique in the complement**: $S$ is an independent set in $G$ if and only if $S$ is a clique in the complement graph $\overline{G}$.

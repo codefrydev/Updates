@@ -17,6 +17,8 @@ Note that this differs from the *longest palindromic subsequence* problem, where
 
 ## Naive Approaches vs. Manacher's Algorithm
 
+![Step-by-step visualization of Longest palindromic substring](../../algorithms/gifs/longest-palindromic-substring.gif)
+
 A brute-force check over all $\binom{n}{2}$ substrings takes $O(n^3)$ time. Expanding outward from each of the $2n - 1$ possible centers (each character for odd-length palindromes and each gap between characters for even-length palindromes) improves this to $O(n^2)$ time and $O(1)$ auxiliary space.
 
 **Manacher's algorithm** (1975) solves the problem in $O(n)$ time and $O(n)$ space by exploiting symmetry: when a palindrome is centered inside a larger previously discovered palindrome, its radius can be initialized from its mirror position rather than starting from $0$.

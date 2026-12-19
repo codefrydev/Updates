@@ -15,6 +15,8 @@ cover:
 
 ## Structure of the Monograph
 
+![Step-by-step visualization of The Art of Computer Programming](../../algorithms/gifs/the-art-of-computer-programming.gif)
+
 | Volume | Title | Core Topics |
 | --- | --- | --- |
 | Volume 1 | *Fundamental Algorithms* | Mathematical preliminaries, MIX/MMIX, linked lists, trees, dynamic storage allocation |

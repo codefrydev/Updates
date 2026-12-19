@@ -19,6 +19,8 @@ To solve a **maximum-weight** assignment problem, negate the cost matrix (or rep
 
 ## Primal–Dual Formulation
 
+![Step-by-step visualization of Hungarian algorithm](../../algorithms/gifs/hungarian-algorithm.gif)
+
 In bipartite graph terms, we have a complete bipartite graph $G = (S, T; E)$ with $\lvert S \rvert = n$, $\lvert T \rvert = m$, and edge weights $c_{ij}$. The algorithm maintains **vertex potentials** $u_i$ ($i \in S$) and $v_j$ ($j \in T$) satisfying **dual feasibility**:
 
 $$u_i + v_j \le c_{ij} \quad \forall i \in S, \; j \in T$$

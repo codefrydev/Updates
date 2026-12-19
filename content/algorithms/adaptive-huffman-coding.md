@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Adaptive Huffman coding](../../algorithms/gifs/adaptive-huffman-coding.gif)
+
 Both the encoder and decoder start with an identical initial tree containing a single special leaf node of weight $0$, called **NYT** (*Not Yet Transferred*, or the $0$-node).
 
 1. **Encoding a symbol $s$**:

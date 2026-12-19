@@ -15,6 +15,8 @@ cover:
 
 ## Codec Modes
 
+![Step-by-step visualization of OptimFROG](../../algorithms/gifs/optimfrog.gif)
+
 OptimFROG provides three compression modes:
 
 1. **Integer LPCM Lossless (`.ofr`)**: Bit-exact compression for standard PCM WAV audio (8- to 32-bit integer samples).

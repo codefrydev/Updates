@@ -15,6 +15,8 @@ The **Lee algorithm** (published by C. Y. Lee in 1961) is a breadth-first search
 
 ## How It Works
 
+![Step-by-step visualization of Lee algorithm](../../algorithms/gifs/lee-algorithm.gif)
+
 Given an $R \times C$ grid where cells are either traversable or blocked (obstacles/existing wires), the algorithm proceeds in three phases:
 
 1. **Wave Expansion (BFS):**

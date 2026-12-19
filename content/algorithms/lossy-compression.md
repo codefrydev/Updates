@@ -15,6 +15,8 @@ cover:
 
 ## Rate–Distortion Theory
 
+![Step-by-step visualization of Lossy compression](../../algorithms/gifs/lossy-compression.gif)
+
 Lossy compression is governed by **rate–distortion theory**, which characterizes the minimum bitrate $R(D)$ (in bits per symbol) required to represent a source without exceeding an expected distortion $D = \mathbb{E}[d(X, \hat{X})]$:
 
 $$R(D) = \min_{p(\hat{x} \mid x) :\, \mathbb{E}[d(X, \hat{X})] \le D} I(X; \hat{X})$$

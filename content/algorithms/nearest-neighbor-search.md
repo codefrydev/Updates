@@ -19,6 +19,8 @@ A direct generalization is **$k$-nearest neighbor ($k$-NN) search**, which retur
 
 ## Exact Methods
 
+![Step-by-step visualization of Nearest neighbor search](../../algorithms/gifs/nearest-neighbor-search.gif)
+
 ### Linear Scan
 
 The simplest approach computes $d(q, p)$ for every $p \in S$ and tracks the best candidate. This requires $O(D N)$ time per query and $O(1)$ auxiliary space. For Euclidean distance, comparing squared distances $\sum_{i=1}^D (q_i - p_i)^2$ avoids taking square roots while preserving order. Despite its simplicity, linear scan is cache-friendly and often outperforms tree indexes in high dimensions ($D \gtrsim 20$) due to the **curse of dimensionality**.

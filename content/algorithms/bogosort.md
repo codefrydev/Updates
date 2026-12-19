@@ -19,6 +19,8 @@ Two variants exist:
 
 ## Probabilistic Analysis
 
+![Step-by-step visualization of Bogosort](../../algorithms/gifs/bogosort.gif)
+
 For an array of $n$ distinct elements, there are $n!$ equally likely permutations, exactly $1$ of which is sorted. Each independent shuffle succeeds with probability $p = \frac{1}{n!}$.
 
 - The probability of finding the sorted permutation within $k$ independent shuffles is:

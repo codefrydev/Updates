@@ -15,6 +15,8 @@ A **Fenwick tree** (or **Binary Indexed Tree**, BIT) is an implicit tree stored 
 
 ## Index Arithmetic and Structure
 
+![Step-by-step visualization of Fenwick tree](../../algorithms/gifs/fenwick-tree.gif)
+
 Using 1-based indexing for an array $A[1..n]$, let $\operatorname{lsb}(i) = i \mathbin{\&} (-i)$ denote the value of the least significant set bit of $i$ (the largest power of $2$ dividing $i$). Each entry $F[i]$ of the Fenwick array stores the sum of the half-open range $(i - \operatorname{lsb}(i),\, i]$:
 
 $$

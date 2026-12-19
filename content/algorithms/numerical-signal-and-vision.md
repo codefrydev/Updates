@@ -15,6 +15,8 @@ Numerical and signal algorithms power scientific computing, graphics, audio/vide
 
 ## Linear Algebra & Arithmetic
 
+![Step-by-step visualization of Numerical, Signal Processing, and Computer Vision Algorithms](../../algorithms/gifs/numerical-signal-and-vision.gif)
+
 - **Matrix multiplication**: Standard `O(n³)` inner-product multiplication.
 - **Strassen algorithm**: Divide-and-conquer matrix multiplication in `O(n^2.807)`.
 - **Coppersmith–Winograd algorithm**: Asymptotically fast matrix multiplication bound.

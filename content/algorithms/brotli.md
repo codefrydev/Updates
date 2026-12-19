@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Brotli](../../algorithms/gifs/brotli.gif)
+
 Brotli divides an input stream into **meta-blocks** (up to $16\text{ MiB}$ each) and compresses each block using several coordinated techniques:
 
 1. **Predefined Static Dictionary ($\approx 120\text{ KiB}$):** Unlike Deflate, Brotli embeds over $13{,}000$ common words, phrases, and HTML/JS/CSS substrings along with $121$ word-transformation rules (such as capitalization, prefixing, and suffixing). Even short inputs benefit immediately without waiting for the sliding window to warm up.

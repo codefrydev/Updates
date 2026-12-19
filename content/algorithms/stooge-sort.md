@@ -15,6 +15,8 @@ cover:
 
 ## Algorithm
 
+![Step-by-step visualization of Stooge sort](../../algorithms/gifs/stooge-sort.gif)
+
 Given a subarray $A[l \dots r]$ of length $n = r - l + 1$:
 
 1. If $A[l] > A[r]$, swap $A[l]$ and $A[r]$.

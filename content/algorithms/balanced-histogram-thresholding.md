@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Balanced histogram thresholding](../../algorithms/gifs/balanced-histogram-thresholding.gif)
+
 Given a histogram $H[0 \dots L-1]$ (typically $L = 256$ for 8-bit grayscale images):
 
 1. **Initialize bounds**: Set the left pointer $i_s$ to the first non-zero bin and the right pointer $i_e$ to the last non-zero bin.

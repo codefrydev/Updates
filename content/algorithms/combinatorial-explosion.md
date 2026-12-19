@@ -15,6 +15,8 @@ cover:
 
 ## Common Growth Regimes
 
+![Step-by-step visualization of Combinatorial explosion](../../algorithms/gifs/combinatorial-explosion.gif)
+
 | Structure | Count for size $n$ | Example |
 | --- | --- | --- |
 | Pairwise links | $\binom{n}{2} = \dfrac{n(n-1)}{2}$ | All-to-all communication channels |

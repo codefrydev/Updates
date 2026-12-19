@@ -17,6 +17,8 @@ Classic examples include merge sort, quicksort, binary search (often categorized
 
 ## How It Works
 
+![Step-by-step visualization of Divide-and-conquer algorithm](../../algorithms/gifs/divide-and-conquer-algorithm.gif)
+
 Every divide-and-conquer algorithm follows three steps:
 
 1. **Divide**: Partition the input of size $n$ into $a \ge 1$ smaller subproblems, typically each of size $n / b$ (with $b > 1$).

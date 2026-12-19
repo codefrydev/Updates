@@ -15,6 +15,8 @@ cover:
 
 ## Core Algorithmic Pipeline
 
+![Step-by-step visualization of WavPack](../../algorithms/gifs/wavpack.gif)
+
 ### 1. Integer-Only Adaptive Decorrelation
 
 To guarantee deterministic, bit-exact reconstruction across all CPU architectures without floating-point rounding discrepancies, WavPack's entire prediction path uses **integer arithmetic**.

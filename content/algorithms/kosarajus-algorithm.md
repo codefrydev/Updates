@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Kosaraju's algorithm](../../algorithms/gifs/kosarajus-algorithm.gif)
+
 The algorithm exploits the fact that the **transpose graph** $G^T$ (obtained by reversing the direction of every edge in $G$) has the exact same strongly connected components as $G$:
 
 1. **First DFS (Post-order finishing stack)**: Perform a depth-first search on $G$. Whenever a vertex finishes exploring all of its outgoing neighbors, push it onto a stack $L$.

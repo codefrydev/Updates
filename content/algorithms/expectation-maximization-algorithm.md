@@ -15,6 +15,8 @@ The **Expectation–Maximization (EM) algorithm** (Dempster, Laird, Rubin, 1977)
 
 ## Two-Step Iteration
 
+![Step-by-step visualization of Expectation–maximization algorithm](../../algorithms/gifs/expectation-maximization-algorithm.gif)
+
 Starting from initial parameters $\boldsymbol{\theta}^{(0)}$, EM alternates until log-likelihood converges:
 
 1. **E-step (Expectation)**: Compute the posterior distribution over latent variables $q(\mathbf{Z}) = p(\mathbf{Z} \mid \mathbf{X}, \boldsymbol{\theta}^{(t)})$ and form the expected complete-data log-likelihood:

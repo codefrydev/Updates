@@ -17,6 +17,8 @@ Given a sample $x_1, \dots, x_n$ and an estimator $\hat{\theta} = f_n(x_1, \dots
 
 ## Mathematical Formulation
 
+![Step-by-step visualization of Jackknife resampling](../../algorithms/gifs/jackknife-resampling.gif)
+
 For each $i \in \{1, \dots, n\}$, define the $i$-th **jackknife replicate** by leaving out $x_i$:
 
 $$\hat{\theta}_{(i)} = f_{n-1}(x_1, \dots, x_{i-1}, x_{i+1}, \dots, x_n)$$

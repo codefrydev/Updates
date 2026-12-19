@@ -31,6 +31,8 @@ $$
 
 ## Common Universal Codes
 
+![Step-by-step visualization of Universal code](../../algorithms/gifs/universal-code.gif)
+
 | Code | Codeword Length $\ell(n)$ for $n \ge 1$ | Asymptotically Optimal? | Key Property |
 | --- | --- | --- | --- |
 | **Elias gamma ($\gamma$)** | $2\lfloor \log_2 n \rfloor + 1$ | No ($c = 2$) | Simple; best for small integers ($n \le 15$) |

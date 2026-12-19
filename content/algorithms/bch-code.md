@@ -15,6 +15,8 @@ cover:
 
 ## Construction
 
+![Step-by-step visualization of BCH code](../../algorithms/gifs/bch-code.gif)
+
 Let $q$ be a prime power and choose positive integers $m, n, d, c$ such that $2 \le d \le n$, $\gcd(n, q) = 1$, and $m$ is the multiplicative order of $q$ modulo $n$. Let $\alpha \in \mathrm{GF}(q^m)$ be a primitive $n$-th root of unity, and let $m_i(x) \in \mathrm{GF}(q)[x]$ denote the minimal polynomial of $\alpha^i$ over $\mathrm{GF}(q)$.
 
 The **generator polynomial** of the BCH code is:

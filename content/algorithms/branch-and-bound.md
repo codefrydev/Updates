@@ -15,6 +15,8 @@ cover:
 
 ## Core Mechanism
 
+![Step-by-step visualization of Branch and bound](../../algorithms/gifs/branch-and-bound.gif)
+
 Given a minimization problem $\min_{x \in S} f(x)$ over a feasible set $S$ (maximization is equivalent via minimizing $-f(x)$), a branch-and-bound algorithm maintains a global **incumbent** upper bound $B = f(x_{\text{best}})$ (initialized to $+\infty$ or a heuristic solution's cost) and relies on three operations on any subproblem node $I$ representing a subset $S_I \subseteq S$:
 
 1. **Branch ($\text{branch}(I)$):** Partition $S_I$ into two or more smaller subproblems $I_1, I_2, \dots, I_k$ whose union covers $S_I$.

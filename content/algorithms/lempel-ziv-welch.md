@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Lempel–Ziv–Welch](../../algorithms/gifs/lempel-ziv-welch.gif)
+
 ### Encoding
 
 1. Initialize the dictionary with all single-symbol strings (for 8-bit bytes, codes `0`–`255`).

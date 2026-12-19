@@ -15,6 +15,8 @@ Understanding core **Algorithm design** paradigms helps classify new problems an
 
 ## Core Design Paradigms
 
+![Step-by-step visualization of Algorithm Design Paradigms and Foundations](../../algorithms/gifs/paradigms-and-foundations.gif)
+
 - **Divide-and-conquer algorithm**: Splits a problem into independent subproblems, solves recursively, and combines results (e.g., Merge sort, FFT).
 - **Dynamic programming**: Solves overlapping subproblems once and stores results via memoization or tabulation.
 - **Greedy algorithm**: Makes locally optimal choices at each step (optimal when greedy-choice and optimal-substructure properties hold).

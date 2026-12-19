@@ -15,6 +15,8 @@ cover:
 
 ## Stream and Frame Structure
 
+![Step-by-step visualization of FLAC](../../algorithms/gifs/flac.gif)
+
 A FLAC bitstream begins with the 4-byte magic signature `fLaC`, followed by metadata blocks (`STREAMINFO`, seek tables, Vorbis comments, cover art) and a sequence of independently decodable **frames**:
 
 - **Frame header**: Starts with a sync code (`0xFFF8`–`0xFFF9`), followed by block size, sample rate, channel assignment, bit depth, and frame/sample index.

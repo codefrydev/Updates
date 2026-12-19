@@ -15,6 +15,8 @@ cover:
 
 ## Mathematical Derivation
 
+![Step-by-step visualization of CORDIC](../../algorithms/gifs/cordic.gif)
+
 Rotating a 2D vector $(x_i, y_i)^T$ by an elementary angle $\sigma_i \gamma_i$ ($\sigma_i \in \{+1, -1\}$) gives:
 
 $$

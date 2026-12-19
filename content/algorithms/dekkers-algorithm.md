@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Dekker's algorithm](../../algorithms/gifs/dekkers-algorithm.gif)
+
 Two threads, $P_0$ and $P_1$, share three variables:
 - `wantsToEnter[0]` and `wantsToEnter[1]`: booleans initialized to `false`, indicating intent to enter the critical section.
 - `turn`: an integer ($0$ or $1$) breaking ties when both threads contend simultaneously.

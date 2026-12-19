@@ -15,6 +15,8 @@ The **Lempel–Ziv–Markov chain algorithm** (**LZMA**) is a lossless data comp
 
 ## Architecture Overview
 
+![Step-by-step visualization of Lempel–Ziv–Markov chain algorithm](../../algorithms/gifs/lempel-ziv-markov-chain-algorithm.gif)
+
 LZMA pairs two stages:
 
 1. **LZ77-style dictionary matching:** Searches a sliding window (up to 4 GB) using hash chains, binary trees, or Patricia trees, and tracks the four most recent match distances (`rep0`–`rep3`) so repeated offsets can be coded compactly.

@@ -17,6 +17,8 @@ cover:
 
 ## Block Format Overview
 
+![Step-by-step visualization of S3 Texture Compression](../../algorithms/gifs/s3-texture-compression.gif)
+
 | Format | Direct3D | Block Size | Bits/Pixel | Ratio (vs. 32-bit RGBA) | Best Suited For |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **DXT1** | BC1 | 64 bits | 4 bpp | 8:1 (6:1 vs. 24-bit RGB) | Opaque RGB or 1-bit punch-through alpha |

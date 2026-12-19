@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Alpha–beta pruning](../../algorithms/gifs/alpha-beta-pruning.gif)
+
 Minimax alternates between a **maximizing** player (trying to maximize the evaluation score) and a **minimizing** player (trying to minimize it). Alpha–beta pruning tracks two bounds along the current search path:
 
 - **$\alpha$**: the best (highest) score the maximizing player is already guaranteed along the path to the root. Initially $\alpha = -\infty$.

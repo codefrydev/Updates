@@ -19,6 +19,8 @@ cover:
 
 ## How Greedy Best-First Search Works
 
+![Step-by-step visualization of Best-first search](../../algorithms/gifs/best-first-search.gif)
+
 1. Insert the `start` node into a min-priority queue with priority $h(\text{start})$ and mark it visited.
 2. While the priority queue is non-empty:
    - Pop the node $u$ with the smallest $h(u)$.

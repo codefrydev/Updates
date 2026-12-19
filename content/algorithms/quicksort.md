@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Quicksort](../../algorithms/gifs/quicksort.gif)
+
 1. **Choose a pivot** element from the subarray (e.g., median-of-three or random pivot to avoid worst-case $O(n^2)$ on already-sorted input).
 2. **Partition** the subarray so elements $\le \text{pivot}$ are on the left and elements $\ge \text{pivot}$ are on the right.
 3. **Recurse** on the left and right partitions (switching to insertion sort for tiny subarrays, or bounding recursion depth as in **Introsort**).

@@ -15,6 +15,8 @@ cover:
 
 ## Numeric Delta Encoding
 
+![Step-by-step visualization of Delta encoding](../../algorithms/gifs/delta-encoding.gif)
+
 Given a sequence $x_0, x_1, \dots, x_{n-1}$, the first-order delta sequence is:
 
 $$d_i = \begin{cases} x_0 & i = 0 \cr x_i - x_{i-1} & i > 0 \end{cases}$$

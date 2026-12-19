@@ -15,6 +15,8 @@ The **Coppersmith–Winograd algorithm**, introduced by Don Coppersmith and Shmu
 
 ## Core Idea: Bilinear Tensor Rank and Laser Method
 
+![Step-by-step visualization of Coppersmith–Winograd algorithm](../../algorithms/gifs/coppersmith-winograd-algorithm.gif)
+
 Matrix multiplication of an $n \times n$ pair $(A, B)$ is a bilinear map whose algebraic complexity is governed by the **tensor rank** of the $n \times n \times n$ matrix multiplication tensor $\langle n, n, n \rangle$.
 
 - **Strassen's Construction:** Decomposes $\langle 2, 2, 2 \rangle$ into rank 7 instead of 8, giving $\omega \le \log_2 7$.

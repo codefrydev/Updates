@@ -18,6 +18,8 @@ A **$k$-d tree** (short for *$k$-dimensional tree*) is a space-partitioning bina
 
 ## Construction
 
+![Step-by-step visualization of K-d tree](../../algorithms/gifs/k-d-tree.gif)
+
 A balanced $k$-d tree is built recursively from a static point set:
 
 1. Select the split axis at depth $d$ as $\text{axis} = d \bmod k$ (or choose the axis with the largest spread).

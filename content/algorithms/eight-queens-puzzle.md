@@ -17,6 +17,8 @@ Solutions exist for all natural numbers $n \ge 1$ except $n = 2$ and $n = 3$. Fo
 
 ## How Backtracking Solves It
 
+![Step-by-step visualization of Eight queens puzzle](../../algorithms/gifs/eight-queens-puzzle.gif)
+
 Naive enumeration of all $\binom{64}{8} \approx 4.43 \times 10^9$ placements is wasteful. Placing exactly one queen per row reduces the search space to permutations, and **depth-first backtracking** prunes invalid partial boards immediately:
 
 1. Process the board one row $r \in \{0, \dots, n - 1\}$ at a time.

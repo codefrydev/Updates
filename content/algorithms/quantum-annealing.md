@@ -15,6 +15,8 @@ cover:
 
 ## Mathematical Formulation
 
+![Step-by-step visualization of Quantum annealing](../../algorithms/gifs/quantum-annealing.gif)
+
 A target optimization problem over spins $s_i \in \{-1, +1\}$ is encoded in a diagonal problem Hamiltonian:
 
 $$H_P = -\sum_{i < j} J_{ij} \sigma_i^z \sigma_j^z - \sum_i h_i \sigma_i^z.$$

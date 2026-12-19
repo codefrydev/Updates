@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Merge Sort](../../algorithms/gifs/merge-sort.gif)
+
 1. **Divide**: Split the array of length $n$ into two halves of size $\lfloor n/2 \rfloor$ and $\lceil n/2 \rceil$.
 2. **Conquer**: Recursively sort each half (base case: length $\le 1$).
 3. **Combine (Merge)**: Merge the two sorted halves in linear time $O(n)$ by repeatedly taking the smaller front element (breaking ties in favor of the left half to preserve stability).

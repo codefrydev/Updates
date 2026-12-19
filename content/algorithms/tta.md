@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of TTA](../../algorithms/gifs/tta.gif)
+
 A TTA encoder processes independent fixed-duration frames (typically $\approx 1.0448\text{ s}$ per frame, protected by CRC-32 checksums and indexed by a frame seek table) through three lossless stages:
 
 1. **Channel Decorrelation**:  

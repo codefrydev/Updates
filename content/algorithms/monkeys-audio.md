@@ -15,6 +15,8 @@ cover:
 
 ## How Monkey's Audio Works
 
+![Step-by-step visualization of Monkey's Audio](../../algorithms/gifs/monkeys-audio.gif)
+
 Monkey's Audio achieves high compression ratios by stacking decorrelation, adaptive filtering, and entropy coding:
 
 1. **Stereo Mid–Side Decorrelation:** Left ($L$) and right ($R$) channels are reversibly transformed into a mid/average channel $X$ and a side/difference channel $Y$:

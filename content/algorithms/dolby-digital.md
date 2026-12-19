@@ -15,6 +15,8 @@ cover:
 
 ## Core Coding Pipeline
 
+![Step-by-step visualization of Dolby Digital](../../algorithms/gifs/dolby-digital.gif)
+
 AC-3 achieves roughly $10:1$ to $12:1$ compression by exploiting both temporal/spectral redundancy and human auditory masking:
 
 1. **Framing & Synchronization**: Audio is segmented into frames of $1536$ PCM samples per channel ($32\text{ ms}$ at $48\text{ kHz}$). Each frame begins with a `0x0B77` syncword, sample-rate/frame-size header, and metadata (dialog normalization, dynamic range control, downmix coefficients).

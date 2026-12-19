@@ -15,6 +15,8 @@ cover:
 
 ## Mathematical Idea
 
+![Step-by-step visualization of Golden-section search](../../algorithms/gifs/golden-section-search.gif)
+
 Unlike root-finding (where two points of opposite sign bracket a zero), bracketing a minimum requires **three** points $a < c < b$ such that $f(c) \le f(a)$ and $f(c) \le f(b)$.
 
 To shrink $[a, b]$ while keeping a symmetric, scale-invariant layout:

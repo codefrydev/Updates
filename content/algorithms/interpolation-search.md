@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Interpolation search](../../algorithms/gifs/interpolation-search.gif)
+
 Given a sorted array $A$ and a target value $x$ within $[A[\text{low}], A[\text{high}]]$:
 
 1. If $A[\text{low}] = A[\text{high}]$, check whether $A[\text{low}] = x$ and return `low` or `-1` (preventing division by zero).

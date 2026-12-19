@@ -19,6 +19,8 @@ While sorting the entire collection solves selection in $\Theta(n \log n)$ time,
 
 ## Core Approaches
 
+![Step-by-step visualization of Selection algorithm](../../algorithms/gifs/selection-algorithm.gif)
+
 ### 1. Quickselect (Hoare, 1961)
 Quickselect applies Quicksort's partitioning around a randomly chosen pivot $p$, splitting the array into elements $< p$ ($L$) and elements $\ge p$ ($R$), then recurses into **only one** side:
 - If $k < \lvert L \rvert$, recurse on $L$.

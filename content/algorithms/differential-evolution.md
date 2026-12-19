@@ -15,6 +15,8 @@ cover:
 
 ## How DE/rand/1/bin Works
 
+![Step-by-step visualization of Differential evolution](../../algorithms/gifs/differential-evolution.gif)
+
 DE maintains a population of $NP \ge 4$ candidate vectors $\mathbf{x} \in \mathbb{R}^n$ and evolves them over generations using three hyperparameters:
 - **Population size** $NP \ge 4$ (commonly $5n$ to $10n$).
 - **Differential weight** $F \in (0, 2]$ (typically $0.5\text{--}0.9$), scaling the step size of vector differences.

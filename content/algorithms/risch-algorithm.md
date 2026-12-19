@@ -19,6 +19,8 @@ Unlike heuristic table-lookup integrators, the Risch algorithm reformulates inte
 
 ## Theoretical Foundation: Liouville's Theorem
 
+![Step-by-step visualization of Risch algorithm](../../algorithms/gifs/risch-algorithm.gif)
+
 The algorithm rests on **Liouville's theorem** (1835) on elementary integrals. Let $(K, \prime)$ be a differential field of functions with constant subfield $C = \{c \in K : c' = 0\}$. If $f \in K$ has an antiderivative $g$ in some elementary extension of $K$, then $g$ must have the form:
 
 $$g = v + \sum_{i=1}^{m} c_i \ln(u_i)$$

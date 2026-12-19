@@ -15,6 +15,8 @@ The **token bucket** is a rate-limiting, traffic-policing, and traffic-shaping a
 
 ## How It Works
 
+![Step-by-step visualization of Token bucket](../../algorithms/gifs/token-bucket.gif)
+
 The algorithm models a bucket with maximum capacity $b$ (in tokens, where one token typically represents one request or one byte) that refills at a steady rate $r$ tokens per second:
 
 1. **Refill**: Tokens accumulate at rate $r$, capped at the bucket capacity $b$. Any tokens generated while the bucket is full are discarded.

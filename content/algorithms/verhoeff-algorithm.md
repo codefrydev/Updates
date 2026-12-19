@@ -15,6 +15,8 @@ The **Verhoeff algorithm**, published by Jacobus Verhoeff in 1969, is a decimal 
 
 ## Mathematical Foundation
 
+![Step-by-step visualization of Verhoeff algorithm](../../algorithms/gifs/verhoeff-algorithm.gif)
+
 The algorithm maps the decimal digits $\{0, \dots, 9\}$ to the 10 elements of $D_5$ (the symmetry group of a regular pentagon) and uses three precomputed lookup tables:
 
 1. **Multiplication table $d(j, k)$:** The $10 \times 10$ Cayley table of $D_5$. Because $D_5$ is non-commutative ($d(j, k) \neq d(k, j)$ in general), adjacent transpositions produce different checksums.

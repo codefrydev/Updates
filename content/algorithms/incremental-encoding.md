@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Incremental encoding](../../algorithms/gifs/incremental-encoding.gif)
+
 Given a lexicographically sorted sequence of strings $s_0, s_1, \dots, s_{n-1}$, define $p_0 = 0$, and for each $i \ge 1$:
 
 $$p_i = \max \{ k \ge 0 : s_{i-1}[0 \dots k-1] = s_i[0 \dots k-1] \}$$

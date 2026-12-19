@@ -17,6 +17,8 @@ The name historically refers to two closely related 1948–1949 methods: Claude 
 
 ## How Fano's Algorithm Works
 
+![Step-by-step visualization of Shannon–Fano coding](../../algorithms/gifs/shannon-fano-coding.gif)
+
 Given a set of $n$ symbols with probabilities or frequency counts:
 
 1. **Sort** the symbols in descending order of frequency (most frequent first).

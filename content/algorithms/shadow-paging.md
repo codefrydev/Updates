@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Shadow paging](../../algorithms/gifs/shadow-paging.gif)
+
 Storage is divided into fixed-size **pages** (typically $4\text{ KiB}$ to $64\text{ KiB}$). A **page table** maps each logical page ID to a physical block address on disk.
 
 During a transaction, the system maintains two page tables:

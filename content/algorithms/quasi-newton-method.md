@@ -15,6 +15,8 @@ A **quasi-Newton method** is an iterative algorithm for finding zeros of a vecto
 
 ## The Secant Equation and Update Schemes
 
+![Step-by-step visualization of Quasi-Newton method](../../algorithms/gifs/quasi-newton-method.gif)
+
 Given a quadratic model around $x_k$:
 
 $$f(x_k + p) \approx f(x_k) + \nabla f(x_k)^\top p + \frac{1}{2} p^\top B_k p,$$

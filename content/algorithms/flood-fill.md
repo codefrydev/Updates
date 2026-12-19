@@ -15,6 +15,8 @@ cover:
 
 ## Connectivity and Variants
 
+![Step-by-step visualization of Flood fill](../../algorithms/gifs/flood-fill.gif)
+
 - **4-way connectivity**: Neighbors share an edge: $(x \pm 1, y)$ and $(x, y \pm 1)$.
 - **8-way connectivity**: Neighbors also include diagonals: $(x \pm 1, y \pm 1)$.
 - **Boundary fill**: Fills outward until reaching a specified border color rather than matching a single interior target color.

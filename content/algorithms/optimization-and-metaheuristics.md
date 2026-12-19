@@ -15,6 +15,8 @@ cover:
 
 ## Continuous & Gradient-Based Optimization
 
+![Step-by-step visualization of Optimization and Metaheuristics](../../algorithms/gifs/optimization-and-metaheuristics.gif)
+
 - **Gradient descent** / **Gradient method**: First-order iterative step along the negative gradient.
 - **Nonlinear conjugate gradient method**: Improves convergence on quadratic-like landscapes without storing a Hessian.
 - **Newton's method**: Second-order root-finding and optimization using the Hessian.

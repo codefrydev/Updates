@@ -17,6 +17,8 @@ cover:
 
 ## Algorithm R (Vitter / Waterman)
 
+![Step-by-step visualization of Reservoir sampling](../../algorithms/gifs/reservoir-sampling.gif)
+
 The simplest and most widely used method is **Algorithm R**, which processes every item in $O(1)$ time and $O(n)$ total time:
 
 1. Store the first $k$ items $x_1, \dots, x_k$ directly in the reservoir $R[0 \dots k-1]$.

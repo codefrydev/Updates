@@ -15,6 +15,8 @@ The **nearest neighbour algorithm** is a greedy constructive heuristic for the *
 
 ## Algorithm
 
+![Step-by-step visualization of Nearest neighbour algorithm](../../algorithms/gifs/nearest-neighbour-algorithm.gif)
+
 Given a weighted graph $G = (V, E)$ with $N = \lvert V \rvert$ vertices and a starting vertex $s \in V$:
 
 1. Mark all vertices as unvisited, and set the current vertex $u \leftarrow s$. Mark $s$ as visited.

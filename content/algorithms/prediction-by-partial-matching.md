@@ -17,6 +17,8 @@ A bounded model with maximum context length $n$ is denoted **PPM($n$)**, while *
 
 ## How PPM Works
 
+![Step-by-step visualization of Prediction by partial matching](../../algorithms/gifs/prediction-by-partial-matching.gif)
+
 Given a maximum order $n$, PPM maintains frequency counts for contexts of length $k = n, n-1, \dots, 0$:
 
 1. **Longest Context Lookup**: Start at order $k = n$ using the last $n$ symbols as the context.

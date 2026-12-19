@@ -17,6 +17,8 @@ In the **permutation flow-shop scheduling problem** ($F_m \mid \text{prmu} \mid 
 
 ## Makespan Formulation
 
+![Step-by-step visualization of Flow shop scheduling](../../algorithms/gifs/flow-shop-scheduling.gif)
+
 For a job permutation $\pi$, the completion time $C(\pi_k, i)$ of the $k$-th job on machine $i$ satisfies the dynamic programming recurrence (with $C(\pi_0, i) = C(\pi_k, 0) = 0$):
 
 $$

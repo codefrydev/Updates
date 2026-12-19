@@ -17,6 +17,8 @@ Las Vegas algorithms were introduced by László Babai in 1979 as a counterpart 
 
 ## Las Vegas vs. Monte Carlo
 
+![Step-by-step visualization of Las Vegas algorithm](../../algorithms/gifs/las-vegas-algorithm.gif)
+
 | Property | Las Vegas Algorithm | Monte Carlo Algorithm |
 | :--- | :--- | :--- |
 | Output correctness | Always correct (if a solution is returned) | May be incorrect with small probability |

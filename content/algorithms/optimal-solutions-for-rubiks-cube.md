@@ -15,6 +15,8 @@ Finding **optimal solutions for the Rubik's Cube** means computing the shortest 
 
 ## Turn Metrics and God's Number
 
+![Step-by-step visualization of Optimal solutions for Rubik's Cube](../../algorithms/gifs/optimal-solutions-for-rubiks-cube.gif)
+
 In Singmaster notation, $U, D, L, R, F, B$ denote $90^\circ$ clockwise turns of the Up, Down, Left, Right, Front, and Back faces; `'` denotes a $90^\circ$ counterclockwise turn; and `2` denotes a $180^\circ$ half-turn.
 
 - **Half-Turn Metric (HTM / FTM)**: Any outer-face turn ($90^\circ$ or $180^\circ$) counts as $1$ move. In 2010, Rokicki, Kociemba, Davidson, and Dethridge proved that **God's number** (the diameter of the cube's Cayley graph in HTM) is **$20$**.

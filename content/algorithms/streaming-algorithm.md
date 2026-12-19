@@ -15,6 +15,8 @@ A **streaming algorithm** processes a sequence of data items arriving one at a t
 
 ## Stream Models
 
+![Step-by-step visualization of Streaming algorithm](../../algorithms/gifs/streaming-algorithm.gif)
+
 - **Cash register model:** Updates are increments $\langle i, c \rangle$ with $c > 0$ to a frequency vector $\mathbf{a} = (a_1, \dots, a_m)$.
 - **Turnstile model:** Updates $\langle i, c \rangle$ may be positive or negative (insertions and deletions). In the *strict turnstile* model, $a_i \ge 0$ holds at all times.
 - **Sliding window model:** Queries are evaluated only over the most recent $W$ items in the stream.

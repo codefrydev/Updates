@@ -17,6 +17,8 @@ Coined by Fred Glover in 1986, the term reflects a procedure that sits *above* d
 
 ## Core Principles
 
+![Step-by-step visualization of Metaheuristic](../../algorithms/gifs/metaheuristic.gif)
+
 Every effective metaheuristic balances two competing forces:
 
 - **Diversification (Exploration):** Probing unvisited regions of the search space to escape local optima.

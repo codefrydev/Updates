@@ -21,6 +21,8 @@ $$f(\mathbf{x}) = \frac{1}{2}\mathbf{x}^\top \mathbf{A}\mathbf{x} - \mathbf{x}^\
 
 ## Why Conjugate Directions?
 
+![Step-by-step visualization of Gradient method](../../algorithms/gifs/gradient-method.gif)
+
 Standard steepest (gradient) descent moves along the residual $\mathbf{r}_k = \mathbf{b} - \mathbf{A}\mathbf{x}_k = -\nabla f(\mathbf{x}_k)$, which can zig-zag slowly across ill-conditioned valleys. Instead, CG generates a sequence of search directions $\{\mathbf{p}_0, \mathbf{p}_1, \dots\}$ that are mutually **$\mathbf{A}$-conjugate** (orthogonal under the $\mathbf{A}$-inner product):
 
 $$\mathbf{p}_i^\top \mathbf{A} \mathbf{p}_j = 0 \quad \text{for all } i \neq j$$

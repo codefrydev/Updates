@@ -15,6 +15,8 @@ The **cutting-plane method** is an iterative optimization technique that refines
 
 ## Cutting Planes for Integer Programming (Gomory's Cut)
 
+![Step-by-step visualization of Cutting-plane method](../../algorithms/gifs/cutting-plane-method.gif)
+
 Consider an integer linear program (ILP) in standard form:
 
 $$

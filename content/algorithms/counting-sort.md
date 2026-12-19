@@ -17,6 +17,8 @@ Because it does not compare elements against each other, counting sort bypasses 
 
 ## How Counting Sort Works
 
+![Step-by-step visualization of Counting Sort](../../algorithms/gifs/counting-sort.gif)
+
 1. **Count Frequencies:** Allocate an integer array `count` of length $k + 1$ initialized to $0$. Scan the input and increment `count[key(item)]` for each item.
 2. **Prefix Sums:** Replace each entry with its cumulative sum:
    $$\text{count}[j] \leftarrow \sum_{i=0}^{j} \text{count}[i]$$

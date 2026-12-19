@@ -15,6 +15,8 @@ The **Nelder–Mead method** (also called the **downhill simplex method** or **a
 
 ## How the Algorithm Works
 
+![Step-by-step visualization of Nelder–Mead method](../../algorithms/gifs/nelder-mead-method.gif)
+
 In $n$ dimensions, the method maintains a **simplex** of $n + 1$ vertices $\mathbf{x}_1, \mathbf{x}_2, \dots, \mathbf{x}_{n+1}$ (a triangle in 2D, a tetrahedron in 3D). Standard parameters are:
 - Reflection: $\alpha = 1$
 - Expansion: $\gamma = 2$

@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Ant colony optimization algorithms](../../algorithms/gifs/ant-colony-optimization-algorithms.gif)
+
 Each iteration of ACO consists of two main phases: **stochastic solution construction** and **pheromone update**.
 
 ### 1. Edge Selection (State Transition)

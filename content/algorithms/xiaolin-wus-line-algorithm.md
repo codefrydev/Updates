@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Xiaolin Wu's line algorithm](../../algorithms/gifs/xiaolin-wus-line-algorithm.gif)
+
 Assume a shallow line where $\lvert \Delta y \rvert \le \lvert \Delta x \rvert$ and $x_0 < x_1$, with slope
 
 $$m = \frac{y_1 - y_0}{x_1 - x_0} \in [-1, 1].$$

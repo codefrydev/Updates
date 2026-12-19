@@ -17,6 +17,8 @@ Unlike Prediction by Partial Matching (PPM), which backs off to shorter contiguo
 
 ## Core Architecture
 
+![Step-by-step visualization of PAQ](../../algorithms/gifs/paq.gif)
+
 Every bit $y \in \{0, 1\}$ is processed through a four-stage pipeline:
 
 1. **Context Models**: Multiple independent models hash different features of the preceding data—contiguous $n$-grams, sparse contexts (non-adjacent bytes), word-level $n$-grams, 2D row-stride contexts (images/tables), and format-specific models—to look up an 8-bit state representing the local bit history $(n_0, n_1)$. Each state maps to a bit probability $P_i(1)$.

@@ -17,6 +17,8 @@ Standard bubble sort moves large elements ("rabbits") to the end in a single pas
 
 ## How It Works
 
+![Step-by-step visualization of Cocktail shaker sort](../../algorithms/gifs/cocktail-shaker-sort.gif)
+
 Maintain active bounds $[\text{left}, \text{right}]$ initialized to $[0, n - 1]$:
 
 1. **Forward pass** ($\text{left} \to \text{right}$): Compare adjacent pairs $(A[i], A[i + 1])$ and swap if $A[i] > A[i + 1]$. Record the index of the last swap; everything to the right of it is already sorted, so tighten $\text{right}$ to that index. If no swaps occurred, the array is sorted.

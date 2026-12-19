@@ -17,6 +17,8 @@ Two blocks can share at most one vertex—an **articulation point** (or **cut ve
 
 ## Hopcroft–Tarjan DFS Algorithm
 
+![Step-by-step visualization of Biconnected component](../../algorithms/gifs/biconnected-component.gif)
+
 John Hopcroft and Robert Tarjan (1973) showed how to find all biconnected components and articulation points in a single depth-first search (DFS) pass by tracking two integer values per vertex $u$:
 
 - **Discovery time** $\mathrm{tin}[u]$: the step counter when $u$ is first visited.

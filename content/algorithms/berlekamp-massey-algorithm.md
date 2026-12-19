@@ -15,6 +15,8 @@ The **Berlekamp–Massey algorithm** (Elwyn Berlekamp, 1968; James Massey, 1969)
 
 ## Problem Formulation
 
+![Step-by-step visualization of Berlekamp–Massey algorithm](../../algorithms/gifs/berlekamp-massey-algorithm.gif)
+
 Given a sequence $S_0, S_1, \dots, S_{N-1} \in \mathbb{F}$, we seek the smallest non-negative integer $L$ (the linear complexity) and coefficients $C_1, \dots, C_L \in \mathbb{F}$ forming $C(x) = 1 + C_1 x + \dots + C_L x^L$ such that:
 
 $$S_n + \sum_{i=1}^{L} C_i S_{n-i} = 0 \qquad \text{for all } L \le n \le N - 1$$

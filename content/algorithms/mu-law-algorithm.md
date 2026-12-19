@@ -15,6 +15,8 @@ The **$\mu$-law algorithm** (**mu-law**, standardized as **PCMU** in **ITU-T G.7
 
 ## Mathematical Formulation
 
+![Step-by-step visualization of Μ-law algorithm](../../algorithms/gifs/mu-law-algorithm.gif)
+
 ### Continuous Form
 
 For a normalized input $x \in [-1, 1]$ and standard parameter $\mu = 255$, $\mu$-law compression is defined as:

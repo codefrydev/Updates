@@ -15,6 +15,8 @@ The **Calkin–Wilf tree** is an infinite binary tree whose vertices are in one-
 
 ## Tree Structure
 
+![Step-by-step visualization of Calkin–Wilf tree](../../algorithms/gifs/calkin-wilf-tree.gif)
+
 The tree is rooted at $\frac{1}{1}$. Every vertex $\frac{a}{b}$ (with $\gcd(a, b) = 1$) has two children:
 
 - **Left child** ($< 1$): $\dfrac{a}{a + b}$

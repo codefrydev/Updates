@@ -25,11 +25,11 @@ Desktop.ini
 # .vscode/
 # .idea/
 
-# .NET — GenerateCovers tool (build / publish artifacts)
-tools/GenerateCovers/bin/
-tools/GenerateCovers/obj/
-tools/GenerateCovers/out/
-tools/GenerateCovers/publish-test/
+# .NET — tools (build / publish artifacts)
+tools/*/bin/
+tools/*/obj/
+tools/*/out/
+tools/*/publish-test/
 
 # Logs & temp
 *.log

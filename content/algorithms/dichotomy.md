@@ -19,6 +19,8 @@ In computer science and numerical analysis, dichotomy is the structural principl
 
 ## Algorithmic Applications
 
+![Step-by-step visualization of Dichotomy](../../algorithms/gifs/dichotomy.gif)
+
 - **Dichotomic Search (Binary Search)**: Given a sorted array of $n$ elements, comparing a target against the midpoint partitions the remaining search space into two disjoint halves, discarding one half per step in $O(\log n)$ time.
 - **Bisection Method**: Given a continuous function $f$ on $[a, b]$ with $f(a) \cdot f(b) < 0$, evaluating $f(m)$ at $m = (a + b) / 2$ determines which half-interval preserves the sign change. Reaching tolerance $\varepsilon > 0$ requires:
 

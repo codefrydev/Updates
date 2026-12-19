@@ -15,6 +15,8 @@ cover:
 
 ## External Memory Model
 
+![Step-by-step visualization of External sorting](../../algorithms/gifs/external-sorting.gif)
+
 In the standard external memory (I/O) model:
 - $N$ is the total number of records to sort.
 - $M$ is the number of records that fit in internal memory (RAM).

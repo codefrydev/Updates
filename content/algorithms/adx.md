@@ -15,6 +15,8 @@ cover:
 
 ## Key Characteristics
 
+![Step-by-step visualization of ADX](../../algorithms/gifs/adx.gif)
+
 - **Fixed-size 18-byte frames**: Each frame encodes **32** 16-bit PCM samples as 32 4-bit nibbles (16 bytes) plus a 2-byte scale factor (`~4.5:1` compression ratio).
 - **Predictor filter**: Uses a 2-tap second-order linear prediction filter derived from the cutoff frequency stored in the header.
 - **Sample-accurate looping**: The header stores loop start/end sample offsets and byte offsets, allowing seamless music loops without decoding glitches.

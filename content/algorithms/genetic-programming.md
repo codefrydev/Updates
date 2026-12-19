@@ -15,6 +15,8 @@ cover:
 
 ## Program Representation
 
+![Step-by-step visualization of Genetic programming](../../algorithms/gifs/genetic-programming.gif)
+
 In **tree-based GP** (popularized by John Koza):
 - **Internal nodes** are drawn from a **function set** $\mathcal{F}$ (e.g., $\{+, -, \times, \div, \sin, \text{if}\}$), each with a fixed arity.
 - **Leaf (terminal) nodes** are drawn from a **terminal set** $\mathcal{T}$ (e.g., input variables $\{x, y\}$ and random constants).

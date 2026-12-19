@@ -17,6 +17,8 @@ Because PSO uses only objective function evaluations and no gradients, it applie
 
 ## Algorithm
 
+![Step-by-step visualization of Particle swarm optimization](../../algorithms/gifs/particle-swarm-optimization.gif)
+
 Let $S$ be the number of particles in the swarm. Each particle $i \in \{1, \dots, S\}$ has:
 - A current position $\mathbf{x}_i \in \mathbb{R}^n$
 - A velocity vector $\mathbf{v}_i \in \mathbb{R}^n$

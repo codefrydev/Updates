@@ -15,6 +15,8 @@ cover:
 
 ## Why It Works
 
+![Step-by-step visualization of Bidirectional search](../../algorithms/gifs/bidirectional-search.gif)
+
 In a graph with uniform branching factor $b$ and shortest-path distance $d$ between $s$ and $t$:
 
 - A unidirectional breadth-first search explores roughly $O(b^d)$ vertices.

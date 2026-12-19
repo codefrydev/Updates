@@ -17,6 +17,8 @@ When the problem is unconstrained, SQP reduces to Newton's method for finding a 
 
 ## Problem Formulation
 
+![Step-by-step visualization of Sequential quadratic programming](../../algorithms/gifs/sequential-quadratic-programming.gif)
+
 Consider a general nonlinear program:
 
 $$

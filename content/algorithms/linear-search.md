@@ -15,6 +15,8 @@ cover:
 
 ## Variants
 
+![Step-by-step visualization of Linear search](../../algorithms/gifs/linear-search.gif)
+
 1. **Standard linear search:** Checks both the loop bound ($i < n$) and the equality condition ($L[i] = T$) on every iteration.
 2. **Sentinel linear search:** Places $T$ at the end of a mutable buffer ($L[n] = T$) so the loop only checks $L[i] = T$. Once the loop exits, a single check ($i < n$) determines whether $T$ was found in the original data. This halves the number of comparisons per iteration.
 3. **Ordered linear search:** If $L$ is sorted ($L_0 \le L_1 \le \dots \le L_{n-1}$), the search can terminate early as soon as $L[i] \ge T$.

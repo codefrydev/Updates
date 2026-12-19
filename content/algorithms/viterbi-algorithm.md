@@ -15,6 +15,8 @@ The **Viterbi algorithm**, introduced by Andrew Viterbi in 1967, is a dynamic pr
 
 ## Problem Formulation
 
+![Step-by-step visualization of Viterbi algorithm](../../algorithms/gifs/viterbi-algorithm.gif)
+
 Consider an HMM defined by:
 - A set of $N$ hidden states $S = \{0, 1, \dots, N - 1\}$.
 - Initial state probabilities $\pi_s = P(q_0 = s)$.

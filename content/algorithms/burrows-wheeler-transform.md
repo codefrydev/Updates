@@ -15,6 +15,8 @@ The **Burrows–Wheeler transform (BWT)** is a reversible block-sorting transfor
 
 ## How It Works
 
+![Step-by-step visualization of Burrows–Wheeler transform](../../algorithms/gifs/burrows-wheeler-transform.gif)
+
 ### Forward Transform
 
 Given an input string $S$ of length $n$:

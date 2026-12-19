@@ -17,6 +17,8 @@ Lossless compression works because real-world data exhibits statistical redundan
 
 ## Theoretical Limits
 
+![Step-by-step visualization of Lossless compression](../../algorithms/gifs/lossless-compression.gif)
+
 ### Shannon's Source Coding Theorem
 
 For a memoryless source emitting symbols $x_i$ with probability $p(x_i)$, the **Shannon entropy** $H(X)$ gives the fundamental lower bound on the average number of bits per symbol:

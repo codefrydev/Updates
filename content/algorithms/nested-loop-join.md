@@ -17,6 +17,8 @@ Unlike hash join or sort-merge join, nested loop join works with **arbitrary joi
 
 ## Variants and Complexity
 
+![Step-by-step visualization of Nested loop join](../../algorithms/gifs/nested-loop-join.gif)
+
 Let $\lvert R \rvert$ and $\lvert S \rvert$ be the tuple counts of $R$ and $S$, and $b_R, b_S$ be their disk block counts.
 
 | Variant | Mechanism | Time / I/O Complexity | Best Use Case |

@@ -15,6 +15,8 @@ A **flow network** is a directed graph $G = (V, E)$ with a nonnegative capacity 
 
 ## Formal Constraints
 
+![Step-by-step visualization of Flow network](../../algorithms/gifs/flow-network.gif)
+
 A feasible $s$–$t$ flow is a function $f : V \times V \to \mathbb{R}$ satisfying three axioms:
 
 1. **Capacity constraint**: $f(u, v) \le c(u, v)$ for all $u, v \in V$.

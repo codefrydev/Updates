@@ -19,6 +19,8 @@ A sequence $x_0, x_1, \dots, x_{n-1}$ is **bitonic** if it is either:
 
 ## How It Works
 
+![Step-by-step visualization of Bitonic sorter](../../algorithms/gifs/bitonic-sorter.gif)
+
 The standard formulation assumes the input length is a power of two, $n = 2^k$ (arbitrary lengths can be padded with sentinel values or handled via generalized half-cleaner splits).
 
 1. **Bitonic Split (Recombination Layer):** Given a bitonic sequence of length $2m$, compare each element $a_i$ in the first half with $a_{i+m}$ in the second half ($0 \le i < m$), swapping if they are out of order relative to the target direction. By Batcher's theorem, this produces two bitonic sequences of length $m$, where every element in the first half is $\le$ (for ascending) every element in the second half.

@@ -15,6 +15,8 @@ cover:
 
 ## Architecture
 
+![Step-by-step visualization of Zstandard](../../algorithms/gifs/zstandard.gif)
+
 Zstandard processes data in independent **frames** containing one or more **blocks** (raw, RLE, or compressed). Inside each compressed block, the data is split into two streams:
 
 ### 1. LZ77 Sequence Generation

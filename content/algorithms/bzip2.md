@@ -15,6 +15,8 @@ cover:
 
 ## Compression Pipeline
 
+![Step-by-step visualization of Bzip2](../../algorithms/gifs/bzip2.gif)
+
 During compression, each block passes through the following stages (decompression executes them in reverse):
 
 1. **Initial Run-Length Encoding (RLE1)**: Any run of $4$ to $255$ identical bytes is replaced by the first $4$ bytes followed by a repeat-count byte in $[0, 251]$.

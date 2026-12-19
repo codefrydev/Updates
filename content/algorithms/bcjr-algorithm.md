@@ -15,6 +15,8 @@ The **Bahl–Cocke–Jelinek–Raviv (BCJR) algorithm** (1974) is a **maximum a 
 
 ## How It Works
 
+![Step-by-step visualization of BCJR algorithm](../../algorithms/gifs/bcjr-algorithm.gif)
+
 Let $S_k$ denote the encoder state at time step $k \in \{0, \dots, N\}$, and let $y_1^N = (y_1, \dots, y_N)$ be the received noisy channel sequence. BCJR is a forward–backward dynamic programming algorithm over the trellis using three metrics:
 
 - **Forward metric**: $\alpha_k(s) = P(S_k = s,\, y_1^k)$

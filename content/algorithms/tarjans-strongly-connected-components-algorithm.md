@@ -15,6 +15,8 @@ cover:
 
 ## How It Works
 
+![Step-by-step visualization of Tarjan's strongly connected components algorithm](../../algorithms/gifs/tarjans-strongly-connected-components-algorithm.gif)
+
 During DFS, vertices are visited and pushed onto an active stack $S$ (not the recursion call stack). Each vertex $v$ maintains two integers and one boolean flag:
 
 - `index[v]`: The discovery timestamp assigned when $v$ is first visited.

@@ -13,6 +13,8 @@ cover:
 
 **Depth-first search (DFS)** explores a graph or tree by following each branch as far as possible before backtracking.
 
+![Step-by-step visualization of Depth-First Search (DFS)](../../algorithms/gifs/depth-first-search.gif)
+
 ## Properties & Complexity
 
 - **Time complexity**: $O(\lvert V \rvert + \lvert E \rvert)$ using an adjacency list.

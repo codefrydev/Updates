@@ -15,6 +15,8 @@ cover:
 
 ## Mathematical Basis
 
+![Step-by-step visualization of Booth's multiplication algorithm](../../algorithms/gifs/booths-multiplication-algorithm.gif)
+
 Any contiguous block of $k$ ones in a binary multiplier—say from bit position $j$ down to $i$—can be rewritten as a difference of two powers of two:
 
 $$\sum_{m=i}^{j} 2^m = 2^{j+1} - 2^i$$

@@ -13,6 +13,8 @@ cover:
 
 **Bubble sort** is a simple, stable, in-place comparison sort that repeatedly steps through a sequence, compares adjacent pairs, and swaps them if they are out of order—causing larger values to "bubble" to the end on each pass.
 
+![Step-by-step visualization of Bubble Sort](../../algorithms/gifs/bubble-sort.gif)
+
 ## Complexity
 
 | Case | Time Complexity | Space | Stable |

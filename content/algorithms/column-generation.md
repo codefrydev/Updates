@@ -17,6 +17,8 @@ Classic applications include the **cutting stock problem**, **Dantzig–Wolfe de
 
 ## Mathematical Formulation
 
+![Step-by-step visualization of Column generation](../../algorithms/gifs/column-generation.gif)
+
 Consider a primal LP in standard form and its dual:
 
 $$\begin{aligned}

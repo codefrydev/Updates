@@ -15,6 +15,8 @@ The **Bees Algorithm** (Pham et al., 2005) is a population-based metaheuristic i
 
 ## How It Works
 
+![Step-by-step visualization of Bees algorithm](../../algorithms/gifs/bees-algorithm.gif)
+
 Each candidate solution is modeled as a *flower patch* (food source) with an associated neighborhood radius $ngh$. The colony maintains $n_s$ scout bees and iterates through five phases each generation:
 
 1. **Initialization**: Randomly place $n_s$ scout bees in the search domain and evaluate their fitness.

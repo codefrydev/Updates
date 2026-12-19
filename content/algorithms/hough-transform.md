@@ -15,6 +15,8 @@ The **Hough transform** is a feature-extraction technique in computer vision and
 
 ## Line Parametrization: Hesse Normal Form
 
+![Step-by-step visualization of Hough transform](../../algorithms/gifs/hough-transform.gif)
+
 Representing a line in slope-intercept form $y = mx + b$ is unsuitable for numerical accumulators because vertical lines have unbounded slope ($m \to \infty$). Instead, the standard Hough transform (Duda & Hart, 1972) uses **Hesse normal form**:
 
 $$\rho = x \cos\theta + y \sin\theta$$

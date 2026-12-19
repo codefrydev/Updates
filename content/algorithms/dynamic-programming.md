@@ -15,6 +15,8 @@ cover:
 
 ## When Dynamic Programming Applies
 
+![Step-by-step visualization of Dynamic programming](../../algorithms/gifs/dynamic-programming.gif)
+
 1. **Optimal substructure**: An optimal solution can be constructed from optimal solutions to its subproblems.
 2. **Overlapping subproblems**: A naive recursive solution solves the exact same subproblems repeatedly.
 

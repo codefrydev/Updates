@@ -15,6 +15,8 @@ cover:
 
 ## Leonardo Heaps
 
+![Step-by-step visualization of Smoothsort](../../algorithms/gifs/smoothsort.gif)
+
 Standard heapsort stores a binary tree in breadth-first order, placing the root at index $0$. Every extracted maximum must pass through index $0$ and be swapped to the end of the array, destroying any existing sorted order.
 
 Smoothsort instead maps subtrees in **post-order**, placing each subtree's root at its **rightmost index**:

@@ -15,6 +15,8 @@ The **Strassen algorithm** (Volker Strassen, 1969) was the first sub-cubic algor
 
 ## Recursive Block Formulation
 
+![Step-by-step visualization of Strassen algorithm](../../algorithms/gifs/strassen-algorithm.gif)
+
 Partition two $n \times n$ matrices $A$ and $B$ (padded to a power of $2$ if needed) into $\frac{n}{2} \times \frac{n}{2}$ submatrices:
 
 $$

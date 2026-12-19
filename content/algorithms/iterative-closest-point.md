@@ -17,6 +17,8 @@ $$E(R, t) = \sum_{i=1}^{N} \lVert R p_i + t - q_{\text{match}(i)} \rVert^2$$
 
 ## Algorithm Steps
 
+![Step-by-step visualization of Iterative closest point](../../algorithms/gifs/iterative-closest-point.gif)
+
 Starting from an initial pose estimate (often the identity transform):
 
 1. **Correspondence Matching**: For each transformed source point $p_i$, find its nearest neighbor $q_{\text{match}(i)} \in Q$. In practice, a **k-d tree** accelerates this from $O(NM)$ to $O(N \log M)$ per iteration. Pairs exceeding a distance threshold can be rejected as outliers.

@@ -17,6 +17,8 @@ Because different criteria weight fit, robustness, and complexity differently, t
 
 ## Common Optimality Criteria
 
+![Step-by-step visualization of Optimality criterion](../../algorithms/gifs/optimality-criterion.gif)
+
 | Criterion | Formula / Definition | Purpose & Trade-offs |
 | :--- | :--- | :--- |
 | **Residual Sum of Squares (RSS)** | $\sum_{i=1}^n (y_i - \hat{y}_i)^2$ | Penalizes large errors quadratically; sensitive to outliers |

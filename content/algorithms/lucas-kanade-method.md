@@ -15,6 +15,8 @@ The **Lucas–Kanade method** is a differential optical flow algorithm that esti
 
 ## Mathematical Formulation
 
+![Step-by-step visualization of Lucas–Kanade method](../../algorithms/gifs/lucas-kanade-method.gif)
+
 ### Brightness Constancy and Linearization
 
 Assuming pixel intensities remain constant over a small displacement $(\Delta x, \Delta y)$ in time $\Delta t$:

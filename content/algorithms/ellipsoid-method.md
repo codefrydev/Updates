@@ -17,6 +17,8 @@ Introduced by Naum Shor, Arkadi Nemirovski, and David Yudin for convex optimizat
 
 ## Problem Formulation
 
+![Step-by-step visualization of Ellipsoid method](../../algorithms/gifs/ellipsoid-method.gif)
+
 Consider minimizing a convex function $f_0 : \mathbb{R}^n \to \mathbb{R}$ subject to convex constraints $x \in Q$, where $Q$ is bounded and has a non-empty interior (or at least a known lower bound on its volume). We start with an initial ellipsoid $\mathcal{E}^{(0)} \subset \mathbb{R}^n$ centered at $x^{(0)}$ that is guaranteed to contain a minimizer $x^*$:
 
 $$

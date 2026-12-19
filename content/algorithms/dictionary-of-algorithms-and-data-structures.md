@@ -15,6 +15,8 @@ A **data structure** is a concrete organization of data in memory together with 
 
 ## Memory Layout Paradigms
 
+![Step-by-step visualization of Dictionary of Algorithms and Data Structures](../../algorithms/gifs/dictionary-of-algorithms-and-data-structures.gif)
+
 Nearly all data structures are built from two physical memory strategies:
 
 - **Contiguous (Array-based)**: Elements sit in adjacent memory addresses, enabling $O(1)$ random access via base-plus-offset arithmetic and strong CPU cache locality, at the cost of $O(n)$ shifts on arbitrary-position insertion or resizing reallocations.

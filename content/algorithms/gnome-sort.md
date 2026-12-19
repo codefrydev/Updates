@@ -15,6 +15,8 @@ cover:
 
 ## How the Algorithm Works
 
+![Step-by-step visualization of Gnome sort](../../algorithms/gifs/gnome-sort.gif)
+
 Maintain an index `pos` starting at `0` (or `1` for non-empty arrays):
 
 1. If `pos == 0` or `a[pos] >= a[pos - 1]`, the pair is in order, so advance `pos` by `1`.

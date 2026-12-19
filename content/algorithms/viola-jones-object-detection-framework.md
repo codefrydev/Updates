@@ -15,6 +15,8 @@ The **Viola–Jones object detection framework** (2001) is a classical machine l
 
 ## Core Components
 
+![Step-by-step visualization of Viola–Jones object detection framework](../../algorithms/gifs/viola-jones-object-detection-framework.gif)
+
 ### 1. Integral Image (Summed-Area Table)
 
 Given a grayscale image $I(x, y)$, its integral image $ii(x, y)$ stores the cumulative sum of pixel intensities above and to the left of $(x, y)$:

@@ -15,6 +15,8 @@ cover:
 
 ## How the Algorithm Works
 
+![Step-by-step visualization of Gibbs sampling](../../algorithms/gifs/gibbs-sampling.gif)
+
 Let $\mathbf{X} = (X_1, \dots, X_n)$ be a random vector, and let $X_{-j}$ denote all components except $X_j$. Starting from an initial state $\mathbf{x}^{(0)} = (x_1^{(0)}, \dots, x_n^{(0)})$, each iteration $t = 0, 1, \dots$ performs one full sweep across all $n$ coordinates:
 
 1. Sample $x_1^{(t+1)} \sim P(X_1 \mid X_2 = x_2^{(t)}, \dots, X_n = x_n^{(t)})$.

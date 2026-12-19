@@ -15,6 +15,8 @@ The **Bellman–Ford algorithm** computes shortest paths from a single source ve
 
 ## How It Works
 
+![Step-by-step visualization of Bellman-Ford Algorithm](../../algorithms/gifs/bellman-ford-algorithm.gif)
+
 1. Initialize `dist[source] = 0` and `dist[v] = ∞` for all other vertices.
 2. Perform $\lvert V \rvert - 1$ passes over all edges $(u, v, w)$: if `dist[u] + w < dist[v]`, update `dist[v] = dist[u] + w`. (Any simple shortest path has at most $\lvert V \rvert - 1$ edges.)
 3. Run one extra pass over all edges: if any edge can still be relaxed, a **negative-weight cycle** is reachable from `source`.
