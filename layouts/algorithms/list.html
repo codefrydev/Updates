@@ -57,6 +57,7 @@
   }
   .algo-card-thumb {
     width: 100%;
+    height: auto;
     aspect-ratio: 3 / 1;
     object-fit: cover;
     display: block;
@@ -196,8 +197,9 @@
       {{- range $slug := $featured }}
         {{- with site.GetPage (printf "/algorithms/%s" $slug) }}
         <a class="algo-card" href="{{ .RelPermalink }}">
+        {{- $card := . -}}
           {{- with .Params.cover.image }}
-          <img class="algo-card-thumb" src="{{ . | relURL }}" alt="{{ $.Title }}" loading="lazy" decoding="async" width="960" height="320">
+          <img class="algo-card-thumb" src="{{ . | relURL }}" alt="{{ $card.Params.cover.alt | default $card.Title }}" loading="lazy" decoding="async" width="960" height="320">
           {{- end }}
           <div class="algo-card-body">
             <div class="algo-card-title">{{ .Title }}</div>
@@ -215,8 +217,9 @@
       {{- range $slug := $guides }}
         {{- with site.GetPage (printf "/algorithms/%s" $slug) }}
         <a class="algo-card" href="{{ .RelPermalink }}">
+        {{- $card := . -}}
           {{- with .Params.cover.image }}
-          <img class="algo-card-thumb" src="{{ . | relURL }}" alt="{{ $.Title }}" loading="lazy" decoding="async" width="960" height="320">
+          <img class="algo-card-thumb" src="{{ . | relURL }}" alt="{{ $card.Params.cover.alt | default $card.Title }}" loading="lazy" decoding="async" width="960" height="320">
           {{- end }}
           <div class="algo-card-body">
             <div class="algo-card-title">{{ .Title }}</div>
