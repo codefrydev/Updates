@@ -86,4 +86,4 @@ bmp.Encode(fs, SKEncodedImageFormat.Jpeg, quality: 50);
 bmp.Display();
 ```
 
-![images](./mandelbrot.jpg)
+![images](./mandlebrot.jpg)
