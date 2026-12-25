@@ -32,3 +32,9 @@
 
 - id: code_copied
   translation: "copied!"
+
+- id: not_found
+  translation: "Page not found"
+
+- id: go_home
+  translation: "Go to home"
