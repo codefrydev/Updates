@@ -1,0 +1,18 @@
+{{- $wfcBase := "wfc/" | relURL -}}
+{{- $tilesBase := printf "%stiles-clean/" .Page.RelPermalink -}}
+{{- $zipUrl := printf "%sasset.zip" .Page.RelPermalink -}}
+<link rel="stylesheet" href="{{ "wfc/wfc-studio.css" | relURL }}?v=1">
+<section
+  class="wfc-studio"
+  data-wfc-studio
+  data-wfc-base="{{ $wfcBase }}"
+  data-tiles-base="{{ $tilesBase }}"
+  data-zip-url="{{ $zipUrl }}"
+  aria-label="Interactive Wave Function Collapse Studio"
+>
+  <noscript>
+    <p class="wfc-noscript">Enable JavaScript to use the interactive Wave Function Collapse Studio.</p>
+  </noscript>
+  <div class="wfc-boot" data-wfc-boot>Loading interactive Wave Function Collapse Studio…</div>
+</section>
+<script type="module" src="{{ "wfc/wfc-app.js" | relURL }}?v=1"></script>

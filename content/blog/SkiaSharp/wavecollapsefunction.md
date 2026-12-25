@@ -3,62 +3,79 @@ title: "Wave collapse art"
 author: "PrashantUnity"
 weight: 99
 date: 2024-07-20T00:00:00-07:00
-lastmod: 2024-07-20T23:59:59-07:00
-dateString: JUl 2024  
+lastmod: 2026-12-25T16:45:00+05:30
+dateString: Jul 2024
 description: "Constraint-based procedural images in C#."
 #canonicalURL: "https://canonical.url/to/page"
 cover:
     image: "cover.jpg" # image path/url
-    alt: "Generate Thumbnail" # alt text
+    alt: "Wave collapse art generated with road tiles" # alt text
     #caption: "Optical Character Recognition"  display caption under cover 
 
-tags: [  "C Sharp", "SkiaSharp","Use Image","Skia","Image"]
-keywords: [ "NET", "codefrydev", "C Sharp", "CFD", "SkiaSharp","Use Image","Skia","Import Image"]
+tags: [ "C Sharp", "SkiaSharp", "Use Image", "Skia", "Image", "Algorithms", "Procedural Generation" ]
+keywords: [ "NET", "codefrydev", "C Sharp", "CFD", "SkiaSharp", "Wave Function Collapse", "WFC", "Procedural Generation", "Skia" ]
 ---
+
+Explore the algorithm live before diving into the code. You can step through every collapse and propagation ripple, switch between **True WFC** and the **original post's Greedy Scanline loop**, upload your own tiles or any image (Overlapping `N×N` model), draw custom pixels, inspect Shannon entropy and elimination reasons, generate batches in a background Web Worker, and export PNG, SVG, GIF, WebM, Sprite Atlas, JSON rulepacks, ZIP kits, or synced C# SkiaSharp code.
+
+{{< wfc-studio >}}
+
+> **Note — Greedy Scanline vs. True Wave Function Collapse:** The original C# snippet below loops row-by-row and picks a random tile that matches only the already-placed **Left** and **Top** neighbors (`FindEntity`). That is a **greedy scanline matcher**, not full Wave Function Collapse. Use the **Solver** dropdown in the studio above to race them on the exact same seed and see the difference:
+>
+> | Aspect | Greedy Scanline (Original Code) | True WFC (Studio Default) |
+> |---|---|---|
+> | Cell state | Single placed tile (or empty) | Full superposition bitset of possible tiles |
+> | Next cell | Fixed left-to-right, top-to-bottom | Minimum **Shannon entropy** $H = \ln(\sum w) - \frac{\sum w \ln w}{\sum w}$ |
+> | Constraint spread | Only checks Top & Left | **AC-4 propagation wave** across N, E, S, W |
+> | Dead ends | `ls.First()` crashes if empty | Automatic restart or **backtracking** undo stack |
+
 ## Concept
 
 **Imagine each image as a collection of small boxes arranged in different positions. Each image has four sides, and our goal is to determine how these images can connect to one another based on the configuration of these sides.**
 
 
 <style>
-.grid-container {
+.wfc-concept-grid {
   display: grid;
-  grid-template-columns: repeat(8, 66px); /* 64px for image + 2px for border */
-  gap: 0;
+  grid-template-columns: repeat(auto-fit, minmax(56px, 64px));
+  gap: 2px;
+  justify-content: start;
+  margin: 1rem 0;
 }
 
-.grid-item img {
+.wfc-concept-item img {
   width: 64px;
   height: 64px;
   object-fit: cover;
   display: block;
-  border: 1px solid black; /* Black border around each image */
-  box-sizing: border-box; /* Includes border in the element's total width and height */
+  border: 1px solid var(--border);
+  background: #fff;
+  box-sizing: border-box;
 }
 </style>
 
-<div class="grid-container">
-    <div class="grid-item"><img src="./TL.png" alt="TL.png" ></div>
-    <div class="grid-item"><img src="./LRB.png" alt="LRB.png" ></div>
-    <div class="grid-item"><img src="./LR.png" alt="LR.png" ></div>
-    <div class="grid-item"><img src="./L.png" alt="L.png" ></div>
-    <div class="grid-item"><img src="./SL.png" alt="SL.png" ></div>
-    <div class="grid-item"><img src="./LRTB.png" alt="LRTB.png" ></div>
-    <div class="grid-item"><img src="./TR.png" alt="TR.png" ></div>
-    <div class="grid-item"><img src="./B.png" alt="B.png" ></div>
-    <div class="grid-item"><img src="./STR.png" alt="STR.png" ></div>
-    <div class="grid-item"><img src="./TLR.png" alt="TLR.png" ></div>
-    <div class="grid-item"><img src="./TBR.png" alt="TBR.png" ></div>
-    <div class="grid-item"><img src="./TB.png" alt="TB.png" ></div>
-    <div class="grid-item"><img src="./TBL.png" alt="TBL.png" ></div>
-    <div class="grid-item"><img src="./BTL.png" alt="BTL.png" ></div>
-    <div class="grid-item"><img src="./T.png" alt="T.png" ></div>
+<div class="wfc-concept-grid">
+    <div class="wfc-concept-item"><img src="./TL.png" alt="Tile 1: TL.png (open right, bottom)"></div>
+    <div class="wfc-concept-item"><img src="./LRB.png" alt="Tile 2: LRB.png (open left, right, bottom)"></div>
+    <div class="wfc-concept-item"><img src="./LR.png" alt="Tile 3: LR.png (open left, right)"></div>
+    <div class="wfc-concept-item"><img src="./L.png" alt="Tile 4: L.png (open left)"></div>
+    <div class="wfc-concept-item"><img src="./SL.png" alt="Tile 5: SL.png (open right)"></div>
+    <div class="wfc-concept-item"><img src="./LRTB.png" alt="Tile 6: LRTB.png (open all sides)"></div>
+    <div class="wfc-concept-item"><img src="./TR.png" alt="Tile 7: TR.png (open left, bottom)"></div>
+    <div class="wfc-concept-item"><img src="./B.png" alt="Tile 8: B.png (open bottom)"></div>
+    <div class="wfc-concept-item"><img src="./STR.png" alt="Tile 9: STR.png (open top, right)"></div>
+    <div class="wfc-concept-item"><img src="./TLR.png" alt="Tile 10: TLR.png (open top, left, right)"></div>
+    <div class="wfc-concept-item"><img src="./TBR.png" alt="Tile 11: TBR.png (open top, left, bottom)"></div>
+    <div class="wfc-concept-item"><img src="./TB.png" alt="Tile 12: TB.png (open top, bottom)"></div>
+    <div class="wfc-concept-item"><img src="./TBL.png" alt="Tile 13: TBL.png (open top, right, bottom)"></div>
+    <div class="wfc-concept-item"><img src="./BTL.png" alt="Tile 14: BTL.png (open top, left)"></div>
+    <div class="wfc-concept-item"><img src="./T.png" alt="Tile 15: T.png (open top)"></div>
 </div> 
 
 
 Let's take the example of an image:
 
-- Image Tagged with **1** from above collection  is made up of small boxes and has two open sides and two closed sides.
+- Image tagged with **1** from the collection above is made up of small boxes and has two open sides and two closed sides.
 - We represent open sides as **1** and closed sides as **0**.
 - The sides are labeled as follows:
   - Left (L): 0
@@ -68,23 +85,27 @@ Let's take the example of an image:
 
 To connect this image to another on the right side, the adjacent image must have an open left side.
 
-Therefore, images that can potentially connect are those with an opening on their left side. Examples of such images are 2, 3, 4, 6, 7, 10, 11, and 14. We can choose any of these images randomly to connect to the first image.
+Therefore, images that can potentially connect are those with an opening on their left side: **2, 3, 4, 6, 7, 10, 11, and 14**. We can choose any of these images randomly to connect to the first image.
 
 This approach can be applied to all other images to determine possible connections, allowing us to piece together the images like a puzzle based on the arrangement of open and closed sides.
 
+> Tip: The 15-tile set intentionally omits the empty `0000` (all-closed) tile. Toggle **"Add Missing 0000 Blank Tile"** inside the studio's **Controls** tab to see how adding that single tile changes the density and layout!
+
 ## Applying Above Concept
 
-Requiements
+Requirements
 
 - VS Code
-- Skia Sharp
-- C# as Programming language
-- Image used in for this project
+- SkiaSharp
+- C# as programming language
+- Clean unnumbered road tiles used in this project:
 <a href="./asset.zip" download>
-**Download Images**
+**Download Images (`asset.zip`)**
 </a>
 
-## Code behind
+*(Want a complete runnable true-WFC C# project using your custom tiles, weights, and grid size? Open the **Export & Code** tab in the studio above and click **Full C# Asset Kit ZIP**.)*
+
+## Original Greedy Scanline Code Behind
 
 ### Import Skia Library
 
@@ -96,7 +117,7 @@ using System.IO;
 
 ### Model class for each Cell
 
-Creating Model For holding each Image case data like side open or Close and location image
+Creating a model to hold each tile's open/closed edge flags and image path:
 
 ```csharp
 public class Entity
@@ -109,17 +130,17 @@ public class Entity
 }
 ```
 
-### Base Directory where all image file will be located
+### Base Directory where all image files will be located
 
-Location of parent folder where image is located
+Location of the folder containing the extracted `asset/` images:
 
 ```csharp
-var baseDir = @"C:\Users\Prashant\Downloads\demo\WCF\Assets\road";
+var baseDir = "./asset"; // Replace with the path where you extracted asset.zip
 ```
 
 ### Creation Model Relation for each image
 
-Creating model for each image with opening data where it is open and close and location of file
+Creating a model entry for each image with its edge opening flags (`1` = open, `0` = closed):
 
 ```csharp
 List<Entity> listOfEntity =
@@ -248,10 +269,10 @@ List<Entity> listOfEntity =
 ];
 ```
 
-### Fisher Yeats Suffling to Randomise Data
+### Fisher–Yates Shuffling to Randomise Data
 
 ```csharp
-void SuffeledArray<T>(List<T> array)
+void ShuffledArray<T>(List<T> array)
 {
     var rand = new Random();
     for (int i = 0; i < array.Count; i++)
@@ -273,82 +294,72 @@ void DrawImage(string path, SKCanvas canvas, float x = 0, float y = 0)
     {
         using (var inputBitmap = SKBitmap.Decode(inputStream))
         {
-            var imageInfo = new SKImageInfo(inputBitmap.Width, inputBitmap.Height);
             canvas.DrawBitmap(inputBitmap, x * 64, y * 64);
         }
     }
 }
 ```
 
-### Find Matching neighobours and return on randomise element
+### Find Matching Neighbours and Return a Random Element
 
 ```csharp
-Entity FindEntity(int x, int y ,List<List<Entity>> matrix)
+Entity? FindEntity(int row, int col, List<List<Entity>> matrix)
 {
     var ls = new List<Entity>();
     foreach (var item in listOfEntity)
     {
-        if (x == 0 )
-        { 
-            if( item.L == matrix[x][y-1].R && item.T !=1)
-            {
-                ls.Add(item); 
-            } 
-        }
-        else
+        if (row == 0)
         {
-            if(y==0)
-            {
-                if (item.T == matrix[x - 1][y].B && item.L !=1)
-                {
-                    ls.Add(item);
-                }
-            }
-            else if(item.T == matrix[x - 1][y].B && item.L == matrix[x][y-1].R)
+            if (item.L == matrix[row][col - 1].R && item.T != 1)
             {
                 ls.Add(item);
             }
         }
+        else if (col == 0)
+        {
+            if (item.T == matrix[row - 1][col].B && item.L != 1)
+            {
+                ls.Add(item);
+            }
+        }
+        else if (item.T == matrix[row - 1][col].B && item.L == matrix[row][col - 1].R)
+        {
+            ls.Add(item);
+        }
     }
-    
-    SuffeledArray(ls);
-    return ls.First();
+
+    if (ls.Count == 0) return null; // Dead end — switch to true WFC + backtracking!
+    ShuffledArray(ls);
+    return ls[0];
 }
 ```
 
-## Setpuing SkCanvas and Calling All Other methods 
+## Setting Up SKCanvas and Calling All Other Methods
 
 ```csharp
-
 int width = 2560;
 int height = 1280;
 int step = 64;
-Random random = new();
 SKBitmap bmp = new(width, height);
 SKCanvas canvas = new(bmp);
 canvas.Clear(SKColor.Parse("#fff"));
-SKPaint paint = new()
-{
-    Color = SKColors.White.WithAlpha(100),
-    IsAntialias = true,
-    StrokeWidth = 3,
-    ColorF = SKColor.Parse("#003366")
-};
+
 var matrix = new List<List<Entity>>();
-for(var i =0; i<height;i+=step)
+for (var i = 0; i < height; i += step)
 {
     var cell = new List<Entity>();
-    for(var j=0;j<width;j+=step) 
+    for (var j = 0; j < width; j += step)
     {
         cell.Add(new());
     }
     matrix.Add(cell);
 }
+
 for (int i = 0; i < matrix.Count; i++)
 {
     for (int j = 0; j < matrix[0].Count; j++)
     {
-        if(i==0 && j==0)
+        if (i == 0 && j == 0)
         {
             matrix[0][0].Path = Path.Combine(baseDir, "TL.png");
             matrix[0][0].L = 0;
@@ -358,17 +369,19 @@ for (int i = 0; i < matrix.Count; i++)
             DrawImage(matrix[0][0].Path, canvas, j, i);
             continue;
         }
-        matrix[i][j] = FindEntity(i, j,matrix);
+        var next = FindEntity(i, j, matrix);
+        if (next is null) continue;
+        matrix[i][j] = next;
         DrawImage(matrix[i][j].Path, canvas, j, i);
     }
 }
+
 // For saving the image as a file
 using (SKFileWStream fs = new("image.jpg"))
 {
     bmp.Encode(fs, SKEncodedImageFormat.Jpeg, quality: 50);
 }
-bmp.Display()
-
+bmp.Display();
 ```
 
-**Thumbail of This Page Is Generated using same code above + 2 Line of Code to Write Text Obviously 😁😁😁😊**
+**Thumbnail of this page is generated with the clean road tile solver above plus crisp title typography.**
