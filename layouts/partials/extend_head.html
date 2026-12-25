@@ -1,7 +1,10 @@
 {{- if .HasShortcode "mermaid" -}}
 <script defer src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
 {{- end -}}
-{{- if or .Params.math site.Params.math -}}
+{{- /* KaTeX is 85 kB, so an article without a single dollar sign or \( goes without it */ -}}
+{{- $math := or .Params.math site.Params.math -}}
+{{- if and $math .IsPage (not .Params.math) -}}{{- $math = findRE `\$|\\[(\[]` .RawContent 1 -}}{{- end -}}
+{{- if $math -}}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"

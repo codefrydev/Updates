@@ -1,11 +1,11 @@
 ---
-title: "devtunnel CLI"
+title: "devtunnel: Install the Dev Tunnels CLI and Share Localhost"
 author: "PrashantUnity"
 weight: 100
 date: 2026-01-22
-lastmod: 2025-12-23
+lastmod: 2026-12-25
 dateString: January 2026  
-description: "Install and share localhost securely."
+description: "Install Microsoft devtunnel on Windows, macOS or Linux, sign in, and give your localhost a public https address with one command. With the commands to copy."
 #canonicalURL: "https://canonical.url/to/page"
 cover:
     image: "cover.jpg"

@@ -29,6 +29,22 @@ menu:
       url: /archives/
       weight: 61
 
+# Pages that only list a keyword stay out of Google, and out of the list we send to it. There are hundreds of them, and
+# Google spent its time on those instead of on the articles.
+cascade:
+  - target:
+      kind: term
+    params:
+      robotsNoIndex: true
+    sitemap:
+      disable: true
+  - target:
+      kind: taxonomy
+    params:
+      robotsNoIndex: true
+    sitemap:
+      disable: true
+
 params:
   math: true
   mainSections: ["blog", "games", "application"]
@@ -92,6 +108,10 @@ outputs:
     - HTML
     - RSS
     - JSON
+  taxonomy:
+    - HTML
+  term:
+    - HTML
 
 markup:
   goldmark:

@@ -5,11 +5,24 @@
         this.page.url = '{{ .Permalink }}';
         this.page.identifier = '{{ .File.Path }}';
     };
+    // Comments are far down and weigh more than the whole article: they are fetched when somebody gets near them
     (function() {
-        var d = document, s = d.createElement('script');
-        s.src = 'https://{{ site.Params.disqusShortname }}.disqus.com/embed.js';
-        s.setAttribute('data-timestamp', +new Date());
-        (d.head || d.body).appendChild(s);
+        var box = document.getElementById('disqus_thread');
+        function load() {
+            var d = document, s = d.createElement('script');
+            s.src = 'https://{{ site.Params.disqusShortname }}.disqus.com/embed.js';
+            s.setAttribute('data-timestamp', +new Date());
+            (d.head || d.body).appendChild(s);
+        }
+        if (!('IntersectionObserver' in window)) return load();
+        var near = new IntersectionObserver(function (seen) {
+            if (!seen.some(function (one) { return one.isIntersecting; })) return;
+            near.disconnect();
+            load();
+        }, { rootMargin: '800px 0px' });
+        near.observe(box);
+        // A link to one comment, or to all of them
+        if (/^#(comment-|disqus_thread)/.test(location.hash)) { near.disconnect(); load(); }
     })();
 </script>
 <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
